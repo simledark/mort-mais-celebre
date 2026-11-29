@@ -1,23 +1,53 @@
 {
-  "generated_at": "2026-11-29T14:40:05.246585+00:00",
-  "count": 49,
+  "generated_at": "2026-11-29T23:25:34.087786+00:00",
+  "count": 48,
   "articles": [
     {
-      "title": "Mort de Robert Boulin : le corps de l’ancien ministre exhumé pour de nouvelles analyses, 47 ans après son décès",
-      "desc": "Officiellement, l’ancien ministre s’est suicidé en 1979. Mais sa famille conteste cette version, et trois juges du pôle cold case de Nanterre ont été saisis en juin dernier pour reprendre l’enquête.",
-      "url": "https://www.liberation.fr/societe/police-justice/mort-de-robert-boulin-le-corps-de-lancien-ministre-exhume-pour-de-nouvelles-analyses-47-ans-apres-son-deces-20261129_L5MHQRIHABDADGNCRL4WS24CBE/",
+      "title": "Canon français à Biarritz, XV de France, mort de Mike Love... L’actu de ce week-end des 28 et 29 novembre",
+      "desc": "La rédaction de «Libération» récapitule les principales actualités du week-end.",
+      "url": "https://www.liberation.fr/international/europe/canon-francais-a-biarritz-xv-de-france-mort-de-mike-love-lactu-de-ce-week-end-des-28-et-29-novembre-20261129_3SOUCFTIDFHR7PHZF3CJCNDN5I/",
       "image": null,
-      "date": "2026-11-29T13:36:39+00:00",
+      "date": "2026-11-29T18:57:29+00:00",
       "date_formatted": "29 November 2026",
       "source": "Libération",
       "type": "presse"
     },
     {
-      "title": "Luis Campos, conseiller sportif du PSG, annonce souffrir d’un «problème de santé»",
-      "desc": "Le Portugais de 62 ans se confie dans un long message sur les réseaux sociaux sans préciser la nature de sa maladie. Il dénonce également des tentatives de déstabilisation du club parisien.",
-      "url": "https://www.liberation.fr/sports/football/luis-campos-conseiller-sportif-du-psg-annonce-souffrir-dun-probleme-de-sante-20261129_UGGEEOHVCJDPJAAQDCUMGVPR5A/",
+      "title": "Une colle à chromosomes pour lutter contre l’infertilité",
+      "desc": "Une équipe allemande a mis au point une formule qui permet, chez les souris, de réduire les anomalies qui se multiplient avec l’âge des ovocytes. Avec, pour objectif, une amélioration du succès des fécondations in vitro.",
+      "url": "https://www.lemonde.fr/sciences/article/2026/11/29/une-colle-a-chromosomes-pour-lutter-contre-l-infertilite_6816366_1650684.html",
+      "image": "https://img.lemde.fr/2026/11/27/810/0/5315/2657/644/322/60/0/5d301bb_upload-1-wpl7y2fep3aa-sciencephoto-fr-c0561599.jpg",
+      "date": "2026-11-29T17:30:09+00:00",
+      "date_formatted": "29 November 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Budget 2027 : le Sénat fait machine arrière sur la fiscalisation des affections longue durée",
+      "desc": "Le texte initial du gouvernement prévoit déjà d’assujettir à l’impôt sur le revenu la moitié des indemnités perçues au titre des affections de longue durée, des maladies chroniques parmi lesquelles certaines pathologies graves comme le diabète ou le cancer.",
+      "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-fait-machine-arriere-sur-la-fiscalisation-des-affections-longue-duree_6816363_823448.html",
+      "image": "https://img.lemde.fr/2026/01/16/424/0/3538/1769/644/322/60/0/dcdef08_upload-1-kpwhcmlwg6bl-000-88xk6xq.jpg",
+      "date": "2026-11-29T17:28:37+00:00",
+      "date_formatted": "29 November 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "La justice israélienne va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première",
+      "desc": "Les autorités du pays ont annoncé ce 29 novembre qu’elles allaient déposer le premier acte d’accusation de ce type depuis l’entrée en vigueur d’une loi très décriée. Le texte avait été taillé pour ne s’appliquer qu’aux Palestiniens condamnés pour des attaques anti-israéliennes.",
+      "url": "https://www.liberation.fr/international/moyen-orient/la-justice-israelienne-va-demander-la-peine-de-mort-contre-un-palestinien-accuse-davoir-tue-un-colon-une-premiere-20261129_ER7HA6LHQJDNNKTGUXFPYVTBPQ/",
       "image": null,
-      "date": "2026-11-29T11:45:48+00:00",
+      "date": "2026-11-29T16:22:22+00:00",
+      "date_formatted": "29 November 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Mort de Mike Love, le «bitch boy» des Beach Boys",
+      "desc": "Cofondateur du groupe californien culte avec ses cousins Brian, Carl et Dennis Wilson, le baryton-ténor resté dans l’histoire comme le «méchant» de la bande, pas complètement à tort, était aussi un redoutable parolier. Hippie devenu trumpiste, il a maintenu la franchise à flot envers et contre tout.",
+      "url": "https://www.liberation.fr/culture/musique/mort-de-mike-love-cofondateur-des-beach-boys-a-85-ans-20261129_HMXYXWILDBDG3M2R2IDY4ZH4ZI/",
+      "image": null,
+      "date": "2026-11-29T15:43:54+00:00",
       "date_formatted": "29 November 2026",
       "source": "Libération",
       "type": "presse"
@@ -31,16 +61,6 @@
       "date_formatted": "29 November 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Mort de Mike Love, cofondateur des Beach Boys, à 85 ans",
-      "desc": "Il avait créé en 1961 avec avec ses cousins Brian, Carl et Dennis Wilson, ainsi que leur ami Al Jardine le groupe californien qui allait devenir culte au cours de la décennie.",
-      "url": "https://www.liberation.fr/culture/musique/mort-de-mike-love-cofondateur-des-beach-boys-a-85-ans-20261129_HMXYXWILDBDG3M2R2IDY4ZH4ZI/",
-      "image": null,
-      "date": "2026-11-29T09:03:37+00:00",
-      "date_formatted": "29 November 2026",
-      "source": "Libération",
-      "type": "presse"
     },
     {
       "title": "Et si le chêne favorisait la multiplication des tiques ?",
@@ -168,16 +188,6 @@
       "url": "https://www.franceinfo.fr/replay-magazine/france-2/envoye-special/video-captation-d-heritage-les-seniors-pris-pour-cible_8295812.html#xtor=RSS-3-%5Bsante%5D",
       "image": "https://www.franceinfo.fr/pictures/MJWDy8hM5FHY1cvky5bzSmwP7JI/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/26/6b08b6d509a84337940348.jpg",
       "date": "2026-11-26T23:46:52+00:00",
-      "date_formatted": "26 November 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Les hospitalisations d'adolescentes et de jeunes femmes pour des tentatives de suicide ou des automutilations encore en hausse en 2025",
-      "desc": "Parmi les 82 655 personnes hospitalisées au moins une fois pour ce motif en 2025, les deux tiers sont des femmes, et quatre sur dix sont des jeunes âgés de 11 à 24 ans.",
-      "url": "https://www.franceinfo.fr/sante/les-hospitalisations-d-adolescentes-et-de-jeunes-femmes-pour-des-tentatives-de-suicide-ou-des-automutilations-encore-en-hausse-en-2025_8301957.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/fIcjI9Hr2NAcC8MlMNOVggd4Zbk/0x0:1503x847/432x243/filters:format(jpg)/2025/09/02/080-hl-qtop-2638291-68b7381fbf64a536574102.jpg",
-      "date": "2026-11-26T20:21:51+00:00",
       "date_formatted": "26 November 2026",
       "source": "France Info Santé",
       "type": "presse"
@@ -351,26 +361,6 @@
       "date_formatted": "23 November 2026",
       "source": "Sciences & Avenir",
       "type": "science"
-    },
-    {
-      "title": "« Deux tableaux matin, midi et soir, un opéra par mois » : la culture peut-elle nous soigner ?",
-      "desc": "La pandémie de Covid-19 et la question des besoins essentiels ont accentué une prise de conscience sociétale et multiplié les initiatives visant à utiliser l’art, la musique, le théâtre comme vecteurs de soin.",
-      "url": "https://www.lemonde.fr/culture/article/2026/11/22/deux-tableaux-matin-midi-et-soir-un-opera-par-mois-la-culture-peut-elle-nous-soigner_6814182_3246.html",
-      "image": "https://img.lemde.fr/2026/11/20/336/0/3259/1629/644/322/60/0/c780fe3_upload-1-7dgrestcuzbi-illustrationcouleur-lemonde-artmedecine-rvb.jpg",
-      "date": "2026-11-22T06:25:09+00:00",
-      "date_formatted": "22 November 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "« J’avais des pensées suicidaires, j’ai été délaissée par les médecins » : aux Etats-Unis, la mauvaise prise en charge du post-partum fait de nombreuses victimes chez les mères",
-      "desc": "Darons d’ailleurs. Deux fois par mois, un de nos journalistes à l’étranger explore la parentalité hors de nos frontières. Outre-Atlantique, le taux de mortalité maternelle est l’un des plus élevés des pays riches, avec des causes de décès largement évitables comme les troubles psychologiques après l",
-      "url": "https://www.lemonde.fr/sante/article/2026/11/22/j-avais-des-pensees-suicidaires-j-ai-ete-delaissee-par-les-medecins-aux-etats-unis-la-mauvaise-prise-en-charge-du-post-partum-fait-de-nombreuses-victimes-chez-les-meres_6814178_1651302.html",
-      "image": "https://img.lemde.fr/2026/11/21/531/0/6378/3189/644/322/60/0/95c9b2a_upload-1-vv8b0eow5tki-daronsdailleursusa2111.JPG",
-      "date": "2026-11-22T06:00:28+00:00",
-      "date_formatted": "22 November 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
     },
     {
       "title": "Chronothérapie : et si l’heure du traitement faisait la différence ?",
