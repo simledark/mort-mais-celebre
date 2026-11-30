@@ -1,7 +1,97 @@
 {
-  "generated_at": "2026-11-30T04:49:35.975663+00:00",
-  "count": 49,
+  "generated_at": "2026-11-30T17:36:52.878383+00:00",
+  "count": 50,
   "articles": [
+    {
+      "title": "Le corps de Robert Boulin exhumé 47 ans après sa mort : «Les analyses permettront de fermer un certain nombre de portes»",
+      "desc": "Selon le médecin légiste Bernard Marc, la nouvelle autopsie du corps de l’ancien ministre, exhumé jeudi 26 novembre, pourrait permettre de confirmer ou d’infirmer la piste de la noyade, jusqu’alors privilégiée par les enquêteurs.",
+      "url": "https://www.liberation.fr/societe/police-justice/le-corps-de-robert-boulin-exhume-47-ans-apres-sa-mort-les-analyses-permettront-de-fermer-un-certain-nombre-de-portes-20261130_REB4CL6EDZALHFYWSH56JC3VX4/",
+      "image": null,
+      "date": "2026-11-30T17:27:11+00:00",
+      "date_formatted": "30 November 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Vers une autorisation du DPIA-A en France ?",
+      "desc": "Le DPI-A (diagnostic génétique préimplantatoire des aneuploïdies) est un examen génétique consistant à vérifier que l’embryon issu d’une FIV n’a pas un nombre anormal de chromosomes, avant de l’implanter dans l’utérus, pour éviter les fausses couches. Une proposition de loi sera examinée début décem",
+      "url": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/vers-une-autorisation-du-dpia-a-en-france_8307183.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/rxsuS5TAWcFjin4_92K5T2p5j2Q/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/11/30/6b0d9c5d9fc51049439443.jpg",
+      "date": "2026-11-30T16:56:07+00:00",
+      "date_formatted": "30 November 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Des mini-cerveaux humains envoyés dans l’espace pour mieux comprendre Alzheimer : des découvertes majeures en un temps record",
+      "desc": "La maladie d’Alzheimer évolue lentement. Les symptômes apparaissent généralement 10 à 20 ans après les lésions cérébrales. Que se passe-t-il dans le cerveau durant cette période ? L’espace nous a permis d'en savoir plus. Des chercheurs ont tenté l’expérience.",
+      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-mini-cerveaux-humains-envoyes-espace-mieux-comprendre-alzheimer-decouvertes-majeures-temps-record-139755/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/2/5/b/25b4dcd636_50264141_collage-cerveau-orbite.jpg",
+      "date": "2026-11-30T16:18:14+00:00",
+      "date_formatted": "30 November 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Troisième hiver à Gaza : comment accepter que des milliers d’enfants tremblent dans la boue, attendant la prochaine tempête ?",
+      "desc": "Une assistante nutrition au sein d’Action contre la faim témoigne du quotidien particulièrement cruel des Gazaouis souffrant du froid et de l’humidité, vecteurs de nombreuses pathologies. L’association demande à Israël de laisser passer de l’aide logistique pour réparer leurs tentes et abris.",
+      "url": "https://www.liberation.fr/idees-et-debats/tribunes/troisieme-hiver-a-gaza-comment-accepter-que-des-milliers-denfants-tremblent-dans-la-boue-attendant-la-prochaine-tempete-20261130_EVCJC2D5FBCUHIMKCJNKSJ5USI/",
+      "image": null,
+      "date": "2026-11-30T16:03:52+00:00",
+      "date_formatted": "30 November 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Philippe Lejeune, une vie pour l’autobiographie",
+      "desc": "Le spécialiste de l’écriture de soi et fondateur de l’Association pour l’autobiographie est mort le 17 novembre.",
+      "url": "https://www.liberation.fr/culture/livres/philippe-lejeune-une-vie-pour-lautobiographie-20261130_TQXQXJVESFDJ5HZT7C46EX2R6I/",
+      "image": null,
+      "date": "2026-11-30T15:20:24+00:00",
+      "date_formatted": "30 November 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Vitamine D : prise tous les jours, elle réduit de 12 % la mortalité par cancer. En grosse dose une fois par mois, non",
+      "desc": "Dans dix essais où la vitamine D3 était prise chaque jour, le risque de décès par cancer était inférieur de 12 % à celui du groupe placebo. Les essais qui utilisaient de fortes doses espacées n’ont pas montré de baisse.",
+      "url": "https://www.futura-sciences.com/sante/actualites/vitamines-vitamine-d-prise-tous-jours-elle-reduit-12-mortalite-cancer-grosse-dose-fois-mois-non-prf21-139395/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/d/9/6/d96b7e4696_50264019_vitamine-d.jpg",
+      "date": "2026-11-30T11:29:57+00:00",
+      "date_formatted": "30 November 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Les adultes sont plus inventifs qu'ils ne le pensent",
+      "desc": "La créativité ne déclinerait pas avec l’âge : les adultes seraient même plus inventifs que les enfants. Mais l’anxiété, le manque de confiance en soi et une pratique moins régulière freineraient leur élan créatif.",
+      "url": "https://www.sciencesetavenir.fr/sante/cerveau-et-psy/la-creativite-ne-decline-pas-avec-l-age-contrairement-aux-idees-recues_196260?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6aff0806d89ca-ar-1790701-tf-70235965-1-notext-jpg.jpg",
+      "date": "2026-11-30T10:42:40+00:00",
+      "date_formatted": "30 November 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Ebola en RDC : deux vaccins expérimentaux sont testés",
+      "desc": "Deux vaccins expérimentaux vont être testés dans l'est de la RDC où se trouve l'épicentre de l'épidémie d'Ebola qui sévit depuis le mois de mai. En priorité, ces essais cibleront les cas contacts et les personnes à haut risque d'infection.",
+      "url": "https://www.sciencesetavenir.fr/sante/ebola-en-rdc-l-ouganda-teste-un-vaccin-moderna-le-gavi-achete-1-5-million-de-doses_196601?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/27/cover-r4x3w1200-6b09bc3c5f06b-8cd4523b6084e3a0e1f8ab4a2ddcf18554ebc17f-jpg.jpg",
+      "date": "2026-11-30T08:41:43+00:00",
+      "date_formatted": "30 November 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Alzheimer : un médicament intranasal à base d’ARN pour réparer la mémoire",
+      "desc": "Administrer de l’ARN messager par le nez pour lutter contre la maladie d’Alzheimer : des chercheurs australiens ont expérimenté cette approche chez la souris, avec des résultats prometteurs sur la mémoire et l’apprentissage. Ils espèrent lancer des essais cliniques chez l’humain dans les deux procha",
+      "url": "https://www.sciencesetavenir.fr/sante/alzheimer-un-medicament-intranasal-a-base-d-arn-pour-reparer-la-memoire_196599?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/27/cover-r4x3w1200-6b09b84545089-afp-20251001-f0459304-v1-highres-senseofsmellconceptualillustration.jpg",
+      "date": "2026-11-30T07:00:00+00:00",
+      "date_formatted": "30 November 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
+    },
     {
       "title": "Vos reins travaillent pour vous 24 heures sur 24 : voici comment les préserver et savoir quand les faire contrôler",
       "desc": "Filtrer le sang, réguler la tension, fabriquer les globules rouges : les reins accomplissent un travail silencieux mais vital. C’est tout aussi discrètement que les maladies rénales évoluent et ne se manifestent souvent qu'à un stade avancé, quand ces organes sont déjà endommagés. Pourtant, la...",
@@ -16,28 +106,18 @@
       "title": "Ebola en République démocratique du Congo : l’épidémie fait plus de 6 000 morts",
       "desc": "Les essais de deux vaccins expérimentaux doivent commencer lundi dans l’est du pays, dans un climat de défiance vis-à-vis des hôpitaux et d’insécurité persistante causée par des groupes armés.",
       "url": "https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html",
-      "image": "https://img.lemde.fr/2026/11/25/516/0/3600/1800/644/322/60/0/e3665c9_ftp-1-tnr5cz5hergn-afp-d8fa4nv.jpg",
+      "image": "https://img.lemde.fr/2026/11/17/900/0/5976/2988/644/322/60/0/0ca1078_upload-1-6kjsux3dy5qb-39-pb-lemonde-ebola-enfants-bunia-beni-rdc.jpg",
       "date": "2026-11-30T04:14:50+00:00",
       "date_formatted": "30 November 2026",
       "source": "Le Monde Santé",
       "type": "presse"
     },
     {
-      "title": "Canon français à Biarritz, XV de France, mort de Mike Love... L’actu de ce week-end des 28 et 29 novembre",
-      "desc": "La rédaction de «Libération» récapitule les principales actualités du week-end.",
-      "url": "https://www.liberation.fr/international/europe/canon-francais-a-biarritz-xv-de-france-mort-de-mike-love-lactu-de-ce-week-end-des-28-et-29-novembre-20261129_3SOUCFTIDFHR7PHZF3CJCNDN5I/",
-      "image": null,
-      "date": "2026-11-29T18:57:29+00:00",
-      "date_formatted": "29 November 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
       "title": "Une colle à chromosomes pour lutter contre l’infertilité",
-      "desc": "Une équipe allemande a mis au point une formule qui permet, chez les souris, de réduire les anomalies qui se multiplient avec l’âge des ovocytes. Avec, pour objectif, une amélioration du succès des fécondations in vitro.",
+      "desc": "Une équipe allemande a mis au point une formule permettant, chez les souris, de réduire les anomalies qui se multiplient avec l’âge des ovocytes. Avec, pour objectif, une amélioration du succès des fécondations in vitro.",
       "url": "https://www.lemonde.fr/sciences/article/2026/11/29/une-colle-a-chromosomes-pour-lutter-contre-l-infertilite_6816366_1650684.html",
       "image": "https://img.lemde.fr/2026/11/27/810/0/5315/2657/644/322/60/0/5d301bb_upload-1-wpl7y2fep3aa-sciencephoto-fr-c0561599.jpg",
-      "date": "2026-11-29T17:30:09+00:00",
+      "date": "2026-11-29T17:30:05+00:00",
       "date_formatted": "29 November 2026",
       "source": "Le Monde Science",
       "type": "science"
@@ -50,26 +130,6 @@
       "date": "2026-11-29T17:28:37+00:00",
       "date_formatted": "29 November 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "La justice israélienne va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première",
-      "desc": "Les autorités du pays ont annoncé ce 29 novembre qu’elles allaient déposer le premier acte d’accusation de ce type depuis l’entrée en vigueur d’une loi très décriée. Le texte avait été taillé pour ne s’appliquer qu’aux Palestiniens condamnés pour des attaques anti-israéliennes.",
-      "url": "https://www.liberation.fr/international/moyen-orient/la-justice-israelienne-va-demander-la-peine-de-mort-contre-un-palestinien-accuse-davoir-tue-un-colon-une-premiere-20261129_ER7HA6LHQJDNNKTGUXFPYVTBPQ/",
-      "image": null,
-      "date": "2026-11-29T16:22:22+00:00",
-      "date_formatted": "29 November 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Mort de Mike Love, le «bitch boy» des Beach Boys",
-      "desc": "Cofondateur du groupe californien culte avec ses cousins Brian, Carl et Dennis Wilson, le baryton-ténor resté dans l’histoire comme le «méchant» de la bande, pas complètement à tort, était aussi un redoutable parolier. Hippie devenu trumpiste, il a maintenu la franchise à flot envers et contre tout.",
-      "url": "https://www.liberation.fr/culture/musique/mort-de-mike-love-cofondateur-des-beach-boys-a-85-ans-20261129_HMXYXWILDBDG3M2R2IDY4ZH4ZI/",
-      "image": null,
-      "date": "2026-11-29T15:43:54+00:00",
-      "date_formatted": "29 November 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -183,26 +243,6 @@
       "type": "presse"
     },
     {
-      "title": "REPORTAGE. \"J'ai vraiment l'impression de pouvoir aller mieux\" : des champignons hallucinogènes testés pour guérir dépression et addiction",
-      "desc": "LSD, psilocybine... Des produits considérés comme des stupéfiants et donc interdits en France, pourraient demain soigner des dépressions ou des addictions. Des recherches médicales très sérieuses ont lieu en ce moment dans plusieurs hôpitaux de France, comme au CHU de Nîmes.",
-      "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-j-ai-vraiment-l-impression-de-pouvoir-aller-mieux-des-champignons-hallucinogenes-testes-pour-guerir-depression-et-addiction_8280263.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/oZIw7rAXUj4fQ-yLH_ZqYTcmCpg/0x433:4624x3034/432x243/filters:format(jpg)/2026/11/26/6b08885c66ba6518296623.jpg",
-      "date": "2026-11-27T06:12:51+00:00",
-      "date_formatted": "27 November 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "VRAI OU FAUX. Devient-on plus frileux en vieillissant ?",
-      "desc": "La probabilité d'être très sensible au froid augmente avec l'âge. Le vieillissement n'est cependant qu'\"un facteur de risque et n'est pas associé de manière systématique à ce ressenti\", nuance un spécialiste de médecine interne et de gériatrie.",
-      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-devient-on-plus-frileux-en-vieillissant_8299254.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/Kpy031kUaToDKCrC6FifEXoxKUY/0x60:1024x636/432x243/filters:format(jpg)/2026/11/25/6b06c827e2e13586789935.jpg",
-      "date": "2026-11-27T05:52:06+00:00",
-      "date_formatted": "27 November 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Tentatives de suicide, automutilations… Les hospitalisations de jeunes femmes encore en hausse en 2025",
       "desc": "Les hospitalisations pour automutilation ou tentative de suicide progressent encore en 2025, tirées par les adolescentes et les jeunes femmes. La forte hausse des appels au 3114 montre aussi que l’aide est davantage sollicitée",
       "url": "https://www.20minutes.fr/sante/4266112-20261126-tentatives-suicide-automutilations-hospitalisations-jeunes-femmes-encore-hausse-2025?at_medium=display&at_campaign=149",
@@ -230,16 +270,6 @@
       "date": "2026-11-26T15:00:11+00:00",
       "date_formatted": "26 November 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "« Peau de papillon » sur HBO Max : Avec Colin Farrell, Emma Fogarty veut sortir sa maladie de l’ombre",
-      "desc": "Dans le documentaire disponible le 26 novembre sur HBO Max, l’Irlandaise Emma Fogarty et son ami Colin Farrell se mobilisent pour faire connaître l’épidermolyse bulleuse, une maladie génétique rare, particulièrement douloureuse",
-      "url": "https://www.20minutes.fr/arts-stars/culture/4265447-20261126-peau-papillon-hbo-max-colin-farrell-emma-fogarty-veut-sortir-maladie-ombre?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/ciEOGkwRTfO9qrvvNMn6BCk/1200x768_l-acteur-colin-farrell-court-avec-son-amie-proche-emma-fogarty-la-plus-ancienne-survivante-de-l-epidermolyse-bullsosa-lors-du-marathon-irish-life-dublin-2024-a-dublin-en-irlande-le-dimanche-27-octobre-2024-photo-ap-peter-morrison",
-      "date": "2026-11-26T06:32:37+00:00",
-      "date_formatted": "26 November 2026",
-      "source": "20 Minutes Santé",
       "type": "presse"
     },
     {
@@ -341,26 +371,6 @@
       "date_formatted": "24 November 2026",
       "source": "Inserm",
       "type": "science"
-    },
-    {
-      "title": "Sur la piste de Robert Surcouf et de l’« Aurore », navire esclavagiste du XVIIIᵉ siècle, à bord duquel plus de 300 Africains ont été livrés à la mort",
-      "desc": "« L’esclavage en héritage » (1/3). Descendante de celui qui est présenté comme un illustre corsaire, notre journaliste se plonge dans les archives pour retracer le parcours du navire qui a sombré au large du Mozambique. L’enquête éclaire les circonstances de la mort de plusieurs centaines d’Africain",
-      "url": "https://www.lemonde.fr/histoire/article/2026/11/23/sur-la-piste-de-robert-surcouf-et-de-l-aurore-navire-esclavagiste-du-xviii-siecle-a-bord-duquel-plus-de-300-africains-ont-ete-livres-a-la-mort_6814443_4655323.html",
-      "image": "https://img.lemde.fr/2026/11/20/125/0/1500/750/644/322/60/0/b69ee37_upload-1-ipelf668pltr-aurore-1.jpg",
-      "date": "2026-11-23T20:00:04+00:00",
-      "date_formatted": "23 November 2026",
-      "source": "Le Monde Science",
-      "type": "science"
-    },
-    {
-      "title": "Les protocoles d’aide à mourir suscitent des interrogations parmi les soignants : « Il n’existe pas de pilule létale magique, mourir n’est jamais simple »",
-      "desc": "Rendues publiques le 19 novembre, les recommandations de la Haute Autorité de santé sur les substances létales permettant d’appliquer la loi sont diversement accueillies par les médecins et infirmiers, en première ligne face aux demandes de patients. Les décrets d’application du texte sont attendus ",
-      "url": "https://www.lemonde.fr/societe/article/2026/11/23/aide-a-mourir-il-n-existe-pas-de-pilule-letale-magique-mourir-n-est-jamais-simple_6814359_3224.html",
-      "image": "https://img.lemde.fr/2026/11/23/492/0/5901/2950/644/322/60/0/338f388_upload-1-ky8b9c7zlhsy-000-499j9g2.jpg",
-      "date": "2026-11-23T09:08:45+00:00",
-      "date_formatted": "23 November 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
     },
     {
       "title": "Des défis considérables pour endiguer l'épidémie d'Ebola en RDC, selon Handicap International",
