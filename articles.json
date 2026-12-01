@@ -1,16 +1,96 @@
 {
-  "generated_at": "2026-11-30T17:36:52.878383+00:00",
-  "count": 50,
+  "generated_at": "2026-12-01T07:59:43.739089+00:00",
+  "count": 52,
   "articles": [
     {
-      "title": "Le corps de Robert Boulin exhumé 47 ans après sa mort : «Les analyses permettront de fermer un certain nombre de portes»",
-      "desc": "Selon le médecin légiste Bernard Marc, la nouvelle autopsie du corps de l’ancien ministre, exhumé jeudi 26 novembre, pourrait permettre de confirmer ou d’infirmer la piste de la noyade, jusqu’alors privilégiée par les enquêteurs.",
-      "url": "https://www.liberation.fr/societe/police-justice/le-corps-de-robert-boulin-exhume-47-ans-apres-sa-mort-les-analyses-permettront-de-fermer-un-certain-nombre-de-portes-20261130_REB4CL6EDZALHFYWSH56JC3VX4/",
+      "title": "Un octogénaire qui a tué sa femme gravement malade est acquitté une nouvelle fois",
+      "desc": "En 2021, Bernard Pallot avait mortellement étranglé son épouse à sa demande. Celle-ci souffrait de plusieurs pathologies, notamment d’une pathologie pulmonaire chronique et d’ostéoporose.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/01/un-octogenaire-qui-a-tue-sa-femme-gravement-malade-est-acquitte-une-nouvelle-fois_6817154_3224.html",
+      "image": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/882b2d9_upload-1-czkuxeohewln-frame-1276.jpg",
+      "date": "2026-12-01T08:57:21+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "En Russie, une agence sanitaire alerte sur une épidémie de sida \"généralisée\" dans 27 régions",
+      "desc": "L’épidémie de Sida est hors de contrôle en Russie, atteignant un stade épidémique généralisé dans 27 régions sur 85, rapporte Euronews, d'après une agence sanitaire russe. Cette agence sonne l'alerte car, d'après elle, de nombreuses personnes ignorent qu'elles sont infectées.",
+      "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/en-russie-une-agence-sanitaire-alerte-sur-une-epidemie-de-sida-generalisee-dans-27-regions_8285645.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/lUR9ZBIZ4NdOj1Kg6GP3NoKlJSs/0x358:6831x4200/432x243/filters:format(jpg)/2026/12/01/6b0e67f70f327691377459.jpg",
+      "date": "2026-12-01T08:46:58+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Tuerie de Fort Hood : la justice américaine suspend l’exécution de Nidal Hasan",
+      "desc": "Devenu un symbole des errements de l’administration Trump, l’homme qui avait abattu treize militaires sur une base de l’armée américaine en 2009 a obtenu un sursis jusqu’à juin pour contester sa condamnation, à quelques jours de sa mise à mort par un peloton d’exécution.",
+      "url": "https://www.liberation.fr/international/amerique/tuerie-de-fort-hood-la-justice-americaine-suspend-lexecution-de-nidal-hasan-20261201_6OTBEHCGWBGXHFGON6TBIF3OBU/",
       "image": null,
-      "date": "2026-11-30T17:27:11+00:00",
+      "date": "2026-12-01T07:21:32+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Que nous dit le bilan annuel Strava du culte du corps chez les jeunes ?",
+      "desc": "En 2026, les utilisateurs de l’application sportive délaissent les tendances éphémères pour miser sur la musculation, la récupération et la longévité. Quitte à transformer son corps en chantier permanent.",
+      "url": "https://www.liberation.fr/lifestyle/beaute/que-nous-dit-le-bilan-annuel-strava-du-culte-du-corps-chez-les-jeunes-20261201_G7BJZOTAUBECZL6I4UVOPXIKHU/",
+      "image": null,
+      "date": "2026-12-01T07:15:58+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Grippe : La vaccination des éleveurs pour empêcher la contamination des animaux, une « supercherie » ?",
+      "desc": "Contrairement à ce que laissent entendre certains internautes, la transmission des virus entre les animaux et l’homme est documentée, c’est pourquoi la MSA recommande la vaccination des éleveurs",
+      "url": "https://www.20minutes.fr/sante/4266845-20261201-grippe-vaccination-eleveurs-empecher-contamination-animaux-supercherie?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/TjRuU6bcTD2K4HIUcpcGJSk/1200x768_ipa89327463-milan-5-octobre-2026-lancement-de-la-campagne-de-vaccination-dans-les-centres-communautaires-de-la-ville-au-centre-communautaire-des-apennins-situe-au-147-via-appennini-lamberto-bertole-conseiller-pour-le-bien-etre-et-la-sante-sera-present-pour-le-lancement-de-la-campagne-de-vaccination-antigrippale-qui-se-poursuivra-au-cours-des-prochaines-semaines-dans-differents-centres-communautaires-municipaux-fotogramma-ip-apressitaly-ipa89327463-credit-giulia-sciacca-ipa-sipa-2610051124",
+      "date": "2026-12-01T07:02:36+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Où en est l’épidémie du sida en France ?",
+      "desc": "Les associations françaises s’inquiètent d’une persistance des contaminations au VIH et de moyens de lutte en baisse. Le nombre de diagnostics parmi les jeunes a bondi de 41 % en dix ans.",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/ou-en-est-l-epidemie-du-sida-en-france_6816982_4355770.html",
+      "image": "https://img.lemde.fr/2025/04/29/1228/0/7354/3677/644/322/60/0/e879606_ftp-import-images-1-q3uysrh31jbx-5748031-01-06.jpg",
+      "date": "2026-12-01T05:30:20+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Une blogueuse iranienne condamnée à mort pour avoir partagé une photo du site d’impact d’un missile",
+      "desc": "La jeune femme est accusée d’avoir envoyé cette image à des médias iraniens basés à l’étranger. La Cour suprême a confirmé sa condamnation à mort, rendant le risque d’exécution imminent.",
+      "url": "https://www.liberation.fr/international/moyen-orient/une-blogueuse-iranienne-condamnee-a-mort-pour-avoir-partage-une-photo-du-site-dimpact-dun-missile-20261130_ARXLBK4HAZHUPND735TNJDKSGE/",
+      "image": null,
+      "date": "2026-11-30T21:41:01+00:00",
       "date_formatted": "30 November 2026",
       "source": "Libération",
       "type": "presse"
+    },
+    {
+      "title": "Wegovy, Mounjaro : les détournements préoccupants des nouveaux traitements anti-obésité",
+      "desc": "La prise en charge de cette maladie a été transformée par les analogues du GLP-1, suscitant l’engouement pour ces produits, initialement destinés aux diabétiques. Mais les autorités sanitaires et les spécialistes s’inquiètent de mésusages croissants, avec notamment un risque augmenté d’effets indési",
+      "url": "https://www.lemonde.fr/sciences/article/2026/11/30/obesite-derriere-la-ruee-sur-les-nouveaux-traitements-des-detournements-preoccupants_6816681_1650684.html",
+      "image": "https://img.lemde.fr/2026/11/30/977/0/2681/1340/644/322/60/0/7c15811_upload-1-qkoq05jh3pbp-le-monde-science-medecine-glp1-mesusage-illus1-hd.jpg",
+      "date": "2026-11-30T20:00:08+00:00",
+      "date_formatted": "30 November 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Un spot d’information sur l’obésité du laboratoire Lilly suscite la controverse",
+      "desc": "En France comme à l’étranger, des experts s’interrogent sur la légitimité des campagnes menées par des fabricants d’analogues du GLP-1, destinés au traitement de cette maladie.",
+      "url": "https://www.lemonde.fr/sciences/article/2026/11/30/un-spot-d-information-sur-l-obesite-du-laboratoire-lilly-suscite-la-controverse_6816674_1650684.html",
+      "image": "https://img.lemde.fr/2026/11/27/88/0/2858/1429/644/322/60/0/bbdae0f_upload-1-7x1041uzyupz-capture-d-e-cran-2026-11-27-a-16-05-15.jpg",
+      "date": "2026-11-30T19:00:09+00:00",
+      "date_formatted": "30 November 2026",
+      "source": "Le Monde Science",
+      "type": "science"
     },
     {
       "title": "Vers une autorisation du DPIA-A en France ?",
@@ -23,6 +103,16 @@
       "type": "presse"
     },
     {
+      "title": "Primpéran, Lutéran… Pourquoi des dizaines de médicaments ne seront plus commercialisés à partir de mercredi",
+      "desc": "Primpéran, Lutéran et près de 200 présentations de médicaments sortent du remboursement de l’Assurance maladie le 2 décembre… Un coup de balai administratif, mais pas sans conséquence pour les patients",
+      "url": "https://www.20minutes.fr/sante/4266901-20261130-primperan-luteran-pourquoi-dizaines-medicaments-plus-commercialises-partir-mercredi?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/LVEyiv2zSuuZi-9kuqIzrCk/1200x768_illustration-de-medicaments-pillules-gellules",
+      "date": "2026-11-30T16:30:46+00:00",
+      "date_formatted": "30 November 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
       "title": "Des mini-cerveaux humains envoyés dans l’espace pour mieux comprendre Alzheimer : des découvertes majeures en un temps record",
       "desc": "La maladie d’Alzheimer évolue lentement. Les symptômes apparaissent généralement 10 à 20 ans après les lésions cérébrales. Que se passe-t-il dans le cerveau durant cette période ? L’espace nous a permis d'en savoir plus. Des chercheurs ont tenté l’expérience.",
       "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-mini-cerveaux-humains-envoyes-espace-mieux-comprendre-alzheimer-decouvertes-majeures-temps-record-139755/#xtor%3DRSS-8",
@@ -31,26 +121,6 @@
       "date_formatted": "30 November 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Troisième hiver à Gaza : comment accepter que des milliers d’enfants tremblent dans la boue, attendant la prochaine tempête ?",
-      "desc": "Une assistante nutrition au sein d’Action contre la faim témoigne du quotidien particulièrement cruel des Gazaouis souffrant du froid et de l’humidité, vecteurs de nombreuses pathologies. L’association demande à Israël de laisser passer de l’aide logistique pour réparer leurs tentes et abris.",
-      "url": "https://www.liberation.fr/idees-et-debats/tribunes/troisieme-hiver-a-gaza-comment-accepter-que-des-milliers-denfants-tremblent-dans-la-boue-attendant-la-prochaine-tempete-20261130_EVCJC2D5FBCUHIMKCJNKSJ5USI/",
-      "image": null,
-      "date": "2026-11-30T16:03:52+00:00",
-      "date_formatted": "30 November 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Philippe Lejeune, une vie pour l’autobiographie",
-      "desc": "Le spécialiste de l’écriture de soi et fondateur de l’Association pour l’autobiographie est mort le 17 novembre.",
-      "url": "https://www.liberation.fr/culture/livres/philippe-lejeune-une-vie-pour-lautobiographie-20261130_TQXQXJVESFDJ5HZT7C46EX2R6I/",
-      "image": null,
-      "date": "2026-11-30T15:20:24+00:00",
-      "date_formatted": "30 November 2026",
-      "source": "Libération",
-      "type": "presse"
     },
     {
       "title": "Vitamine D : prise tous les jours, elle réduit de 12 % la mortalité par cancer. En grosse dose une fois par mois, non",
@@ -173,16 +243,6 @@
       "type": "science"
     },
     {
-      "title": "Manifestation du 28 novembre : Face aux gaz lacrymogènes, « je me sécurise comme je peux », témoigne une femme CRS",
-      "desc": "Les témoignages de manifestantes faisant état de troubles gynécologiques après l’exposition aux gaz lacrymogènes ont de quoi inquiéter celles qui sont le plus souvent exposées dans le cadre de leur métier",
-      "url": "https://www.20minutes.fr/societe/4265601-20261128-manifestation-28-novembre-face-gaz-lacrymogenes-securise-comme-peux-temoigne-femme-crs?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/WB0QzSQkT7GucJZkso-HLyk/1200x768_strasbourg-france-5-novembre-2026-les-manifestants-se-sont-rassembles-dans-le-cadre-d-une-journee-de-greve-nationale-pour-protester-contre-la-hausse-du-cout-de-la-vie-la-mobilisation-a-rassemble-des-membres-du-syndicat-des-etudiants-et-des-lyceens-des-slogans-antipoliciers-visant-le-crs-et-la-police-nationale-notamment-acab-all-cops-are-bastards-faisaient-partie-de-l-atmosphere-de-protestation-le-rassemblement-principal-etait-prevu-pour-14-h-00-sur-la-place-de-la-republique-biau-christine-sipa-07510-credit-christine-biau-sipa-2611161618",
-      "date": "2026-11-28T07:07:36+00:00",
-      "date_formatted": "28 November 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Pourquoi la rougeole, maladie humaine la plus contagieuse connue, flambe de nouveau dans de nombreux pays",
       "desc": "A la suite d’un affaiblissement de la couverture vaccinale sous l’effet des discours et politiques antivax, la rougeole s’étend notamment en Amérique du Nord. Mais la France n’est pas non plus à l’abri.",
       "url": "https://www.lemonde.fr/planete/article/2026/11/27/pourquoi-la-rougeole-maladie-humaine-la-plus-contagieuse-connue-flambe-de-nouveau-dans-de-nombreux-pays_6815908_3244.html",
@@ -190,16 +250,6 @@
       "date": "2026-11-27T18:00:05+00:00",
       "date_formatted": "27 November 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "La couverture vaccinale des adolescents contre le papillomavirus reste loin de l'objectif, après une campagne 2025-2026 au bilan stable selon Santé publique France",
-      "desc": "Dans la génération née en 2013, 53% des filles et 45% des garçons ont reçu au moins une dose de vaccin contre ce virus, principale cause du cancer du col de l'utérus, alors qu'une couverture de 80% est visée à l'horizon 2030, déplore l'agence.",
-      "url": "https://www.franceinfo.fr/sante/vaccins/la-couverture-vaccinale-des-adolescents-contre-le-papillomavirus-reste-loin-de-l-objectif-apres-une-campagne-2025-2026-au-bilan-stable-selon-sante-publique-france_8303136.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/0tdyJ0u319ity_pdMzOanwzVSHc/0x491:4724x3149/432x243/filters:format(jpg)/2026/11/27/6b09850fd0881734312289.jpg",
-      "date": "2026-11-27T16:34:16+00:00",
-      "date_formatted": "27 November 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -231,16 +281,6 @@
       "date_formatted": "27 November 2026",
       "source": "Le Monde Science",
       "type": "science"
-    },
-    {
-      "title": "Les hospitalisations de jeunes pour tentatives de suicide ou automutilations encore en hausse en 2025, surtout chez les femmes",
-      "desc": "Parmi les 82 655 personnes hospitalisées au moins une fois pour ce motif l'an dernier (+3%), les deux tiers étaient des femmes.",
-      "url": "https://www.franceinfo.fr/sante/les-hospitalisations-des-jeunes-femmes-pour-tentatives-de-suicide-ou-automutilations-encore-en-hausse-en-2025_8302632.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/ZmmzOwE7LK-xCuItNm9KJbXzUAs/0x52:4314x2478/432x243/filters:format(jpg)/2026/11/27/6b09359bc2ff0204053945.jpg",
-      "date": "2026-11-27T09:41:02+00:00",
-      "date_formatted": "27 November 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "Tentatives de suicide, automutilations… Les hospitalisations de jeunes femmes encore en hausse en 2025",
@@ -333,16 +373,6 @@
       "type": "science"
     },
     {
-      "title": "VIH/sida : la chute des financements internationaux fragilise la lutte contre l’épidémie, pointe l’Onusida",
-      "desc": "Si le nombre de morts liés au sida dans le monde est tombé à son niveau le plus bas depuis plus de deux décennies, les financements internationaux des programmes de lutte ont baissé de 18 % en 2025, alerte le programme commun de l’ONU sur le VIH.",
-      "url": "https://www.lemonde.fr/international/article/2026/11/24/vih-sida-la-chute-des-financements-internationaux-fragilise-la-lutte-contre-l-epidemie-pointe-l-onusida_6814760_3210.html",
-      "image": "https://img.lemde.fr/2026/11/24/394/0/4721/2360/644/322/60/0/34e7414_upload-1-cqdlrh046jrk-2025-03-11t071919z-887998235-rc2h3dafnt9q-rtrmadp-3-usa-trump-kenya.JPG",
-      "date": "2026-11-24T13:28:36+00:00",
-      "date_formatted": "24 November 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
       "title": "Pourquoi les femmes cicatrisent plus vite",
       "desc": "Le renouvellement des cellules souches cutanées s'avère mieux coordonné sous l'effet des œstrogènes.",
       "url": "https://www.sciencesetavenir.fr/sante/pourquoi-les-femmes-cicatrisent-plus-vite_196255?xtor=RSS-16",
@@ -351,16 +381,6 @@
       "date_formatted": "24 November 2026",
       "source": "Sciences & Avenir",
       "type": "science"
-    },
-    {
-      "title": "L’alcool, toujours un fléau sur les routes, en hausse d’expérimentation chez les mineurs",
-      "desc": "Si la consommation d’alcool a baissé chez les adultes, elle reste un danger sur la route et joue un rôle dans un quart des accidents mortels en 2025, selon une étude de l’Observatoire français des drogues et des tendances addictives.",
-      "url": "https://www.lemonde.fr/societe/article/2026/11/24/l-alcool-toujours-un-fleau-sur-les-routes-en-hausse-d-experimentation-chez-les-mineurs_6814713_3224.html",
-      "image": "https://img.lemde.fr/2026/11/24/620/0/7441/3720/644/322/60/0/674380e_upload-1-yqtvybss9jze-000-94kj9nq.jpg",
-      "date": "2026-11-24T06:46:25+00:00",
-      "date_formatted": "24 November 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
     },
     {
       "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
