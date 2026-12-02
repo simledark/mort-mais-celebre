@@ -1,13 +1,163 @@
 {
-  "generated_at": "2026-12-01T07:59:43.739089+00:00",
-  "count": 52,
+  "generated_at": "2026-12-02T09:37:34.568556+00:00",
+  "count": 57,
   "articles": [
     {
-      "title": "Un octogénaire qui a tué sa femme gravement malade est acquitté une nouvelle fois",
-      "desc": "En 2021, Bernard Pallot avait mortellement étranglé son épouse à sa demande. Celle-ci souffrait de plusieurs pathologies, notamment d’une pathologie pulmonaire chronique et d’ostéoporose.",
+      "title": "Une nouvelle théorie relance le débat sur l’apparition du dioxygène dans l’atmosphère",
+      "desc": "Une forte éruption de magma est-elle à l’origine de la période dite de « Grande Oxydation » ? Une équipe sino-néerlandaise a mis en évidence que la roche en fusion peut absorber bien plus d’oxygène que ne le prévoient les règles de géochimie classique.",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/02/une-nouvelle-theorie-relance-le-debat-sur-l-apparition-du-dioxygene-dans-l-atmosphere_6817501_1650684.html",
+      "image": "https://img.lemde.fr/2026/11/30/32/732/1338/669/644/322/60/0/48562a5_upload-1-qw7ln0yhspvr-scie-4826-formationatmopshere.png",
+      "date": "2026-12-02T08:30:04+00:00",
+      "date_formatted": "2 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Alain Carpentier, chirurgien français, pionnier du cœur artificiel, est mort à l’âge de 93 ans",
+      "desc": "Le chirurgien avait créé, avec l’industriel Jean-Luc Lagardère, la société Carmat, qui commercialisait des cœurs artificiels qu’il avait réussi à mettre au point après des années de recherches.",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/02/alain-carpentier-chirurgien-francais-pionnier-du-c-ur-artificiel-est-mort-a-l-age-de-93-ans_6817498_1651302.html",
+      "image": "https://img.lemde.fr/2015/01/19/164/0/3432/1716/644/322/60/0/d6e3998_5770831-01-06.jpg",
+      "date": "2026-12-02T07:59:28+00:00",
+      "date_formatted": "2 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Mort à 93 ans du chirurgien Alain Carpentier, pionnier du cœur artificiel",
+      "desc": "Le chercheur français Alain Carpentier est mort mardi 1er décembre. Ancien président de l’Académie des sciences, il avait révolutionné la chirurgie cardiaque.",
+      "url": "https://www.liberation.fr/societe/sante/mort-a-93-ans-du-chirurgien-alain-carpentier-pionnier-du-coeur-artificiel-20261202_3GMIBYZJRRHZHLZKTY4BBNRW5Q/",
+      "image": null,
+      "date": "2026-12-02T07:46:42+00:00",
+      "date_formatted": "2 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Le chirurgien Alain Carpentier, pionnier du cœur artificiel, est mort à 93 ans",
+      "desc": "Le professeur Alain Carpentier, concepteur du cœur artificiel Carmat et pionnier des valves cardiaques d’origine animale, est mort à 93 ans. La chirurgie cardiaque perd l’un de ses plus grands inventeurs",
+      "url": "https://www.20minutes.fr/high-tech/sciences/4267252-20261202-chirurgien-alain-carpentier-pionnier-coeur-artificiel-mort-93-ans?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/XoCMtlyhQeWauaXTqpYzcCk/1200x768_alain-carpentier-alain-carpentier-specialiste-francais-de-la-transplantation-cardiaque-le-professeur-jean-noel-fabiani-chef-du-departement-de-chirurgie-cardiovasculaire-et-de-transplantation-d-organes-a-l-hopital-europeen-georges-pompidou-de-paris-le-professeur-christian-latremouille-membre-du-service-et-la-ministre-francaise-des-affaires-sociales-et-de-la-sante-marisol-touraine-donnent-une-conference-de-presse-a-paris-apres-que-l-equipe-a-realise-le-premier-essai-humain-d-un-c-ur-artificiel-le-18-decembre-l-equipement-concu-pour-pallier-la-penurie-mondiale-de-donneurs-de-greffons-a-ete-produit-par-la-societe-biomedicale-carmat-une-start-up-financee-par-le-groupe-spatial-et-de-defense-europeen-eads-carpentier-est-le-cofondateur-de-carmat-la-societe-biomedicale-francaise-qui-a-concu-le-prototype-paris-france-21-12-2013-witt-choix034-credit-witt-sipa-1312211718",
+      "date": "2026-12-02T07:36:48+00:00",
+      "date_formatted": "2 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Le chirurgien français Alain Carpentier, concepteur du cœur artificiel Carmat, est mort à l'âge de 93 ans",
+      "desc": "Marquée par des revers techniques et financiers, l'entreprise de prothèse cardiaque qu'il avait créée a été placée en liquidation judiciaire début 2026.",
+      "url": "https://www.franceinfo.fr/sante/le-chirurgien-francais-alain-carpentier-concepteur-du-c-ur-artificiel-carmat-est-mort-a-l-age-de-93-ans_8310594.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/0-WmSwg3nP5i_6gu04M0jptgNCU/0x106:1024x682/432x243/filters:format(jpg)/2026/12/02/6b0fb5176950b443980962.jpg",
+      "date": "2026-12-02T07:12:13+00:00",
+      "date_formatted": "2 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Mort à 96 ans du milliardaire Warren Buffett, immense fortune bon cœur",
+      "desc": "Il réclamait d’être taxé, donnait par millions et n’avait jamais quitté le Nebraska : l’homme d’affaires américain à la richesse colossale s’était construit une réputation de génie de l’investissement en pariant sur le long terme. Il est mort le 1er décembre à 96 ans.",
+      "url": "https://www.liberation.fr/economie/mort-a-96-ans-du-milliardaire-warren-buffett-immense-fortune-bon-coeur-20261202_IALKEQIWSVCI5H7PKF75YQLAKY/",
+      "image": null,
+      "date": "2026-12-02T07:09:55+00:00",
+      "date_formatted": "2 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Israël, mort de Warren Buffet, menace de 49.3 sur le budget… L’actu de ce mercredi 2 décembre au matin",
+      "desc": "La rédaction de «Libération» compile les principales infos de ce mercredi 2 décembre.",
+      "url": "https://www.liberation.fr/international/europe/israel-mort-de-warren-buffet-menace-de-49-3-sur-le-budget-lactu-de-ce-mercredi-2-decembre-au-matin-20261202_LVCLFHB47JHNRAWVBMGJUG2FT4/",
+      "image": null,
+      "date": "2026-12-02T06:48:44+00:00",
+      "date_formatted": "2 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "REPORTAGE. \"A plus de 39°C, la jument est tombée\" : en France, des centaines de chevaux contaminés par le virus du Nil occidental en 2026",
+      "desc": "Transmise par les moustiques, cette maladie a particulièrement circulé en France cette année. Si elle a touché près de 250 humains, elle a aussi provoqué plus de 450 cas chez les chevaux, avec des conséquences parfois graves pour les animaux.",
+      "url": "https://www.franceinfo.fr/sante/maladie/reportage-a-plus-de-39-c-la-jument-est-tombee-en-france-des-centaines-de-chevaux-contamines-par-le-virus-du-nil-occidental-en-2026_8309874.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/fI4Dpz3JhgF001TVwRqTgSWWiRU/0x433:4624x3034/432x243/filters:format(jpg)/2026/12/01/6b0f04f8a6fbf002463298.jpg",
+      "date": "2026-12-02T06:12:50+00:00",
+      "date_formatted": "2 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Ce n'est pas forcément après 60 ans : le vieillissement s’accélère avant, des chercheurs identifient un point de bascule à cet âge précis",
+      "desc": "Une étude a identifié un point d’inflexion où le vieillissement s’accélère. Dans le corps, cela se traduit par un remodelage important de nombreux tissus. Et il survient plus tôt qu’on ne le pense.",
+      "url": "https://www.futura-sciences.com/sante/actualites/vieillissement-ce-nest-pas-forcement-apres-60-ans-vieillissement-accelere-avant-chercheurs-identifient-point-bascule-cet-age-precis-139797/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/1/5/3/153b48efbd_50264192_veillissement-femme.jpg",
+      "date": "2026-12-02T05:38:19+00:00",
+      "date_formatted": "2 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "L'Inserm a mené une modélisation du virus Ebola pour freiner l'épidémie en République démocratique du Congo",
+      "desc": "En croisant les données de mobilité aérienne et terrestre avec l'état des systèmes de santé, les chercheurs ont identifié onze pays africains à haut risque d'importation du virus. Ces travaux permettent d'orienter les priorités de surveillance sanitaire.",
+      "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-inserm-a-mene-une-modelisation-du-virus-ebola-pour-freiner-l-epidemie-en-republique-democratique-du-congo_8309883.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/sBnfQpDNZ9Ao2xvitn2-ZfXUNA4/0x0:3600x2025/432x243/filters:format(jpg)/2026/06/10/6a296c49842a9468712026.jpg",
+      "date": "2026-12-01T18:30:35+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "En 1996, une révolution médicale a changé le cours de l’épidémie de sida : voici ce qu’elle a rendu possible",
+      "desc": "On ne guérit toujours pas du VIH mais, aujourd'hui, on n'en meurt beaucoup moins et on vieillit avec. La trithérapie a renversé la donne en 1996, avec des traitements capables de rendre le virus indétectable, donc intransmissible. Comment une combinaison de trois molécules a-t-elle transformé...",
+      "url": "https://www.futura-sciences.com/sante/actualites/sida-1996-revolution-medicale-change-cours-epidemie-sida-voici-ce-quelle-rendu-possible-139787/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/e/9/7/e97feb6a48_50264177_vih-sida-antiretroviraux.jpg",
+      "date": "2026-12-01T16:28:11+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
+      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
+      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
+      "image": null,
+      "date": "2026-12-01T16:00:41+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Suède : Il est victime d’une erreur de diagnostic et doit subir une ablation du pénis, de la vessie et de la prostate",
+      "desc": "Un patient suédois que les médecins croyaient atteint d’un cancer de la prostate souffrait en fait d’un carcinome épidermoïde identifié sept mois plus tard alors que le diagnostic aurait pu intervenir dès le départ, raconte Bulletin",
+      "url": "https://www.20minutes.fr/monde/4267164-20261201-suede-victime-erreur-diagnostic-doit-subir-ablation-penis-vessie-prostate?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/oUUC6l5ISx-JV0WGWjARSCk/1200x768_illustration-d-une-operation-de-chirurgie",
+      "date": "2026-12-01T14:58:50+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Poitiers : Les soignants de l’hôpital organisent une journée de sensibilisation à la santé masculine",
+      "desc": "Des oncologues, des urologues et des radiothérapeutes étaient présents mercredi pour échanger avec le public autour des cancers masculins, comme le rapporte le site du CHU de Poitiers",
+      "url": "https://www.20minutes.fr/sante/4267077-20261201-poitiers-soignants-hopital-organisent-journee-sensibilisation-sante-masculine?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/3sGwreNWRiGtSOgB3kfw0ik/1200x768_trois-hommes-sont-juges-a-partir-de-ce-lundi-pour-avoir-violemment-agresse-un-medecin-a-boulogne-billancourt-en-octobre-2020-illustration",
+      "date": "2026-12-01T13:45:37+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Faire connaître la PrEP : « Limiter l’information aux seules personnes considérées comme à risque face au VIH serait une erreur »",
+      "desc": "A l’occasion de la Journée mondiale de lutte contre le sida, des médecins spécialistes du VIH déplorent, dans une tribune au « Monde », la méconnaissance générale de la PrEP en France, pourtant devenue un outil essentiel de la lutte contre la propagation du virus. Ils revendiquent sa démocratisation",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/01/faire-connaitre-la-prep-limiter-l-information-aux-seules-personnes-considerees-comme-a-risque-face-au-vih-serait-une-erreur_6817190_1651302.html",
+      "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/16725db_upload-1-fstl8ibx7rsh-frame-895.jpg",
+      "date": "2026-12-01T12:30:08+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Un homme de 80 ans qui avait tué sa femme gravement malade, à sa demande, est acquitté une nouvelle fois",
+      "desc": "En 2021, Bernard Pallot avait mortellement étranglé son épouse, qui souffrait de plusieurs pathologies, notamment d’une pathologie pulmonaire chronique et d’ostéoporose.",
       "url": "https://www.lemonde.fr/societe/article/2026/12/01/un-octogenaire-qui-a-tue-sa-femme-gravement-malade-est-acquitte-une-nouvelle-fois_6817154_3224.html",
       "image": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/882b2d9_upload-1-czkuxeohewln-frame-1276.jpg",
-      "date": "2026-12-01T08:57:21+00:00",
+      "date": "2026-12-01T08:57:20+00:00",
       "date_formatted": "1 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
@@ -20,26 +170,6 @@
       "date": "2026-12-01T08:46:58+00:00",
       "date_formatted": "1 December 2026",
       "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Tuerie de Fort Hood : la justice américaine suspend l’exécution de Nidal Hasan",
-      "desc": "Devenu un symbole des errements de l’administration Trump, l’homme qui avait abattu treize militaires sur une base de l’armée américaine en 2009 a obtenu un sursis jusqu’à juin pour contester sa condamnation, à quelques jours de sa mise à mort par un peloton d’exécution.",
-      "url": "https://www.liberation.fr/international/amerique/tuerie-de-fort-hood-la-justice-americaine-suspend-lexecution-de-nidal-hasan-20261201_6OTBEHCGWBGXHFGON6TBIF3OBU/",
-      "image": null,
-      "date": "2026-12-01T07:21:32+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Que nous dit le bilan annuel Strava du culte du corps chez les jeunes ?",
-      "desc": "En 2026, les utilisateurs de l’application sportive délaissent les tendances éphémères pour miser sur la musculation, la récupération et la longévité. Quitte à transformer son corps en chantier permanent.",
-      "url": "https://www.liberation.fr/lifestyle/beaute/que-nous-dit-le-bilan-annuel-strava-du-culte-du-corps-chez-les-jeunes-20261201_G7BJZOTAUBECZL6I4UVOPXIKHU/",
-      "image": null,
-      "date": "2026-12-01T07:15:58+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -63,17 +193,7 @@
       "type": "presse"
     },
     {
-      "title": "Une blogueuse iranienne condamnée à mort pour avoir partagé une photo du site d’impact d’un missile",
-      "desc": "La jeune femme est accusée d’avoir envoyé cette image à des médias iraniens basés à l’étranger. La Cour suprême a confirmé sa condamnation à mort, rendant le risque d’exécution imminent.",
-      "url": "https://www.liberation.fr/international/moyen-orient/une-blogueuse-iranienne-condamnee-a-mort-pour-avoir-partage-une-photo-du-site-dimpact-dun-missile-20261130_ARXLBK4HAZHUPND735TNJDKSGE/",
-      "image": null,
-      "date": "2026-11-30T21:41:01+00:00",
-      "date_formatted": "30 November 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Wegovy, Mounjaro : les détournements préoccupants des nouveaux traitements anti-obésité",
+      "title": "Ozempic, Wegovy, Mounjaro : les détournements préoccupants des nouveaux traitements anti-obésité",
       "desc": "La prise en charge de cette maladie a été transformée par les analogues du GLP-1, suscitant l’engouement pour ces produits, initialement destinés aux diabétiques. Mais les autorités sanitaires et les spécialistes s’inquiètent de mésusages croissants, avec notamment un risque augmenté d’effets indési",
       "url": "https://www.lemonde.fr/sciences/article/2026/11/30/obesite-derriere-la-ruee-sur-les-nouveaux-traitements-des-detournements-preoccupants_6816681_1650684.html",
       "image": "https://img.lemde.fr/2026/11/30/977/0/2681/1340/644/322/60/0/7c15811_upload-1-qkoq05jh3pbp-le-monde-science-medecine-glp1-mesusage-illus1-hd.jpg",
@@ -213,26 +333,6 @@
       "type": "science"
     },
     {
-      "title": "Et si le chêne favorisait la multiplication des tiques ?",
-      "desc": "Des chercheurs de l’Institut des écosystèmes de Carry, près de New York, viennent de trouver comment prévoir les risques de maladie de Lyme, simplement en étudiant les forêts.",
-      "url": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/et-si-le-chene-favorisait-la-multiplication-des-tiques_8250514.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/zmemNYd8FO_6oVhjcnJ34fcqUNc/0x111:2119x1302/432x243/filters:format(jpg)/2026/11/25/6b07335c42283328929573.jpg",
-      "date": "2026-11-29T09:00:03+00:00",
-      "date_formatted": "29 November 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "\"Les virus circulent et ça ne va pas s'arranger avec le froid\" : ils veulent éviter la grippe pendant les fêtes",
-      "desc": "La grippe progresse plus vite que prévu. Sept régions sont déjà en pré-épidémie. Les autorités sanitaires appellent encore plus les plus fragiles à se faire vacciner sans tarder, d’autant que le covid et la bronchiolite font aussi partie des virus qui circulent.",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/les-virus-circulent-et-ca-ne-va-pas-s-arranger-avec-le-froid-ils-veulent-eviter-la-grippe-pendant-les-fetes_8304675.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/mtDT0M2rABUgh9iK0O9hw4KsRAA/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/28/6b0ad29a0f979182144239.jpg",
-      "date": "2026-11-28T14:14:51+00:00",
-      "date_formatted": "28 November 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Avec le recul de la vaccination, des maladies oubliées font un inquiétant retour",
       "desc": "La pandémie de Covid-19 a porté un coup aux programmes de vaccination. Depuis, les retards s'accumulent et les financements diminuent. De la rougeole à la poliomyélite en passant par la diphtérie, plusieurs maladies infectieuses profitent de ces failles pour regagner du terrain. Les scientifiques s'",
       "url": "https://www.sciencesetavenir.fr/sante/vaccination-l-inquietant-retour-des-maladies-oubliees_196281?xtor=RSS-16",
@@ -313,16 +413,6 @@
       "type": "presse"
     },
     {
-      "title": "Des laits infantiles vendus en France sont contaminés par des PFAS interdits et cancérogènes",
-      "desc": "Pour la première fois, des analyses sur des laits infantiles vendus en France révèlent la présence de polluants éternels. Du PFOS, interdit depuis 2009 a ainsi été retrouvé dans 24 % des échantillons testés.",
-      "url": "https://www.lemonde.fr/planete/article/2026/11/26/des-laits-infantiles-vendus-en-france-sont-contamines-par-des-pfas-interdits-et-cancerogenes_6815474_3244.html",
-      "image": "https://img.lemde.fr/2026/11/25/500/0/6000/3000/644/322/60/0/3b13464_upload-1-xhbc8vgzuups-000-94g22ke-1.jpg",
-      "date": "2026-11-26T06:00:19+00:00",
-      "date_formatted": "26 November 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
       "title": "Le rein comme on ne l’a jamais vu à l’échographie",
       "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
       "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
@@ -330,36 +420,6 @@
       "date": "2026-11-25T23:30:19+00:00",
       "date_formatted": "25 November 2026",
       "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "La grippe s’installe en France, où la majorité des régions de l’Hexagone sont passées en pré-épidémie",
-      "desc": "La circulation des virus grippaux s’intensifie et les recours aux soins apparaissent globalement « à des niveaux toujours supérieurs à ceux de l’année précédente à la même période », constate Santé publique France.",
-      "url": "https://www.lemonde.fr/societe/article/2026/11/25/la-grippe-s-installe-en-france-ou-la-majorite-des-regions-de-l-hexagone-sont-passees-en-pre-epidemie_6815156_3224.html",
-      "image": "https://img.lemde.fr/2026/05/26/250/0/3000/1500/644/322/60/0/c3c5cc0_upload-1-6zj15hmhp6kd-frame-645.jpg",
-      "date": "2026-11-25T18:33:07+00:00",
-      "date_formatted": "25 November 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Grippe : Sept régions de l’Hexagone désormais en pré-épidémie",
-      "desc": "La grippe gagne du terrain : selon Santé publique France, sept régions sont en pré-épidémie, le Covid progresse aussi et la vaccination des personnes à risque est plus que jamais recommandée",
-      "url": "https://www.20minutes.fr/sante/4265772-20261125-grippe-sept-regions-hexagone-desormais-pre-epidemie?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/LWO8SyPkQ0KbwXy8WrezLSk/1200x768_11-novembre-2026-basse-saxe-hanovre-une-seringue-contenant-le-vaccin-antigrippal-efluelda-est-brandie-devant-un-bras-lors-d-un-evenement-public-de-vaccination-au-ministere-de-la-sante-le-ministere-fait-la-promotion-de-la-vaccination-antigrippale-en-basse-saxe-photo-julian-stratenschulte-dpa-urn-newsml-dpa-com-20090101-261111-99-244379-julian-stratenschulte-dpa-sipa-2611111441",
-      "date": "2026-11-25T17:28:14+00:00",
-      "date_formatted": "25 November 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Parkinson : l’Observatoire national révèle de fortes disparités en France, voici les départements les plus touchés",
-      "desc": "Le premier Observatoire national de la maladie de Parkinson met en lumière de fortes disparités entre les départements français : l’Indre, la Vienne, la Somme ou encore l’Aveyron affichent des taux de maladie de Parkinson nettement supérieurs à la moyenne nationale. Si le vieillissement de la...",
-      "url": "https://www.futura-sciences.com/sante/actualites/parkinson-parkinson-observatoire-national-revele-fortes-disparites-france-voici-departements-plus-touches-139606/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/8/0/1/801caf75f7_50263849_france-regions-touchees-parkinson-1920.jpg",
-      "date": "2026-11-25T13:17:35+00:00",
-      "date_formatted": "25 November 2026",
-      "source": "Futura Santé",
       "type": "science"
     },
     {
@@ -459,16 +519,6 @@
       "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/17/cover-r4x3w1200-6afccdaf73eff-deadc1e676c01439e248d2bdd04037b5d8d00470-jpg.jpg",
       "date": "2026-11-18T13:02:55+00:00",
       "date_formatted": "18 November 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Gaz lacrymogène et douleurs gynécologiques, le vide scientifique",
-      "desc": "Les gaz lacrymogènes ont-ils un impact sur la santé reproductive ? Ce sujet représente un réel vide scientifique, malgré les milliers de témoignages exprimés depuis le début des manifestations.",
-      "url": "https://www.sciencesetavenir.fr/sante/quel-est-l-impact-du-gaz-lacrymogene-sur-la-sante-gynecologique_196183?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/17/cover-r4x3w1200-6afc6b0763808-anton-karliner-sipa.jpg",
-      "date": "2026-11-17T15:20:10+00:00",
-      "date_formatted": "17 November 2026",
       "source": "Sciences & Avenir",
       "type": "science"
     },
