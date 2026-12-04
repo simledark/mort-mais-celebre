@@ -1,16 +1,146 @@
 {
-  "generated_at": "2026-12-04T09:20:36.647823+00:00",
-  "count": 65,
+  "generated_at": "2026-12-04T19:59:24.766161+00:00",
+  "count": 71,
   "articles": [
     {
-      "title": "Un incident sur un site nucléaire russe fait cinq morts",
-      "desc": "Les faits se seraient produits dans un institut de recherche installé à Sarov, à 400 km de Moscou.",
-      "url": "https://www.liberation.fr/international/europe/un-incident-sur-un-site-nucleaire-fait-cinq-morts-20261204_3JVJYJOIXNDNDPDH36ZVXFVAJI/",
+      "title": "Chahuté en Guadeloupe, Jordan Bardella dénonce un «guet-apens» et des «manquements» de l’Etat",
+      "desc": "Le dirigeant d’extrême droite devait être interviewé jeudi lors du JT de Guadeloupe la Première. Des gendarmes, arrivés tardivement selon lui, ont dû faire usage de gaz lacrymogènes pour disperser des militants.",
+      "url": "https://www.liberation.fr/politique/bardella-nest-pas-le-bienvenu-ici-le-president-du-rn-chahute-en-guadeloupe-sur-le-chemin-dun-plateau-tele-20261204_344B5EHZEVHYVC2K7GGPFP5QAI/",
       "image": null,
-      "date": "2026-12-04T09:10:10+00:00",
+      "date": "2026-12-04T19:41:18+00:00",
       "date_formatted": "4 December 2026",
       "source": "Libération",
       "type": "presse"
+    },
+    {
+      "title": "Fumer du cannabis est \"probablement cancérogène\", selon une étude de l'OMS",
+      "desc": "Le cannabis fumé n'avait jusqu'à présent jamais fait l'objet d'une évaluation de son éventuel danger par le Centre international de recherche sur le cancer.",
+      "url": "https://www.franceinfo.fr/sante/fumer-du-cannabis-est-probablement-cancerogene-selon-une-etude-de-l-oms_8315280.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/ML4etVw59dxz3QeQ1YBda5woVSU/0x293:5000x3106/432x243/filters:format(jpg)/2026/12/04/6b1300ea3a530158741194.jpg",
+      "date": "2026-12-04T19:39:10+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Un enfant de 7 ans suspecté de violences sexuelles dans une maternelle du Haut-Rhin",
+      "desc": "Le garçon, qui avait 4 ans au moment des faits qui lui sont reprochés, ne pourra pas être poursuivi compte tenu de son âge. Il a été scolarisé dans une autre école cette année.",
+      "url": "https://www.liberation.fr/societe/police-justice/un-enfant-de-7-ans-suspecte-de-violences-sexuelles-dans-une-maternelle-du-haut-rhin-20261204_ZVKHTFENLJCI7EFEOPAXYHCR4U/",
+      "image": null,
+      "date": "2026-12-04T18:53:27+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Le gouvernement lance le premier programme national de recherche sur la prévention en santé : « Nombre de maladies pourraient être évitées ou traitées plus tôt »",
+      "desc": "En agissant sur les facteurs modifiables, tels que le tabac ou les polluants, 80 % des maladies cardio-vasculaires et près de 40 % des cancers pourraient être évités. Avec un budget de 62,5 millions d’euros sur cinq ans, le plan annoncé vendredi permettra notamment d’identifier les expositions évita",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/04/le-gouvernement-lance-le-premier-programme-national-de-recherche-sur-la-prevention-en-sante-nombre-de-maladies-pourraient-etre-evitees-ou-traitees-plus-tot_6818284_1650684.html",
+      "image": "https://img.lemde.fr/2026/12/04/368/0/4417/2208/644/322/60/0/6f23814_upload-1-uiradwrccgsa-afp-20240118-34fr9ex-v3-highres-francecorsicademographicsfamilychildrenmaternit.jpg",
+      "date": "2026-12-04T18:30:00+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Maladie de Charcot : à 58 ans, cette ancienne chanteuse a réussi à chanter de nouveau grâce à un implant",
+      "desc": "384 électrodes plantées dans le cerveau. Une femme de 58 ans qui pleure de joie en entendant sa propre voix chanter de nouveau. L'implant cérébral vient de franchir une frontière que personne n'osait vraiment espérer si tôt. Voici ce que cette avancée change concrètement.",
+      "url": "https://www.futura-sciences.com/sante/actualites/maladie-charcot-maladie-charcot-58-ans-cette-ancienne-chanteuse-reussi-chanter-nouveau-grace-implant-k8p9-139824/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/0/f/e/0fe82821ba_50264236_maladie-charcot-implant-voix.jpg",
+      "date": "2026-12-04T18:00:00+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Oui, fumer du cannabis est « probablement cancérogène », annoncent 20 experts internationaux",
+      "desc": "Le Centre international de recherche sur le cancer (CIRC), agence de l’OMS, classe le cannabis fumé sans tabac comme « probablement cancérogène ». Cette évaluation est publiée dans The Lancet Oncology",
+      "url": "https://www.20minutes.fr/sante/4267971-20261204-oui-fumer-cannabis-probablement-cancerogene-annoncent-20-experts-internationaux?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/esYBFl4XSi2TLgYPJ6Lnwik/1200x768_11-juin-2026-berlin-une-femme-tient-un-joint-dans-ses-mains-a-la-foire-du-cannabis-mary-jane-berlin-environ-700-exposants-presentent-des-produits-lies-au-cannabis-photo-jens-kalaene-dpa-ur-newsml-dpa-com-20090101-260616-99-754434-jens-kalaene-dpa-sipa-2606161550",
+      "date": "2026-12-04T17:17:09+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "«Etre français, ce n’est pas être blanc» : aux Invalides, le vibrant discours de la mère de Pengo Bossio Wangi",
+      "desc": "L’hommage national au jeune homme mort sous les balles de Kevin Tessier, le 23 octobre à Trappes, s’est déroulé ce vendredi matin. Deux médailles lui ont été remises à titre posthume. Sébastien Lecornu a appelé à «regarder en face le racisme qui tue».",
+      "url": "https://www.liberation.fr/societe/police-justice/etre-francais-ce-nest-pas-etre-blanc-aux-invalides-le-vibrant-discours-de-la-mere-de-pengo-bossio-wangi-20261204_FP3IGGTG35BT5DSRLCTBMNFIWQ/",
+      "image": null,
+      "date": "2026-12-04T16:44:22+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Vieillissement : la mémoire décline de moins en moins vite",
+      "desc": "Les générations plus tardives atteignent le troisième âge avec une meilleure mémoire, et celle-ci se dégrade plus lentement par la suite, repoussant le risque de démence.",
+      "url": "https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/03/cover-r4x3w1200-6b118a1bb2fe5-afp-20140515-288371-v1-highres-senior.jpg",
+      "date": "2026-12-04T16:12:15+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Qu'est-ce que le virus respiratoire syncytial, cette maladie très contagieuse qui fait revenir le masque dans les hôpitaux parisiens et normands ?",
+      "desc": "Le VRS, qui provoque le plus souvent des symptômes légers chez l'adulte, est à l'origine de la bronchiolite chez les nourrissons et peut entraîner des complications respiratoires graves chez les plus âgés.",
+      "url": "https://www.franceinfo.fr/sante/qu-est-ce-que-le-virus-respiratoire-syncytial-cette-maladie-tres-contagieuse-qui-fait-revenir-le-masque-dans-les-hopitaux-parisiens-et-normands_8313942.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/_IjXhZUzo-cSjbe5OmUbTuLmdR8/0x414:7942x4882/432x243/filters:format(jpg)/2026/12/04/6b128a89eea0c380496087.jpg",
+      "date": "2026-12-04T14:35:56+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Près de deux personnes sur trois de moins de 50 ans portent ce virus : les indices d’un lien avec Alzheimer s’accumulent",
+      "desc": "Vous avez déjà eu un bouton de fièvre ? Le virus qui en est le principal responsable intéresse depuis longtemps les chercheurs qui travaillent sur Alzheimer. Une nouvelle analyse a retrouvé un lien entre les deux. Que dit-elle vraiment du risque pour les personnes qui ont déjà eu de l’herpès...",
+      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-pres-deux-personnes-trois-moins-50-ans-portent-ce-virus-indices-lien-alzheimer-accumulent-139872/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/3/e/b/3eb0cd65ab_50264317_virus-alzheimer.jpg",
+      "date": "2026-12-04T14:28:10+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
+      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
+      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
+      "image": null,
+      "date": "2026-12-04T13:43:53+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "« La maladie est une étape difficile », Aurélien Paret-Peintre souffre d’un lymphome",
+      "desc": "Vainqueur d’étape sur le Tour d’Italie en 2023, le coureur de Décathlon CMA-CGM souffre d’un cancer du système lymphatique",
+      "url": "https://www.20minutes.fr/sport/cyclisme/4267857-20261204-maladie-etape-difficile-aurelien-paret-peintre-souffre-lymphome?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/CBq33VDuTPSlrAJ_DchB0Sk/1200x768_le-francais-aurelien-paret-peintre-de-l-equipe-decathlon-cma-cgm-sur-la-cote-du-mont-lors-de-la-quinzieme-etape-du-113e-tour-de-france-cycliste-sur-183-9-kilometres-114-2-miles-avec-un-depart-a-champagnole-et-une-arrivee-au-plateau-de-solaison-en-france-le-dimanche-19-juillet-2026-jeep-vidon-tdfs15-jeep-vidon06-credit-jeep-vidon-sipa-2607192135",
+      "date": "2026-12-04T10:48:55+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Travail de nuit, radiations, produits chimiques... Que dit la science sur le lien entre activité professionnelle et cancer du sein ?",
+      "desc": "L'Assemblée nationale a adoptée, jeudi 3 décembre, une résolution pour inciter le gouvernement à reconnaître l'origine professionnelle du cancer du sein.",
+      "url": "https://www.franceinfo.fr/sante/travail-de-nuit-radiations-produits-chimiques-que-dit-la-science-sur-le-lien-entre-activite-professionnelle-et-cancer-du-sein_8312847.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/8IVq5gVvO-hWk9F4vaG_vVD6MLY/432x243/filters:format(jpg)/2026/12/03/6b119ce512551298645759.jpg",
+      "date": "2026-12-04T10:35:49+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Le virus du Nil gagne toute la France",
+      "desc": "Avec 237 cas recensés en 2026, près de quatre fois plus qu'en 2025, le virus du Nil occidental bat tous les records en France. Désormais présent dans toutes les régions, il progresse notamment sous l'effet du réchauffement climatique.",
+      "url": "https://www.sciencesetavenir.fr/sante/virus-du-nil-occidental-une-annee-2026-largement-record-en-france_196656?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/04/cover-r4x3w1200-6b12896494466-moustique-0.jpg",
+      "date": "2026-12-04T09:45:32+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
     },
     {
       "title": "\"Une revanche sur la maladie\" : Lubin, enfant du Téléthon, est devenu photographe pro",
@@ -20,16 +150,6 @@
       "date": "2026-12-04T09:00:02+00:00",
       "date_formatted": "4 December 2026",
       "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "«Bardella n’est pas le bienvenu ici» : le président du RN chahuté en Guadeloupe sur le chemin d’un plateau télé",
-      "desc": "Jordan Bardella devait être interviewé jeudi 3 décembre lors du JT de Guadeloupe la Première. Des gendarmes ont fait usage de gaz lacrymogènes.",
-      "url": "https://www.liberation.fr/politique/bardella-nest-pas-le-bienvenu-ici-le-president-du-rn-chahute-en-guadeloupe-sur-le-chemin-dun-plateau-tele-20261204_344B5EHZEVHYVC2K7GGPFP5QAI/",
-      "image": null,
-      "date": "2026-12-04T07:11:46+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -60,16 +180,6 @@
       "date": "2026-12-04T01:36:38+00:00",
       "date_formatted": "4 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Travail de nuit, radiations, produits chimiques... Que dit la science sur le lien entre activité professionnelle et cancer du sein ?",
-      "desc": "L'Assemblée nationale a adoptée, jeudi 3 décembre, une résolution pour inciter le gouvernement à reconnaître l'origine professionnelle du cancer du sein.",
-      "url": "https://www.franceinfo.fr/sante/travail-de-nuit-radiations-produits-chimiques-que-dit-la-science-sur-le-lien-entre-activite-professionnelle-et-cancer-du-sein_8312847.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/8IVq5gVvO-hWk9F4vaG_vVD6MLY/432x243/filters:format(jpg)/2026/12/03/6b119ce512551298645759.jpg",
-      "date": "2026-12-03T18:32:45+00:00",
-      "date_formatted": "3 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -198,16 +308,6 @@
       "url": "https://www.franceinfo.fr/sante/cancer/c-est-une-question-de-sante-publique-feministe-et-de-droit-du-travail-le-cancer-du-sein-sera-t-il-reconnu-comme-maladie-professionnelle_8311584.html#xtor=RSS-3-%5Bsante%5D",
       "image": "https://www.franceinfo.fr/pictures/SBjxNpSa0QMuLE_1ZXs04aNMm70/0x281:5410x3324/432x243/filters:format(jpg)/2026/12/02/6b10633391686727187540.jpg",
       "date": "2026-12-03T06:46:20+00:00",
-      "date_formatted": "3 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "\"Il n'assure pas une grossesse, mais évite des souffrances\" : des femmes racontent leur combat pour autoriser le DPI-A, ce test génétique d'embryons",
-      "desc": "Une proposition de loi transpartisane sur le diagnostic préimplantatoire des aneuploïdies a été adoptée par les députés mercredi 2 décembre. Cet examen consiste, lors d'une PMA, à vérifier que l'embryon ne possède pas un nombre de chromosomes anormal avant d'être implanté dans l'utérus.",
-      "url": "https://www.franceinfo.fr/societe/pma/il-n-assure-pas-une-grossesse-mais-evite-des-souffrances-des-femmes-racontent-leur-combat-pour-autoriser-le-dpi-a-ce-test-genetique-d-embryons_8284544.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/1YpfD0Mvb3FfMQjRhKkZsUlxlmM/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/01/6b0ebc5339e0c448148612.jpg",
-      "date": "2026-12-03T06:29:26+00:00",
       "date_formatted": "3 December 2026",
       "source": "France Info Santé",
       "type": "presse"
@@ -343,24 +443,14 @@
       "type": "science"
     },
     {
-      "title": "Suède : Il est victime d’une erreur de diagnostic et doit subir une ablation du pénis, de la vessie et de la prostate",
-      "desc": "Un patient suédois que les médecins croyaient atteint d’un cancer de la prostate souffrait en fait d’un carcinome épidermoïde identifié sept mois plus tard alors que le diagnostic aurait pu intervenir dès le départ, raconte Bulletin",
-      "url": "https://www.20minutes.fr/monde/4267164-20261201-suede-victime-erreur-diagnostic-doit-subir-ablation-penis-vessie-prostate?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/oUUC6l5ISx-JV0WGWjARSCk/1200x768_illustration-d-une-operation-de-chirurgie",
-      "date": "2026-12-01T14:58:50+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Faire connaître la PrEP : « Limiter l’information aux seules personnes considérées comme à risque face au VIH serait une erreur »",
       "desc": "A l’occasion de la Journée mondiale de lutte contre le sida, des médecins spécialistes du VIH déplorent, dans une tribune au « Monde », la méconnaissance générale de la PrEP en France, pourtant devenue un outil essentiel de la lutte contre la propagation du virus. Ils revendiquent sa démocratisation",
       "url": "https://www.lemonde.fr/sante/article/2026/12/01/faire-connaitre-la-prep-limiter-l-information-aux-seules-personnes-considerees-comme-a-risque-face-au-vih-serait-une-erreur_6817190_1651302.html",
       "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/16725db_upload-1-fstl8ibx7rsh-frame-895.jpg",
       "date": "2026-12-01T12:30:08+00:00",
       "date_formatted": "1 December 2026",
-      "source": "Le Monde Science",
-      "type": "science"
+      "source": "Le Monde Santé",
+      "type": "presse"
     },
     {
       "title": "Un homme de 80 ans qui avait tué sa femme gravement malade, à sa demande, est acquitté une nouvelle fois",
@@ -381,16 +471,6 @@
       "date_formatted": "1 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
-    },
-    {
-      "title": "Ozempic, Wegovy, Mounjaro : les détournements préoccupants des nouveaux traitements anti-obésité",
-      "desc": "La prise en charge de cette maladie a été transformée par les analogues du GLP-1, suscitant l’engouement pour ces produits, initialement destinés aux diabétiques. Mais les autorités sanitaires et les spécialistes s’inquiètent de mésusages croissants, avec notamment un risque augmenté d’effets indési",
-      "url": "https://www.lemonde.fr/sciences/article/2026/11/30/obesite-derriere-la-ruee-sur-les-nouveaux-traitements-des-detournements-preoccupants_6816681_1650684.html",
-      "image": "https://img.lemde.fr/2026/11/30/977/0/2681/1340/644/322/60/0/7c15811_upload-1-qkoq05jh3pbp-le-monde-science-medecine-glp1-mesusage-illus1-hd.jpg",
-      "date": "2026-11-30T20:00:08+00:00",
-      "date_formatted": "30 November 2026",
-      "source": "Le Monde Science",
-      "type": "science"
     },
     {
       "title": "Des mini-cerveaux humains envoyés dans l’espace pour mieux comprendre Alzheimer : des découvertes majeures en un temps record",
@@ -451,16 +531,6 @@
       "date_formatted": "30 November 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Ebola en République démocratique du Congo : l’épidémie fait plus de 6 000 morts",
-      "desc": "Les essais de deux vaccins expérimentaux doivent commencer lundi dans l’est du pays, dans un climat de défiance vis-à-vis des hôpitaux et d’insécurité persistante causée par des groupes armés.",
-      "url": "https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html",
-      "image": "https://img.lemde.fr/2026/11/17/900/0/5976/2988/644/322/60/0/0ca1078_upload-1-6kjsux3dy5qb-39-pb-lemonde-ebola-enfants-bunia-beni-rdc.jpg",
-      "date": "2026-11-30T04:14:50+00:00",
-      "date_formatted": "30 November 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
     },
     {
       "title": "Démence : ce complément vendu sans ordonnance contre l'arthrose inquiète les chercheurs",
@@ -579,16 +649,6 @@
       "image": "https://www.sciencesetavenir.fr/assets/img/2026/10/28/cover-r4x3w1200-6ae8ac0d33241-ar-1751849-tf-68438329-1-notext-jpg.jpg",
       "date": "2026-11-20T13:00:00+00:00",
       "date_formatted": "20 November 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Produits défrisants et risques de cancer : L'Oréal trouve un accord avec quatre plaignantes",
-      "desc": "Le géant français des cosmétiques L'Oréal a conclu un accord avec quatre femmes afro-américaines qui l'accusaient d'avoir commercialisé des produits défrisants susceptibles d'augmenter le risque de cancer. Une procédure qui s'inscrit dans un contexte de multiplication des plaintes aux États-Unis con",
-      "url": "https://www.sciencesetavenir.fr/sante/l-oreal-conclut-un-accord-avec-quatre-femmes-americaines-apres-des-plaintes-liees-aux-produits-defrisants_196229?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6afec535b60d6-cheveux.jpg",
-      "date": "2026-11-19T10:32:02+00:00",
-      "date_formatted": "19 November 2026",
       "source": "Sciences & Avenir",
       "type": "science"
     },
