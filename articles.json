@@ -1,15 +1,125 @@
 {
-  "generated_at": "2026-12-03T13:59:57.927605+00:00",
-  "count": 66,
+  "generated_at": "2026-12-04T09:20:36.647823+00:00",
+  "count": 65,
   "articles": [
     {
-      "title": "Plus de 3 000 personnes sont mortes en mer en 2026 en tentant de rejoindre l’Europe",
-      "desc": "L’archipel espagnol des Canaries a vu accoster 15 000 migrants en novembre, dont de nombreux Sénégalais qui tentent le périlleux voyage de plusieurs jours sur l’Atlantique.",
-      "url": "https://www.liberation.fr/international/afrique/plus-de-3-000-personnes-sont-mortes-en-mer-en-2026-en-tentant-de-rejoindre-leurope-20261203_QEEXZKV6YNCPBL4R3BZBLTU3JQ/",
+      "title": "Un incident sur un site nucléaire russe fait cinq morts",
+      "desc": "Les faits se seraient produits dans un institut de recherche installé à Sarov, à 400 km de Moscou.",
+      "url": "https://www.liberation.fr/international/europe/un-incident-sur-un-site-nucleaire-fait-cinq-morts-20261204_3JVJYJOIXNDNDPDH36ZVXFVAJI/",
       "image": null,
-      "date": "2026-12-03T13:55:58+00:00",
-      "date_formatted": "3 December 2026",
+      "date": "2026-12-04T09:10:10+00:00",
+      "date_formatted": "4 December 2026",
       "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "\"Une revanche sur la maladie\" : Lubin, enfant du Téléthon, est devenu photographe pro",
+      "desc": "En 2014, alors qu’il est encore enfant, Lubin participe au Téléthon pour parler de l’amyotrophie spinale, une maladie neuro-musculaire dont il est atteint. Sept ans plus tard, en 2021, il bénéficie d’un traitement qui change sa vie, en lui permettant de regagner en autonomie. Aujourd’hui âgé de 19 a",
+      "url": "https://www.franceinfo.fr/societe/telethon/une-revanche-sur-la-maladie-lubin-enfant-du-telethon-est-devenu-photographe-pro_8311650.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/JxGJfF7OjhNKEb5yqXTbuEuaB-A/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/02/6b106cf0d0361859715197.jpg",
+      "date": "2026-12-04T09:00:02+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "«Bardella n’est pas le bienvenu ici» : le président du RN chahuté en Guadeloupe sur le chemin d’un plateau télé",
+      "desc": "Jordan Bardella devait être interviewé jeudi 3 décembre lors du JT de Guadeloupe la Première. Des gendarmes ont fait usage de gaz lacrymogènes.",
+      "url": "https://www.liberation.fr/politique/bardella-nest-pas-le-bienvenu-ici-le-president-du-rn-chahute-en-guadeloupe-sur-le-chemin-dun-plateau-tele-20261204_344B5EHZEVHYVC2K7GGPFP5QAI/",
+      "image": null,
+      "date": "2026-12-04T07:11:46+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Malgré leur efficacité contre les intoxications mortelles, l'installation des détecteurs de monoxyde de carbone n'est pas un réflexe pour les foyers français",
+      "desc": "Selon une étude menée par l'Anses, l'agence de sécurité sanitaire, ces détecteurs sont efficaces pour détecter ce gaz indolore. Ils permettent donc de sauver des vies dans une écrasante majorité des cas.",
+      "url": "https://www.franceinfo.fr/sante/malgre-leur-efficacite-contre-les-intoxications-mortelles-l-installation-des-detecteurs-de-monoxyde-de-carbone-n-est-pas-un-reflexe-pour-les-foyers-francais_8313222.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/cvolhvX6VuFNNSt0dHVbjf3XpNE/0x196:3777x2321/432x243/filters:format(jpg)/2026/12/03/6b11cdd312b13407648972.jpg",
+      "date": "2026-12-04T07:04:52+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Coller les chromosomes pour lutter contre l’infertilité",
+      "desc": "Des chercheurs états-uniens ont élaboré une colle à chromosomes pour lutter contre l’infertilité qui augmente avec l’âge. Cette technique assure la correcte répartition des chromatides lors de la division cellulaire. Explications.",
+      "url": "https://www.sciencesetavenir.fr/sante/coller-les-chromosomes-pour-lutter-contre-l-infertilite_196647?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/02/cover-r4x3w1200-6b103f8a55ad3-low-res-aei5852-webster-image-1.jpg",
+      "date": "2026-12-04T07:00:00+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Nouvelle journée de mobilisation des pompiers professionnels vendredi",
+      "desc": "Leur intersyndicale demande notamment « de meilleurs financements » des SDIS, « une reconnaissance de l’exposition aux agents toxiques et cancérogènes », et des discussions sur les salaires.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/04/nouvelle-journee-de-mobilisation-des-pompiers-professionnels-vendredi_6818002_3224.html",
+      "image": "https://img.lemde.fr/2026/11/05/1033/0/6500/3250/644/322/60/0/a5469c1_upload-1-j0zlf3gamzdf-kzihnioglu-sens-auxerre-mobilisation-05112026-24.jpg",
+      "date": "2026-12-04T01:36:38+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Travail de nuit, radiations, produits chimiques... Que dit la science sur le lien entre activité professionnelle et cancer du sein ?",
+      "desc": "L'Assemblée nationale a adoptée, jeudi 3 décembre, une résolution pour inciter le gouvernement à reconnaître l'origine professionnelle du cancer du sein.",
+      "url": "https://www.franceinfo.fr/sante/travail-de-nuit-radiations-produits-chimiques-que-dit-la-science-sur-le-lien-entre-activite-professionnelle-et-cancer-du-sein_8312847.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/8IVq5gVvO-hWk9F4vaG_vVD6MLY/432x243/filters:format(jpg)/2026/12/03/6b119ce512551298645759.jpg",
+      "date": "2026-12-03T18:32:45+00:00",
+      "date_formatted": "3 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Cancer du sein : l’Assemblée unanime pour faciliter sa reconnaissance comme maladie professionnelle",
+      "desc": "Le ministre du travail Jean-Pierre Farandou a soutenu cette démarche, sans s’engager sur les « cent vingt jours » réclamés par Mme Simonnet pour publier un décret. Le gouvernement dit attendre une expertise de l’Agence nationale de sécurité sanitaire (Anses), dont les conclusions, initialement deman",
+      "url": "https://www.lemonde.fr/societe/video/2026/12/03/cancer-du-sein-l-assemblee-unanime-pour-faciliter-sa-reconnaissance-comme-maladie-professionnelle_6817927_3224.html",
+      "image": "https://img.lemde.fr/2026/12/03/40/0/1280/640/644/322/60/0/e7ceef6_upload-1-ri4g0p7ojdfw-hemi-20261203084505-1-933553-4868185-mp4-01-03-40-05-still001.jpg",
+      "date": "2026-12-03T18:15:21+00:00",
+      "date_formatted": "3 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "CARTE. Visualisez les régions où l'épidémie de grippe progresse",
+      "desc": "Dans l'Hexagone, deux régions sont passées en \"épidémie\" de grippe, tandis que huit autres régions sont en \"pré-épidémie\".",
+      "url": "https://www.franceinfo.fr/sante/maladie/grippe/carte-visualisez-quelles-sont-les-premieres-regions-en-epidemie-de-grippe-ou-en-pre-epidemie_8312490.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/3Ea65DNEwrdBml7DFqIjVlkd2Y8/0x397:4314x2823/432x243/filters:format(jpg)/2026/12/03/6b114c2d735ba389169367.jpg",
+      "date": "2026-12-03T16:45:08+00:00",
+      "date_formatted": "3 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Les arrêts maladie sont-ils plus longs en France qu’ailleurs ? Nos infographies pour le savoir",
+      "desc": "En France, la durée annuelle des absences pour maladie a bondi, passant de 3,2 semaines en 2015 à 4,1 semaines en 2025. Découvrez nos infographies sur les moyennes observées dans les pays de l’OCDE",
+      "url": "https://www.20minutes.fr/societe/4267645-20261203-arrets-maladie-plus-longs-france-ailleurs-infographies-savoir?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/uauWT8TqS_Stt-uN-z5bzik/1200x768_l-ocde-evoque-notamment-l-augmentation-des-troubles-de-sante-mentale-et-le-vieillissement-de-la-population-active-pour-expliquer-ces-hausses",
+      "date": "2026-12-03T15:40:33+00:00",
+      "date_formatted": "3 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Grippe : jusqu'à quand peut-on se faire vacciner ?",
+      "desc": "Se dirige-t-on vers une épidémie de grippe plus forte que celle de l'an dernier ? C'est ce que redoutent certains médecins, au vu des derniers taux de passages aux urgences. Les régions Île-de-France et Hauts-de-France sont passées au stade épidémique. Peut-on encore le faire avant les fêtes de fin ",
+      "url": "https://www.franceinfo.fr/sante/vaccins/grippe-jusqu-a-quand-peut-on-se-faire-vacciner_8312802.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/CSibkcu5ptNmv74JMDfwupJDtsU/57x0:951x503/432x243/filters:format(jpg)/2026/12/03/6b117cd8ac44e181991603.jpg",
+      "date": "2026-12-03T15:30:13+00:00",
+      "date_formatted": "3 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Cancer du sein : L’Assemblée unanime pour faciliter sa reconnaissance comme maladie professionnelle",
+      "desc": "La proposition de résolution de Danielle Simonnet visant à faciliter la reconnaissance de l’origine professionnelle du cancer du sein a été approuvée à l’unanimité jeudi par les députés",
+      "url": "https://www.20minutes.fr/sante/4267614-20261203-cancer-sein-assemblee-unanime-faciliter-reconnaissance-comme-maladie-professionnelle?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/a3jG5TS0SHCcv2fggH45JSk/1200x768_danielle-simonnet-seance-hebdomaire-des-questions-au-gouvernement-par-les-deputes-assemblee-nationale-palais-bourbon-paris-france-le-3-novembre-2026-session-hebdomadaire-de-questions-au-gouvernement-par-les-membres-du-parlement-mp-assemblee-nationale-palais-bourbon-paris-france-3-novembre-2026-photo-d-arthur-n-orchard-hans-lucas-via-afp",
+      "date": "2026-12-03T14:10:36+00:00",
+      "date_formatted": "3 December 2026",
+      "source": "20 Minutes Santé",
       "type": "presse"
     },
     {
@@ -27,30 +137,10 @@
       "desc": "Les virus sont les principaux déclencheurs des aggravations de l’asthme, qui tue encore 700 à 1 000 personnes par an en France. Une équipe britannique a disséqué les mécanismes cellulaires et moléculaires en cause, ouvrant une nouvelle piste thérapeutique.",
       "url": "https://www.lemonde.fr/sciences/article/2026/12/03/comment-une-infection-virale-peut-engendrer-une-exacerbation-de-l-asthme_6817864_1650684.html",
       "image": "https://img.lemde.fr/2025/07/17/250/0/3000/1500/644/322/60/0/d33660a_upload-1-4lpypshguabo-frame-429.jpg",
-      "date": "2026-12-03T12:00:11+00:00",
+      "date": "2026-12-03T12:00:01+00:00",
       "date_formatted": "3 December 2026",
       "source": "Le Monde Science",
       "type": "science"
-    },
-    {
-      "title": "Frappes sur Kyiv, mort d’un musicien de l’Opéra national, convocation de l’ambassadeur russe à Berlin… L’actu de la guerre en Ukraine ce jeudi 3 décembre",
-      "desc": "L’essentiel des informations du jour sur la guerre entre l’Ukraine et la Russie.",
-      "url": "https://www.liberation.fr/international/frappes-sur-kyiv-mort-dun-musicien-de-lopera-national-convocation-de-lambassadeur-russe-a-berlin-lactu-de-la-guerre-en-ukraine-ce-jeudi-3-decembre-20261203_CBT2YC5AUZGC3AU3D2GDYVAUBY/",
-      "image": null,
-      "date": "2026-12-03T11:54:31+00:00",
-      "date_formatted": "3 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Présidentielle 2027 : les sociétés de Teddy Riner condamnées pour impayés à hauteur de 100 000 euros",
-      "desc": "Selon un article publié ce jeudi 3 décembre de la cellule investigation de Radio France, l’une des entreprises du judoka ainsi que sa holding ont été condamnées à plusieurs reprises ces dernières années.",
-      "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-les-societes-de-teddy-riner-condamnees-pour-impayes-a-hauteur-de-100-000-euros-20261203_PAAEEI2RFBGAJHHFTRDIC6OQ4M/",
-      "image": null,
-      "date": "2026-12-03T11:42:32+00:00",
-      "date_formatted": "3 December 2026",
-      "source": "Libération",
-      "type": "presse"
     },
     {
       "title": "Cancer du sein : l'Assemblée appelée à reconnaître le rôle des expositions professionnelles",
@@ -61,16 +151,6 @@
       "date_formatted": "3 December 2026",
       "source": "Sciences & Avenir",
       "type": "science"
-    },
-    {
-      "title": "A l’Assemblée, les députés adoptent une résolution sur la reconnaissance de l’origine professionnelle du cancer du sein",
-      "desc": "Les élus ont approuvé à l’unanimité, ce jeudi 3 décembre, un texte défendu par Danielle Simonnet (L’Après) qui «invite le gouvernement à inscrire par décret le cancer du sein dans un ou plusieurs tableaux de maladies professionnelles».",
-      "url": "https://www.liberation.fr/economie/social/a-lassemblee-les-deputes-adoptent-une-resolution-sur-la-reconnaissance-de-lorigine-professionnelle-du-cancer-du-sein-20261203_YK7S6GN2ARBCBOV72YGOR5V62M/",
-      "image": null,
-      "date": "2026-12-03T11:07:04+00:00",
-      "date_formatted": "3 December 2026",
-      "source": "Libération",
-      "type": "presse"
     },
     {
       "title": "Intestin enflammé : une molécule de nos propres bactéries montre un effet inattendu chez la souris",
@@ -104,7 +184,7 @@
     },
     {
       "title": "Plus d’une personne handicapée sur quatre n’a pas pu accéder à des soins, de grosses disparités entre régions",
-      "desc": "Selon le dernier baromètre handifaction de l'Assurance Maladie, mesurant l’accès aux soins des personnes en situation de handicap, 28 % des répondants n’ont pas pu accéder aux soins nécessaires",
+      "desc": "Selon le dernier baromètre handifaction de l'Assurance Maladie, mesurant l’accès aux soins des personnes en situation de handicap, 28 % des répondants n’ont pas pu accéder aux soins nécessaires.",
       "url": "https://www.20minutes.fr/sante/4267388-20261203-plus-personne-handicapee-quatre-pu-acceder-soins-grosses-disparites-entre-regions?at_medium=display&at_campaign=149",
       "image": "https://img.20mn.fr/1797k49dRV291Mw2od_QMCk/1200x768_personne-en-fauteuil-roulant-lors-de-l-inspection-des-commerces-pour-le-respect-des-regles-d-accessibilite-pour-les-personnes-handicapees-a-grigny-sur-rhone-le-mardi-2-decembre-2025-en-presence-de-m-xavier-odo-maire-de-grigny-et-de-m-jean-joseph-parriat-president-de-la-carpa-personne-en-fauteuil-roulant-lors-du-controle-des-commerces-sur-le-respect-de-la-reglementation-sur-l-accessibilite-pour-les-personnes-handicapees-a-grigny-sur-rhone-le-mardi-02-decembre-2025-avec-la-presence-de-m-xavier-odo-maire-de-grigny-et-de-m-jean-joseph-parriat-president-du-carpa-doucelin-romain-dsc-3665-credit-romain-doucelin-sipa-2512021409",
       "date": "2026-12-03T07:09:10+00:00",
@@ -143,16 +223,6 @@
       "type": "presse"
     },
     {
-      "title": "Maladie de Lyme : vingt ans après un premier échec, un vaccin bientôt disponible ?",
-      "desc": "Après une éclipse de près de trente ans, de nouveaux vaccins contre la maladie de Lyme pourraient bientôt être commercialisés",
-      "url": "https://www.20minutes.fr/sante/4266846-20261202-maladie-lyme-vingt-ans-apres-premier-echec-vaccin-bientot-disponible?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/mzmk6IDgSFqtCrHZTWJBJSk/1200x768_microscopie-electronique-a-balayage-d-une-tique-du-genre-ixodes-vue-de-face",
-      "date": "2026-12-02T20:32:36+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Arrêts maladie : la durée moyenne en France a augmenté de 23,5 %, soit plus fortement qu’ailleurs en Europe, selon l’OCDE",
       "desc": "La France, qui était le septième pays de l’OCDE pour la durée des arrêts de travail en 2015, remonte à la cinquième place, mais reste derrière la Norvège (5,7 semaines), la Slovénie (5,1), l’Espagne (5) et la Finlande (4,8).",
       "url": "https://www.lemonde.fr/societe/article/2026/12/02/en-france-la-duree-des-arrets-maladie-a-augmente-plus-fortement-qu-ailleurs-selon-l-ocde_6817591_3224.html",
@@ -181,26 +251,6 @@
       "date_formatted": "2 December 2026",
       "source": "Le Monde Science",
       "type": "science"
-    },
-    {
-      "title": "La forêt : notre meilleure alliée contre certaines maladies ?",
-      "desc": "Des chercheurs ont découvert que les récoltes de glands des chênes permettent d'anticiper les pics de tiques, responsables de la maladie de Lyme. Une piste étonnante pour mieux prévoir les risques et protéger notre santé. 🎙️ Bill François ​🎞️​​ Aurian Lurquin",
-      "url": "https://www.franceinfo.fr/sante/maladie/la-foret-notre-meilleure-alliee-contre-certaines-maladies_8311302.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/B6XiriQAC_VNUUHe7FPKQL3VIjc/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/02/6b1038598e43d508988283.png",
-      "date": "2026-12-02T18:00:02+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Le port du masque rendu obligatoire dans tous les hôpitaux publics de Paris pour faire face à l'épidémie de bronchiolite en Ile-de-France",
-      "desc": "L'épidémie de bronchiolite débute généralement mi-octobre et se termine à la fin de l'hiver avec un pic durant le mois de décembre, précise le ministère de la Santé.",
-      "url": "https://www.franceinfo.fr/sante/le-masque-chirurgical-doit-etre-porte-dans-tous-les-hopitaux-publics-de-paris-pour-faire-face-a-l-epidemie-de-bronchiolite-en-ile-de-france_8311083.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/2vlbzpCljN2uiSMcfbMbJwKX4VE/0x226:5000x3039/432x243/filters:format(jpg)/2026/12/02/6b101e0081c0a282152463.jpg",
-      "date": "2026-12-02T16:37:36+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "La mort d’Alain Carpentier, pionnier de la chirurgie cardiaque et du cœur artificiel",
@@ -263,16 +313,6 @@
       "type": "presse"
     },
     {
-      "title": "Le chirurgien français Alain Carpentier, concepteur du cœur artificiel Carmat, est mort à l'âge de 93 ans",
-      "desc": "Marquée par des revers techniques et financiers, l'entreprise de prothèse cardiaque qu'il avait créée a été placée en liquidation judiciaire début 2026.",
-      "url": "https://www.franceinfo.fr/sante/le-chirurgien-francais-alain-carpentier-concepteur-du-c-ur-artificiel-carmat-est-mort-a-l-age-de-93-ans_8310594.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/0-WmSwg3nP5i_6gu04M0jptgNCU/0x106:1024x682/432x243/filters:format(jpg)/2026/12/02/6b0fb5176950b443980962.jpg",
-      "date": "2026-12-02T07:12:13+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Ce n'est pas forcément après 60 ans : le vieillissement s’accélère avant, des chercheurs identifient un point de bascule à cet âge précis",
       "desc": "Une étude a identifié un point d’inflexion où le vieillissement s’accélère. Dans le corps, cela se traduit par un remodelage important de nombreux tissus. Et il survient plus tôt qu’on ne le pense.",
       "url": "https://www.futura-sciences.com/sante/actualites/vieillissement-ce-nest-pas-forcement-apres-60-ans-vieillissement-accelere-avant-chercheurs-identifient-point-bascule-cet-age-precis-139797/#xtor%3DRSS-8",
@@ -313,16 +353,6 @@
       "type": "presse"
     },
     {
-      "title": "Poitiers : Les soignants de l’hôpital organisent une journée de sensibilisation à la santé masculine",
-      "desc": "Des oncologues, des urologues et des radiothérapeutes étaient présents mercredi pour échanger avec le public autour des cancers masculins, comme le rapporte le site du CHU de Poitiers",
-      "url": "https://www.20minutes.fr/sante/4267077-20261201-poitiers-soignants-hopital-organisent-journee-sensibilisation-sante-masculine?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/3sGwreNWRiGtSOgB3kfw0ik/1200x768_trois-hommes-sont-juges-a-partir-de-ce-lundi-pour-avoir-violemment-agresse-un-medecin-a-boulogne-billancourt-en-octobre-2020-illustration",
-      "date": "2026-12-01T13:45:37+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Faire connaître la PrEP : « Limiter l’information aux seules personnes considérées comme à risque face au VIH serait une erreur »",
       "desc": "A l’occasion de la Journée mondiale de lutte contre le sida, des médecins spécialistes du VIH déplorent, dans une tribune au « Monde », la méconnaissance générale de la PrEP en France, pourtant devenue un outil essentiel de la lutte contre la propagation du virus. Ils revendiquent sa démocratisation",
       "url": "https://www.lemonde.fr/sante/article/2026/12/01/faire-connaitre-la-prep-limiter-l-information-aux-seules-personnes-considerees-comme-a-risque-face-au-vih-serait-une-erreur_6817190_1651302.html",
@@ -340,16 +370,6 @@
       "date": "2026-12-01T08:57:20+00:00",
       "date_formatted": "1 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Grippe : La vaccination des éleveurs pour empêcher la contamination des animaux, une « supercherie » ?",
-      "desc": "Contrairement à ce que laissent entendre certains internautes, la transmission des virus entre les animaux et l’homme est documentée, c’est pourquoi la MSA recommande la vaccination des éleveurs",
-      "url": "https://www.20minutes.fr/sante/4266845-20261201-grippe-vaccination-eleveurs-empecher-contamination-animaux-supercherie?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/TjRuU6bcTD2K4HIUcpcGJSk/1200x768_ipa89327463-milan-5-octobre-2026-lancement-de-la-campagne-de-vaccination-dans-les-centres-communautaires-de-la-ville-au-centre-communautaire-des-apennins-situe-au-147-via-appennini-lamberto-bertole-conseiller-pour-le-bien-etre-et-la-sante-sera-present-pour-le-lancement-de-la-campagne-de-vaccination-antigrippale-qui-se-poursuivra-au-cours-des-prochaines-semaines-dans-differents-centres-communautaires-municipaux-fotogramma-ip-apressitaly-ipa89327463-credit-giulia-sciacca-ipa-sipa-2610051124",
-      "date": "2026-12-01T07:02:36+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "20 Minutes Santé",
       "type": "presse"
     },
     {
@@ -371,26 +391,6 @@
       "date_formatted": "30 November 2026",
       "source": "Le Monde Science",
       "type": "science"
-    },
-    {
-      "title": "Un spot d’information sur l’obésité du laboratoire Lilly suscite la controverse",
-      "desc": "En France comme à l’étranger, des experts s’interrogent sur la légitimité des campagnes menées par des fabricants d’analogues du GLP-1, destinés au traitement de cette maladie.",
-      "url": "https://www.lemonde.fr/sciences/article/2026/11/30/un-spot-d-information-sur-l-obesite-du-laboratoire-lilly-suscite-la-controverse_6816674_1650684.html",
-      "image": "https://img.lemde.fr/2026/11/27/88/0/2858/1429/644/322/60/0/bbdae0f_upload-1-7x1041uzyupz-capture-d-e-cran-2026-11-27-a-16-05-15.jpg",
-      "date": "2026-11-30T19:00:09+00:00",
-      "date_formatted": "30 November 2026",
-      "source": "Le Monde Science",
-      "type": "science"
-    },
-    {
-      "title": "Primpéran, Lutéran… Pourquoi des dizaines de médicaments ne seront plus commercialisés à partir de mercredi",
-      "desc": "Primpéran, Lutéran et près de 200 présentations de médicaments sortent du remboursement de l’Assurance maladie le 2 décembre… Un coup de balai administratif, mais pas sans conséquence pour les patients",
-      "url": "https://www.20minutes.fr/sante/4266901-20261130-primperan-luteran-pourquoi-dizaines-medicaments-plus-commercialises-partir-mercredi?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/LVEyiv2zSuuZi-9kuqIzrCk/1200x768_illustration-de-medicaments-pillules-gellules",
-      "date": "2026-11-30T16:30:46+00:00",
-      "date_formatted": "30 November 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
     },
     {
       "title": "Des mini-cerveaux humains envoyés dans l’espace pour mieux comprendre Alzheimer : des découvertes majeures en un temps record",
@@ -459,16 +459,6 @@
       "image": "https://img.lemde.fr/2026/11/17/900/0/5976/2988/644/322/60/0/0ca1078_upload-1-6kjsux3dy5qb-39-pb-lemonde-ebola-enfants-bunia-beni-rdc.jpg",
       "date": "2026-11-30T04:14:50+00:00",
       "date_formatted": "30 November 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Budget 2027 : le Sénat fait machine arrière sur la fiscalisation des affections longue durée",
-      "desc": "Le texte initial du gouvernement prévoit déjà d’assujettir à l’impôt sur le revenu la moitié des indemnités perçues au titre des affections de longue durée, des maladies chroniques parmi lesquelles certaines pathologies graves comme le diabète ou le cancer.",
-      "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-fait-machine-arriere-sur-la-fiscalisation-des-affections-longue-duree_6816363_823448.html",
-      "image": "https://img.lemde.fr/2026/01/16/424/0/3538/1769/644/322/60/0/dcdef08_upload-1-kpwhcmlwg6bl-000-88xk6xq.jpg",
-      "date": "2026-11-29T17:28:37+00:00",
-      "date_formatted": "29 November 2026",
       "source": "Le Monde Santé",
       "type": "presse"
     },
