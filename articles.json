@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T04:56:44.488974+00:00",
-  "count": 74,
+  "generated_at": "2026-12-05T14:48:48.426787+00:00",
+  "count": 66,
   "articles": [
     {
       "title": "Marche, course à pied, yoga, tai-chi… : une vaste étude révèle l’exercice qui se démarque pour garder des os solides après 60 ans, et cela risque de vous surprendre",
@@ -23,46 +23,6 @@
       "type": "science"
     },
     {
-      "title": "Etats-Unis : Nidal Hasan sera fusillé samedi, une première exécution de ce type dans le pays depuis la Seconde Guerre mondiale",
-      "desc": "Condamné à mort en 2013 par un jury militaire, Nidal Hasan sera exécuté samedi 5 décembre. Il a été reconnu coupable d’avoir tué 13 personnes en 2009 sur une base militaire pour protester contre les interventions militaires en Afghanistan et en Irak.",
-      "url": "https://www.liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE/",
-      "image": null,
-      "date": "2026-12-04T20:43:41+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Mort à 97 ans de l’un des rescapés de l’attentat de Saint-Etienne-du-Rouvray de 2016",
-      "desc": "Guy Coponet, un paroissien grièvement blessé par deux jihadistes lors de l’attentat contre le père Hamel, est mort jeudi, a annoncé vendredi le maire de la ville normande et le diocèse de Rouen.",
-      "url": "https://www.liberation.fr/societe/police-justice/mort-a-97-ans-de-lun-des-rescapes-de-lattentat-de-saint-etienne-du-rouvray-de-2016-20261204_NST3H2QU4JESLCVM37D2V2XLPQ/",
-      "image": null,
-      "date": "2026-12-04T20:28:08+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Hommage aux victimes de l’attentat de Trappes : le discours intégral de Valérie Brouziza, la mère de Pengo Bossio Wangi",
-      "desc": "Le jeune homme est mort le 23 octobre dans la commune des Yvelines, sous les balles de Kevin Tessier. Ce vendredi 4 décembre, sa mère a prononcé un vibrant discours que «Libé» publie dans son intégralité.",
-      "url": "https://www.liberation.fr/societe/hommage-aux-victimes-de-lattentat-de-trappes-le-discours-integral-de-valerie-brouziza-la-mere-de-pengo-bossio-wangi-20261204_MPP7TGV3F5C2JOTCHX6HZXGX6Q/",
-      "image": null,
-      "date": "2026-12-04T20:23:01+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Chahuté en Guadeloupe, Jordan Bardella dénonce un «guet-apens» et des «manquements» de l’Etat",
-      "desc": "Le dirigeant d’extrême droite devait être interviewé jeudi lors du JT de Guadeloupe la Première. Des gendarmes, arrivés tardivement selon lui, ont dû faire usage de gaz lacrymogènes pour disperser des militants.",
-      "url": "https://www.liberation.fr/politique/bardella-nest-pas-le-bienvenu-ici-le-president-du-rn-chahute-en-guadeloupe-sur-le-chemin-dun-plateau-tele-20261204_344B5EHZEVHYVC2K7GGPFP5QAI/",
-      "image": null,
-      "date": "2026-12-04T19:41:18+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
       "title": "Fumer du cannabis est \"probablement cancérogène\", selon une étude de l'OMS",
       "desc": "Le cannabis fumé n'avait jusqu'à présent jamais fait l'objet d'une évaluation de son éventuel danger par le Centre international de recherche sur le cancer.",
       "url": "https://www.franceinfo.fr/sante/fumer-du-cannabis-est-probablement-cancerogene-selon-une-etude-de-l-oms_8315280.html#xtor=RSS-3-%5Bsante%5D",
@@ -70,16 +30,6 @@
       "date": "2026-12-04T19:39:10+00:00",
       "date_formatted": "4 December 2026",
       "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Un enfant de 7 ans suspecté de violences sexuelles dans une maternelle du Haut-Rhin",
-      "desc": "Le garçon, qui avait 4 ans au moment des faits qui lui sont reprochés, ne pourra pas être poursuivi compte tenu de son âge. Il a été scolarisé dans une autre école cette année.",
-      "url": "https://www.liberation.fr/societe/police-justice/un-enfant-de-7-ans-suspecte-de-violences-sexuelles-dans-une-maternelle-du-haut-rhin-20261204_ZVKHTFENLJCI7EFEOPAXYHCR4U/",
-      "image": null,
-      "date": "2026-12-04T18:53:27+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -413,33 +363,13 @@
       "type": "presse"
     },
     {
-      "title": "Une nouvelle théorie relance le débat sur l’apparition du dioxygène dans l’atmosphère",
-      "desc": "Une forte éruption de magma est-elle à l’origine de la période dite « de Grande Oxydation » ? Une équipe sino-néerlandaise a mis en évidence que la roche en fusion peut absorber bien plus d’oxygène que ne le prévoient les règles de géochimie classique.",
-      "url": "https://www.lemonde.fr/sciences/article/2026/12/02/une-nouvelle-theorie-relance-le-debat-sur-l-apparition-du-dioxygene-dans-l-atmosphere_6817501_1650684.html",
-      "image": "https://img.lemde.fr/2026/11/30/32/732/1338/669/644/322/60/0/48562a5_upload-1-qw7ln0yhspvr-scie-4826-formationatmopshere.png",
-      "date": "2026-12-02T08:30:04+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "Le Monde Science",
-      "type": "science"
-    },
-    {
       "title": "Alain Carpentier, chirurgien français, pionnier du cœur artificiel, est mort à l’âge de 93 ans",
       "desc": "Le chirurgien avait créé, avec l’industriel Jean-Luc Lagardère, la société Carmat, qui commercialisait des cœurs artificiels qu’il avait réussi à mettre au point après des années de recherches.",
       "url": "https://www.lemonde.fr/sante/article/2026/12/02/alain-carpentier-chirurgien-francais-pionnier-du-c-ur-artificiel-est-mort-a-l-age-de-93-ans_6817498_1651302.html",
       "image": "https://img.lemde.fr/2015/01/19/164/0/3432/1716/644/322/60/0/d6e3998_5770831-01-06.jpg",
       "date": "2026-12-02T07:59:28+00:00",
       "date_formatted": "2 December 2026",
-      "source": "Le Monde Science",
-      "type": "science"
-    },
-    {
-      "title": "Le chirurgien Alain Carpentier, pionnier du cœur artificiel, est mort à 93 ans",
-      "desc": "Le concepteur du cœur artificiel Carmat et pionnier des valves cardiaques d’origine animale est décédé. La chirurgie cardiaque perd l’un de ses plus grands inventeurs",
-      "url": "https://www.20minutes.fr/high-tech/sciences/4267252-20261202-chirurgien-alain-carpentier-pionnier-coeur-artificiel-mort-93-ans?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/XoCMtlyhQeWauaXTqpYzcCk/1200x768_alain-carpentier-alain-carpentier-specialiste-francais-de-la-transplantation-cardiaque-le-professeur-jean-noel-fabiani-chef-du-departement-de-chirurgie-cardiovasculaire-et-de-transplantation-d-organes-a-l-hopital-europeen-georges-pompidou-de-paris-le-professeur-christian-latremouille-membre-du-service-et-la-ministre-francaise-des-affaires-sociales-et-de-la-sante-marisol-touraine-donnent-une-conference-de-presse-a-paris-apres-que-l-equipe-a-realise-le-premier-essai-humain-d-un-c-ur-artificiel-le-18-decembre-l-equipement-concu-pour-pallier-la-penurie-mondiale-de-donneurs-de-greffons-a-ete-produit-par-la-societe-biomedicale-carmat-une-start-up-financee-par-le-groupe-spatial-et-de-defense-europeen-eads-carpentier-est-le-cofondateur-de-carmat-la-societe-biomedicale-francaise-qui-a-concu-le-prototype-paris-france-21-12-2013-witt-choix034-credit-witt-sipa-1312211718",
-      "date": "2026-12-02T07:36:48+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "20 Minutes Santé",
+      "source": "Le Monde Santé",
       "type": "presse"
     },
     {
@@ -488,16 +418,6 @@
       "url": "https://www.lemonde.fr/societe/article/2026/12/01/un-octogenaire-qui-a-tue-sa-femme-gravement-malade-est-acquitte-une-nouvelle-fois_6817154_3224.html",
       "image": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/882b2d9_upload-1-czkuxeohewln-frame-1276.jpg",
       "date": "2026-12-01T08:57:20+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Où en est l’épidémie du sida en France ?",
-      "desc": "Les associations françaises s’inquiètent d’une persistance des contaminations au VIH et de moyens de lutte en baisse. Le nombre de diagnostics parmi les jeunes a bondi de 41 % en dix ans.",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/ou-en-est-l-epidemie-du-sida-en-france_6816982_4355770.html",
-      "image": "https://img.lemde.fr/2025/04/29/1228/0/7354/3677/644/322/60/0/e879606_ftp-import-images-1-q3uysrh31jbx-5748031-01-06.jpg",
-      "date": "2026-12-01T05:30:20+00:00",
       "date_formatted": "1 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
