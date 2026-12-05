@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-04T19:59:24.766161+00:00",
-  "count": 71,
+  "generated_at": "2026-12-05T04:56:44.488974+00:00",
+  "count": 74,
   "articles": [
+    {
+      "title": "Marche, course à pied, yoga, tai-chi… : une vaste étude révèle l’exercice qui se démarque pour garder des os solides après 60 ans, et cela risque de vous surprendre",
+      "desc": "L’activité physique est un pilier essentiel pour prévenir et freiner la perte de densité osseuse liée à l’âge. Des chercheurs ont testé plusieurs types d’exercices pour renforcer les os. Ceux généralement recommandés ne seraient pas les plus efficaces.",
+      "url": "https://www.futura-sciences.com/sante/actualites/osteoporose-marche-course-pied-yoga-tai-chi-vaste-etude-revele-exercice-demarque-garder-os-solides-apres-60-ans-cela-risque-vous-surprendre-139889/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/e/c/e/ece73f320b_50264301_homme-senior-activite-physique-1.jpg",
+      "date": "2026-12-05T05:28:01+00:00",
+      "date_formatted": "5 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Douze livres scientifiques à découvrir : Albert Einstein, la génétique, les oiseaux…",
+      "desc": "Les journalistes Sciences du « Monde » ont sélectionné leurs ouvrages préférés. Au programme, le mythe de l’ADN, des ovnis ou encore les épidémies.",
+      "url": "https://www.lemonde.fr/livres/article/2026/12/05/douze-livres-scientifiques-a-decouvrir-albert-einstein-la-genetique-les-oiseaux_6818501_3260.html",
+      "image": "https://img.lemde.fr/2026/12/05/731/128/976/488/644/322/60/0/1591173_upload-1-wibkvdkumvnx-715zcfne4nl-sl1500.jpg",
+      "date": "2026-12-05T05:00:23+00:00",
+      "date_formatted": "5 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Etats-Unis : Nidal Hasan sera fusillé samedi, une première exécution de ce type dans le pays depuis la Seconde Guerre mondiale",
+      "desc": "Condamné à mort en 2013 par un jury militaire, Nidal Hasan sera exécuté samedi 5 décembre. Il a été reconnu coupable d’avoir tué 13 personnes en 2009 sur une base militaire pour protester contre les interventions militaires en Afghanistan et en Irak.",
+      "url": "https://www.liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE/",
+      "image": null,
+      "date": "2026-12-04T20:43:41+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Mort à 97 ans de l’un des rescapés de l’attentat de Saint-Etienne-du-Rouvray de 2016",
+      "desc": "Guy Coponet, un paroissien grièvement blessé par deux jihadistes lors de l’attentat contre le père Hamel, est mort jeudi, a annoncé vendredi le maire de la ville normande et le diocèse de Rouen.",
+      "url": "https://www.liberation.fr/societe/police-justice/mort-a-97-ans-de-lun-des-rescapes-de-lattentat-de-saint-etienne-du-rouvray-de-2016-20261204_NST3H2QU4JESLCVM37D2V2XLPQ/",
+      "image": null,
+      "date": "2026-12-04T20:28:08+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Hommage aux victimes de l’attentat de Trappes : le discours intégral de Valérie Brouziza, la mère de Pengo Bossio Wangi",
+      "desc": "Le jeune homme est mort le 23 octobre dans la commune des Yvelines, sous les balles de Kevin Tessier. Ce vendredi 4 décembre, sa mère a prononcé un vibrant discours que «Libé» publie dans son intégralité.",
+      "url": "https://www.liberation.fr/societe/hommage-aux-victimes-de-lattentat-de-trappes-le-discours-integral-de-valerie-brouziza-la-mere-de-pengo-bossio-wangi-20261204_MPP7TGV3F5C2JOTCHX6HZXGX6Q/",
+      "image": null,
+      "date": "2026-12-04T20:23:01+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
     {
       "title": "Chahuté en Guadeloupe, Jordan Bardella dénonce un «guet-apens» et des «manquements» de l’Etat",
       "desc": "Le dirigeant d’extrême droite devait être interviewé jeudi lors du JT de Guadeloupe la Première. Des gendarmes, arrivés tardivement selon lui, ont dû faire usage de gaz lacrymogènes pour disperser des militants.",
@@ -60,16 +110,6 @@
       "date": "2026-12-04T17:17:09+00:00",
       "date_formatted": "4 December 2026",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "«Etre français, ce n’est pas être blanc» : aux Invalides, le vibrant discours de la mère de Pengo Bossio Wangi",
-      "desc": "L’hommage national au jeune homme mort sous les balles de Kevin Tessier, le 23 octobre à Trappes, s’est déroulé ce vendredi matin. Deux médailles lui ont été remises à titre posthume. Sébastien Lecornu a appelé à «regarder en face le racisme qui tue».",
-      "url": "https://www.liberation.fr/societe/police-justice/etre-francais-ce-nest-pas-etre-blanc-aux-invalides-le-vibrant-discours-de-la-mere-de-pengo-bossio-wangi-20261204_FP3IGGTG35BT5DSRLCTBMNFIWQ/",
-      "image": null,
-      "date": "2026-12-04T16:44:22+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -300,16 +340,6 @@
       "date": "2026-12-03T07:09:10+00:00",
       "date_formatted": "3 December 2026",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "\"C'est une question de santé publique, féministe et de droit du travail\" : le cancer du sein sera-t-il reconnu comme maladie professionnelle ?",
-      "desc": "Portée par le groupe écologiste, une proposition de résolution, présentée jeudi à l'Assemblée nationale, vise à inciter le gouvernement à inscrire le cancer du sein dans le tableau des maladies professionnelles.",
-      "url": "https://www.franceinfo.fr/sante/cancer/c-est-une-question-de-sante-publique-feministe-et-de-droit-du-travail-le-cancer-du-sein-sera-t-il-reconnu-comme-maladie-professionnelle_8311584.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/SBjxNpSa0QMuLE_1ZXs04aNMm70/0x281:5410x3324/432x243/filters:format(jpg)/2026/12/02/6b10633391686727187540.jpg",
-      "date": "2026-12-03T06:46:20+00:00",
-      "date_formatted": "3 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
