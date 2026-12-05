@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-05T14:48:48.426787+00:00",
-  "count": 66,
+  "generated_at": "2026-12-05T23:32:39.240826+00:00",
+  "count": 69,
   "articles": [
+    {
+      "title": "Lille : Trois cas de diphtérie repérés dans une même famille, un enfant hospitalisé",
+      "desc": "Un enfant a été testé positifs à la diphtérie après un passage aux urgences pédiatriques du CHU de Lille. Deux autres membres de sa famille, un adulte et un enfant, ont également été diagnostiqués positifs à cette maladie rare selon la Voix du Nord",
+      "url": "https://www.20minutes.fr/sante/4268090-20261205-lille-trois-cas-diphterie-reperes-famille-enfant-hospitalise?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/9SLW1_vhQwaBP0dPTZcfEik/1200x768_vaccins-diphterie-tetanos-polio-coqueluche-certificat-international-de-vaccination-ou-de-prophylaxie-republique-francaise-ministere-charge-de-la-sante-organisation-mondiale-de-la-sante-centre-de-vaccinations-internationales-de-l-aeroport-nice-cote-d-azur-nice-france-27-11-2026-syspeo-sys-a044-credit-syspeo-sipa-2612021756",
+      "date": "2026-12-05T21:30:22+00:00",
+      "date_formatted": "5 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Avec l’exécution de Nidal Hasan, l’armée américaine renoue avec la peine capitale",
+      "desc": "L’ancien psychiatre de l’armée de terre a été fusillé samedi à Fort Hood, au Texas. Condamné à mort par un jury militaire, il avait été reconnu coupable d’avoir tué 13 personnes en 2009 sur une base de l’armée pour protester contre les interventions américaines en Afghanistan et en Irak.",
+      "url": "https://www.liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE/",
+      "image": null,
+      "date": "2026-12-05T19:34:17+00:00",
+      "date_formatted": "5 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Des frappes russes font au moins douze morts en Ukraine",
+      "desc": "Les attaques ont touché plusieurs régions, notamment Kyiv et la centrale hydroélectrique de Kaniv. A Zaporijia, un drone russe a frappé la foule rassemblée autour du sapin de Noël, faisant cinq blessés.",
+      "url": "https://www.liberation.fr/international/europe/des-frappes-russes-font-au-moins-douze-morts-en-ukraine-20261205_7QSI4MPXRNHVDL3YDKXQNWTTF4/",
+      "image": null,
+      "date": "2026-12-05T17:41:43+00:00",
+      "date_formatted": "5 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Mort de Quentin Deranque : Lisnard et Retailleau réclament la démission du député LFI Raphaël Arnault",
+      "desc": "Les deux candidats à la présidentielle font suite aux informations du «Figaro», selon lesquelles Raphaël Arnault, contrairement à ses affirmations, aurait été rapidement informé de l’affrontement et aurait salué les militants antifas impliqués.",
+      "url": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/",
+      "image": null,
+      "date": "2026-12-05T17:00:37+00:00",
+      "date_formatted": "5 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Trois cas de diphtérie diagnostiqués au sein d'une même famille au CHU de Lille",
+      "desc": "Le premier cas a été détecté chez un enfant en bas âge admis aux urgences pédiatriques de l'hôpital qui a immédiatement mis en place un dépistage auprès des membres de sa famille ainsi que des soignants ayant été en contact avec l'enfant.",
+      "url": "https://www.franceinfo.fr/sante/maladie/trois-cas-de-diphterie-diagnostiques-au-sein-d-une-meme-famille-au-chu-de-lille_8316237.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/57bXbJ1gbnwLzAAK_x98gJ8NWvY/0x0:4000x2250/432x243/filters:format(jpg)/2026/12/05/6b14295a15f16686594817.jpg",
+      "date": "2026-12-05T16:11:10+00:00",
+      "date_formatted": "5 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
     {
       "title": "Marche, course à pied, yoga, tai-chi… : une vaste étude révèle l’exercice qui se démarque pour garder des os solides après 60 ans, et cela risque de vous surprendre",
       "desc": "L’activité physique est un pilier essentiel pour prévenir et freiner la perte de densité osseuse liée à l’âge. Des chercheurs ont testé plusieurs types d’exercices pour renforcer les os. Ceux généralement recommandés ne seraient pas les plus efficaces.",
@@ -17,7 +67,7 @@
       "desc": "Les journalistes Sciences du « Monde » ont sélectionné leurs ouvrages préférés. Au programme, le mythe de l’ADN, des ovnis ou encore les épidémies.",
       "url": "https://www.lemonde.fr/livres/article/2026/12/05/douze-livres-scientifiques-a-decouvrir-albert-einstein-la-genetique-les-oiseaux_6818501_3260.html",
       "image": "https://img.lemde.fr/2026/12/05/731/128/976/488/644/322/60/0/1591173_upload-1-wibkvdkumvnx-715zcfne4nl-sl1500.jpg",
-      "date": "2026-12-05T05:00:23+00:00",
+      "date": "2026-12-05T05:00:15+00:00",
       "date_formatted": "5 December 2026",
       "source": "Le Monde Science",
       "type": "science"
@@ -353,16 +403,6 @@
       "type": "presse"
     },
     {
-      "title": "Paris : Le masque de nouveau obligatoire dans les hôpitaux publics à cause d’un virus respiratoire",
-      "desc": "Les hôpitaux publics de Paris remettent le masque sur les visages. En cause, le VRS, virus à l’origine de la bronchiolite, qui a fait basculer l’Île-de-France en phase épidémique",
-      "url": "https://www.20minutes.fr/sante/4267275-20261202-paris-masque-nouveau-obligatoire-hopitaux-publics-cause-virus-respiratoire?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/Ap2gj7-iTcGVHSWb7ucvfik/1200x768_urgences-hopital-pasteur-2-centre-hospitalier-universitaire-nice-france-31-12-2023-syspeo-sys-j024-credit-syspeo-sipa-2401010930",
-      "date": "2026-12-02T09:48:23+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Alain Carpentier, chirurgien français, pionnier du cœur artificiel, est mort à l’âge de 93 ans",
       "desc": "Le chirurgien avait créé, avec l’industriel Jean-Luc Lagardère, la société Carmat, qui commercialisait des cœurs artificiels qu’il avait réussi à mettre au point après des années de recherches.",
       "url": "https://www.lemonde.fr/sante/article/2026/12/02/alain-carpentier-chirurgien-francais-pionnier-du-c-ur-artificiel-est-mort-a-l-age-de-93-ans_6817498_1651302.html",
@@ -408,16 +448,6 @@
       "url": "https://www.lemonde.fr/sante/article/2026/12/01/faire-connaitre-la-prep-limiter-l-information-aux-seules-personnes-considerees-comme-a-risque-face-au-vih-serait-une-erreur_6817190_1651302.html",
       "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/16725db_upload-1-fstl8ibx7rsh-frame-895.jpg",
       "date": "2026-12-01T12:30:08+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Un homme de 80 ans qui avait tué sa femme gravement malade, à sa demande, est acquitté une nouvelle fois",
-      "desc": "En 2021, Bernard Pallot avait mortellement étranglé son épouse, qui souffrait de plusieurs pathologies, notamment d’une pathologie pulmonaire chronique et d’ostéoporose.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/01/un-octogenaire-qui-a-tue-sa-femme-gravement-malade-est-acquitte-une-nouvelle-fois_6817154_3224.html",
-      "image": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/882b2d9_upload-1-czkuxeohewln-frame-1276.jpg",
-      "date": "2026-12-01T08:57:20+00:00",
       "date_formatted": "1 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
