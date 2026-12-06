@@ -1,13 +1,43 @@
 {
-  "generated_at": "2026-12-06T14:47:45.345742+00:00",
-  "count": 52,
+  "generated_at": "2026-12-06T23:41:42.126632+00:00",
+  "count": 61,
   "articles": [
     {
-      "title": "Mort de Quentin Deranque : le porte-parole du gouvernement, David Lisnard et Bruno Retailleau réclament la démission du député LFI Raphaël Arnault",
-      "desc": "Ces déclarations font suite aux révélations du «Figaro», selon lesquelles Raphaël Arnault, contrairement à ses affirmations, aurait été rapidement informé de l’affrontement et aurait salué les militants antifas impliqués.",
-      "url": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/",
+      "title": "Mort à 100 ans de la Française Frania Eisenbach Haverland, une des dernières rescapées de la Shoah",
+      "desc": "Déportée à 17 ans, la rescapée née en Pologne a survécu à quatre camps nazis avant de s’établir en France et de raconter son histoire dans un souci de mémoire et de transmission. Elle est morte vendredi 4 décembre.",
+      "url": "https://www.liberation.fr/sciences/histoire/mort-a-100-ans-de-la-francaise-frania-eisenbach-haverland-une-des-dernieres-rescapees-de-la-shoah-20261206_AISKLYWGH5ENZELFNMUSDIJOVA/",
       "image": null,
-      "date": "2026-12-06T14:37:55+00:00",
+      "date": "2026-12-06T19:53:08+00:00",
+      "date_formatted": "6 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
+      "desc": "\"Si la violence ne cesse pas immédiatement, il deviendra presque impossible de contenir le virus Ebola Bundibugyo\", a averti le patron de l'OMS.",
+      "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/x6gu5CnBgXpykYFzoPRTW-6yGrI/0x248:5472x3326/432x243/filters:format(jpg)/2026/12/06/6b153a54d4eb5618411689.jpg",
+      "date": "2026-12-06T18:56:36+00:00",
+      "date_formatted": "6 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "A Paris, quarante ans après la mort de Malik Oussekine : «La répression aveugle, comme aujourd’hui, ça peut tuer»",
+      "desc": "Ce dimanche 6 décembre dans la capitale, proches, militants et anonymes ont rendu hommage à l’étudiant tué par des policiers en 1986. Le maire de la ville, Emmanuel Grégoire, a annoncé qu’une avenue du XIIe arrondissement porterait son nom.",
+      "url": "https://www.liberation.fr/societe/a-paris-quarante-ans-apres-la-mort-de-malik-oussekine-la-repression-aveugle-comme-aujourdhui-ca-peut-tuer-20261206_3GC6WGEAUNFOPDMHTQYCRJS74U/",
+      "image": null,
+      "date": "2026-12-06T18:41:51+00:00",
+      "date_formatted": "6 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Mort de La Monte Young, monstre sacré de la musique américaine",
+      "desc": "Le compositeur américain à la poursuite d’une musique infinie, pionnier de l’art conceptuel et père du minimalisme, est mort le 4 décembre à New York. Il avait 91 ans.",
+      "url": "https://www.liberation.fr/culture/musique/mort-de-la-monte-young-monstre-sacre-de-la-musique-americaine-20261206_DVZCYOMGRJAKNEM35YMEG6I6WQ/",
+      "image": null,
+      "date": "2026-12-06T17:46:42+00:00",
       "date_formatted": "6 December 2026",
       "source": "Libération",
       "type": "presse"
@@ -20,26 +50,6 @@
       "date": "2026-12-06T12:39:48+00:00",
       "date_formatted": "6 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
-      "desc": "\"Si la violence ne cesse pas immédiatement, il deviendra presque impossible de contenir le virus Ebola Bundibugyo\", a averti le patron de l'OMS.",
-      "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/x6gu5CnBgXpykYFzoPRTW-6yGrI/0x248:5472x3326/432x243/filters:format(jpg)/2026/12/06/6b153a54d4eb5618411689.jpg",
-      "date": "2026-12-06T11:42:03+00:00",
-      "date_formatted": "6 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Israël annonce avoir tué, entre autres, Nafaz Sabih, le chef militaire du Hamas",
-      "desc": "Selon Benyamin Nétanyahou et son ministre de la Défense, il s’agit du cinquième chef militaire du Hamas à périr dans des frappes israéliennes depuis l’attaque du 7 Octobre. La frappe, dans la nuit de samedi à dimanche, a fait 5 morts.",
-      "url": "https://www.liberation.fr/international/moyen-orient/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-20261206_ZVGNTIXDZ5HZHDDIWK4JADLUPY/",
-      "image": null,
-      "date": "2026-12-06T10:34:16+00:00",
-      "date_formatted": "6 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -173,6 +183,16 @@
       "type": "science"
     },
     {
+      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
+      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
+      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
+      "image": null,
+      "date": "2026-12-04T13:43:53+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
       "title": "« La maladie est une étape difficile », Aurélien Paret-Peintre souffre d’un lymphome",
       "desc": "Vainqueur d’étape sur le Tour d’Italie en 2023, le coureur de Décathlon CMA-CGM souffre d’un cancer du système lymphatique",
       "url": "https://www.20minutes.fr/sport/cyclisme/4267857-20261204-maladie-etape-difficile-aurelien-paret-peintre-souffre-lymphome?at_medium=display&at_campaign=149",
@@ -191,16 +211,6 @@
       "date_formatted": "4 December 2026",
       "source": "Sciences & Avenir",
       "type": "science"
-    },
-    {
-      "title": "\"Une revanche sur la maladie\" : Lubin, enfant du Téléthon, est devenu photographe pro",
-      "desc": "En 2014, alors qu’il est encore enfant, Lubin participe au Téléthon pour parler de l’amyotrophie spinale, une maladie neuro-musculaire dont il est atteint. Sept ans plus tard, en 2021, il bénéficie d’un traitement qui change sa vie, en lui permettant de regagner en autonomie. Aujourd’hui âgé de 19 a",
-      "url": "https://www.franceinfo.fr/societe/telethon/une-revanche-sur-la-maladie-lubin-enfant-du-telethon-est-devenu-photographe-pro_8311650.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/JxGJfF7OjhNKEb5yqXTbuEuaB-A/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/02/6b106cf0d0361859715197.jpg",
-      "date": "2026-12-04T09:00:02+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "Coller les chromosomes pour lutter contre l’infertilité",
@@ -373,6 +383,16 @@
       "type": "science"
     },
     {
+      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
+      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
+      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
+      "image": null,
+      "date": "2026-12-01T16:00:41+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
       "title": "Des mini-cerveaux humains envoyés dans l’espace pour mieux comprendre Alzheimer : des découvertes majeures en un temps record",
       "desc": "La maladie d’Alzheimer évolue lentement. Les symptômes apparaissent généralement 10 à 20 ans après les lésions cérébrales. Que se passe-t-il dans le cerveau durant cette période ? L’espace nous a permis d'en savoir plus. Des chercheurs ont tenté l’expérience.",
       "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-mini-cerveaux-humains-envoyes-espace-mieux-comprendre-alzheimer-decouvertes-majeures-temps-record-139755/#xtor%3DRSS-8",
@@ -423,16 +443,6 @@
       "type": "science"
     },
     {
-      "title": "Vos reins travaillent pour vous 24 heures sur 24 : voici comment les préserver et savoir quand les faire contrôler",
-      "desc": "Filtrer le sang, réguler la tension, fabriquer les globules rouges : les reins accomplissent un travail silencieux mais vital. C’est tout aussi discrètement que les maladies rénales évoluent et ne se manifestent souvent qu'à un stade avancé, quand ces organes sont déjà endommagés. Pourtant, la...",
-      "url": "https://www.futura-sciences.com/sante/actualites/rein-vos-reins-travaillent-vous-24-heures-24-voici-preserver-savoir-faire-controler-139065/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/c/d/4/cd47ac5d6c_50262902_maladie-renale-reins.jpg",
-      "date": "2026-11-30T05:28:39+00:00",
-      "date_formatted": "30 November 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
       "title": "Avec le recul de la vaccination, des maladies oubliées font un inquiétant retour",
       "desc": "La pandémie de Covid-19 a porté un coup aux programmes de vaccination. Depuis, les retards s'accumulent et les financements diminuent. De la rougeole à la poliomyélite en passant par la diphtérie, plusieurs maladies infectieuses profitent de ces failles pour regagner du terrain. Les scientifiques s'",
       "url": "https://www.sciencesetavenir.fr/sante/vaccination-l-inquietant-retour-des-maladies-oubliees_196281?xtor=RSS-16",
@@ -463,6 +473,16 @@
       "type": "science"
     },
     {
+      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
+      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
+      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
+      "image": null,
+      "date": "2026-11-25T23:30:19+00:00",
+      "date_formatted": "25 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
       "title": "L'alcool progresse chez les mineurs et reste meurtrier sur les routes",
       "desc": "L'alcool gagne du terrain chez les mineurs et reste impliqué dans plus d'un quart des décès sur les routes. Un double constat alarmant dressé par l'Observatoire français des drogues et des tendances addictives (OFDT) dans une étude publiée mardi 24 novembre.",
       "url": "https://www.sciencesetavenir.fr/sante/l-alcool-progresse-chez-les-mineurs-et-reste-meurtrier-sur-les-routes_196379?xtor=RSS-16",
@@ -480,6 +500,16 @@
       "date": "2026-11-24T08:00:00+00:00",
       "date_formatted": "24 November 2026",
       "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
+      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
+      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
+      "image": null,
+      "date": "2026-11-24T05:00:51+00:00",
+      "date_formatted": "24 November 2026",
+      "source": "Inserm",
       "type": "science"
     },
     {
@@ -520,6 +550,66 @@
       "date": "2026-11-20T13:00:00+00:00",
       "date_formatted": "20 November 2026",
       "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
+      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
+      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
+      "image": null,
+      "date": "2026-11-18T15:23:56+00:00",
+      "date_formatted": "18 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
+      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
+      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
+      "image": null,
+      "date": "2026-10-23T10:21:34+00:00",
+      "date_formatted": "23 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Virus Shamonda : une première détection chez l’être humain",
+      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
+      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
+      "image": null,
+      "date": "2026-10-22T09:51:55+00:00",
+      "date_formatted": "22 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
+      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
+      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
+      "image": null,
+      "date": "2026-10-20T04:00:54+00:00",
+      "date_formatted": "20 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Soupçon de cas de peste : mode de transmission, traitements… que sait-on de cette maladie ?",
+      "desc": "Alors que le cas d’une laborantine russe qui serait décédée de la peste en Russie fait la Une de nombreux médias, que l’intérêt pour le mot-clé « peste » sur Google a été multiplié par plus de 10 en une semaine et qu’une partie de la sphère complotiste s’est emparée du sujet, Canal détox fait le poi",
+      "url": "https://presse.inserm.fr/canal-detox/soupcon-de-cas-de-peste-mode-de-transmission-traitements-que-sait-on-de-cette-maladie/",
+      "image": null,
+      "date": "2026-10-12T14:40:34+00:00",
+      "date_formatted": "12 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Au Nigeria, une stratégie innovante associe vaccination et nutrition préventive pour augmenter la couverture vaccinale des enfants",
+      "desc": "Au Nigeria, la sous-nutrition et les maladies infectieuses constituent une double menace pour la survie de l'enfant, en particulier dans les zones où le fardeau de la malnutrition est élevé et les couvertures vaccinales faibles. Face à ce double enjeu de santé publique, des scientifiques et des huma",
+      "url": "https://presse.inserm.fr/au-nigeria-une-strategie-innovante-associe-vaccination-et-nutrition-preventive-pour-augmenter-la-couverture-vaccinale-des-enfants/73337/",
+      "image": null,
+      "date": "2026-10-02T10:00:59+00:00",
+      "date_formatted": "2 October 2026",
+      "source": "Inserm",
       "type": "science"
     }
   ]
