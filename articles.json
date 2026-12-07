@@ -1,7 +1,147 @@
 {
-  "generated_at": "2026-12-07T04:54:38.114130+00:00",
-  "count": 61,
+  "generated_at": "2026-12-07T17:43:50.728757+00:00",
+  "count": 63,
   "articles": [
+    {
+      "title": "Carte Vitale : d’où viennent les milliards d’euros d’économies espérés par le camp de David Lisnard ?",
+      "desc": "L’équipe du candidat Nouvelle Energie cible le maintien des droits à l’Assurance-maladie après la fin d’un contrat de travail ou un départ à l’étranger. Le montant qui pourrait être économisé n’a cependant jamais été précisément établi.",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/carte-vitale-d-ou-viennent-les-milliards-d-euros-d-economies-esperes-par-le-camp-de-david-lisnard_6819148_4355770.html",
+      "image": "https://img.lemde.fr/2026/12/07/414/0/5000/2500/644/322/60/0/fdc507e_upload-1-k6jzxfmejeci-afp-20241205-hl-souzounoff-2597428-v1-highres-francesaintouenpharmacydrugshealt.jpg",
+      "date": "2026-12-07T18:00:15+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "La prostate grossit souvent avec l'âge : des chercheurs ont repéré des cellules qui pourraient l'expliquer",
+      "desc": "Chaque année, des millions d'hommes découvrent que leur prostate grossit sans qu'on sache vraiment pourquoi. Un type de cellule jusqu'alors ignoré vient peut-être de changer la donne. Des chercheurs de Johns Hopkins University ont publié en octobre 2026 une découverte qui pourrait transformer...",
+      "url": "https://www.futura-sciences.com/sante/actualites/urologie-prostate-grossit-souvent-age-chercheurs-ont-repere-cellules-pourraient-expliquer-k8p9-139919/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/1/7/4/174e4f86dd_50264343_prostate-age.jpg",
+      "date": "2026-12-07T18:00:00+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "«Mes clientes ne comprennent pas qu’il y ait autant d’accidents et de morts» : la multinationale Paprec de retour devant la justice",
+      "desc": "Le géant du recyclage français comparaît pour homicide involontaire devant le tribunal de Nîmes, ce mardi 8 décembre, après la mort d’un salarié en 2025. L’entreprise a déjà été condamnée en première instance dans deux autres affaires depuis le début de l’année.",
+      "url": "https://www.liberation.fr/economie/social/mes-clientes-ne-comprennent-pas-quil-y-ait-autant-daccidents-et-de-morts-la-multinationale-paprec-de-retour-devant-la-justice-20261207_VR4A7TQWFJBITPOAT73WHX2SX4/",
+      "image": null,
+      "date": "2026-12-07T17:41:00+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Le ministre de la Santé du Nigeria déclare le pays \"exempt\" du virus Ebola, après 42 jours sans nouveau cas recensé",
+      "desc": "Après un premier signalement en octobre, lié à l'épidémie qui fait rage en République démocratique du Congo, le Nigeria n'a plus recensé aucun cas.",
+      "url": "https://www.franceinfo.fr/sante/maladie/ebola/le-ministre-de-la-sante-du-nigeria-declare-le-pays-exempt-du-virus-ebola_8318370.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/chiEkkK8KwZq_MG-t3tTOV06u0E/0x221:4200x2583/432x243/filters:format(jpg)/2026/12/07/6b16af0ea31e1451374464.jpg",
+      "date": "2026-12-07T17:10:14+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Mayotte : la variole B, ou mpox, gagne du terrain, alertent les autorités sanitaires",
+      "desc": "L’agence régionale de santé de Mayotte a repéré une « circulation locale du virus » depuis le début de l’année 2026, avec soixante-seize cas enregistrés sur l’île, dont vingt hospitalisations.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/07/mayotte-la-variole-b-ou-mpox-gagne-du-terrain-alertent-les-autorites-sanitaires_6819135_3224.html",
+      "image": "https://img.lemde.fr/2026/12/07/283/0/6231/3115/644/322/60/0/b9c1352_upload-1-yxayrxl3mfc9-afp-20260827-c6mm9zt-v1-highres-franceoverseasmayottepoliticsgovernment.jpg",
+      "date": "2026-12-07T16:40:13+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "«Pourquoi ce régulateur n’a pas voulu écouter notre fille ?» : les parents de Morgane, 28 ans, morte lors d’un appel au Samu, portent plainte pour «homicide involontaire»",
+      "desc": "Le 2 avril, la jeune femme iséroise a été placée en attente durant plus d’une heure malgré ses supplications. Huit mois après le drame, ses proches cherchent à comprendre les défaillances de sa prise en charge.",
+      "url": "https://www.liberation.fr/societe/police-justice/les-parents-dune-jeune-femme-morte-lors-dun-appel-au-samu-portent-plainte-pour-homicide-involontaire-20261207_FVF4NPTX4RGNZDTX7KEVCR3AJY/",
+      "image": null,
+      "date": "2026-12-07T16:36:55+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "«Ma cliente perd un combat pour la vérité» : Francis Heaulme meurt avant son ultime procès",
+      "desc": "Avec le décès du tueur en série s’éteint aussi la procédure judiciaire concernant la mort de Jean-Christophe Clément qui devait se tenir début 2027. L’avocat de sa fille fait part de sa «colère» et de son sentiment «d’injustice» à l’issue d’un marathon judiciaire long de trente-sept ans.",
+      "url": "https://www.liberation.fr/societe/police-justice/ma-cliente-perd-un-combat-pour-la-verite-francis-heaulme-meurt-avant-son-ultime-proces-20261207_HU5EMSRGJJCZ3AGZ3RUAHASOMA/",
+      "image": null,
+      "date": "2026-12-07T15:55:31+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Les voisins d’une femme atteinte du syndrome de Diogène n’en peuvent plus, le bailleur cherche une solution",
+      "desc": "Face à une locataire souffrant du syndrome de Diogène à Rochefort (Charente-Maritime), le bailleur cherche à gérer cette « pathologie lourde » au mieux pour la quinquagénaire et ses voisins, dont le quotidien est difficile, indique Sud Ouest",
+      "url": "https://www.20minutes.fr/societe/4268480-20261207-voisins-femme-atteinte-syndrome-diogene-peuvent-plus-bailleur-cherche-solution?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/DIfkK5rfSrSPhxOmmvbyfyk/1200x768_serrure-appartement-illustration",
+      "date": "2026-12-07T15:40:43+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Mort de Francis Heaulme : qu'est-ce que le syndrome de Klinefelter dont était atteint le tueur en série ?",
+      "desc": "Francis Heaulme, condamné pour onze homicides commis entre 1984 et 1992, est mort ce lundi en détention à l'âge de 67 ans. Porteur du syndrome de Klinefelter, une anomalie chromosomique, il présentait une morphologie singulière.",
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-francis-heaulme-qu-est-ce-que-le-syndrome-de-klinefelter-dont-etait-atteint-le-tueur-en-serie_8318022.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/khQ-VyJ6q5jQB-ydCoPxNabihmo/0x70:1432x876/432x243/filters:format(jpg)/2017/12/29/phpHBTuq1_1.jpg",
+      "date": "2026-12-07T14:49:24+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Espagne : Sortie de l’hôpital sept heures après une opération, cette patiente soignée pour un cancer est morte peu après",
+      "desc": "Les proches d’une patiente morte en 2020 peu après sa sortie d’un hôpital d’Ibiza (Espagne) recevront 227.000 euros versés par l’établissement et une compagnie d’assurances après que la justice a reconnu une erreur médicale, selon « Diario de Ibiza »",
+      "url": "https://www.20minutes.fr/monde/espagne/4268418-20261207-espagne-sortie-hopital-sept-heures-apres-operation-patiente-soignee-cancer-morte-peu-apres?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/qdj7Tvn-QJmlUvAv41sGZik/1200x768_paris-le-05-juillet-2012-ouverture-et-visite-d-un-nouveau-batiment-de-l-hopital-tenon-20e-dedie-a-l-accueil-des-urgences-la-chirurgie-l-imagerie-et-l-anesthesie-reanimation-patients-malades-chambres-lits-d-hopital",
+      "date": "2026-12-07T13:07:21+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Nigeria : le gouvernement déclare le pays exempt d’Ebola, après quarante-deux jours sans nouveau cas",
+      "desc": "Le ministre de la santé du Nigeria, Muhammad Ali Pate, a déclaré lundi 7 décembre que son pays était désormais exempt d’Ebola. Le premier cas de la maladie avait été signalé en octobre.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/07/nigeria-le-gouvernement-declare-le-pays-exempt-d-ebola-apres-quarante-deux-jours-sans-nouveau-cas_6819111_3212.html",
+      "image": "https://img.lemde.fr/2026/12/07/137/0/3157/1578/644/322/60/0/60f10bc_upload-1-vee4mpyv1bnt-2026-10-22t183210z-2134598522-rc2h8oag4gzb-rtrmadp-3-health-ebola-nigeria.JPG",
+      "date": "2026-12-07T12:59:12+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "\"Je suis en train de mourir\" : les parents de Morgane, morte à 28 ans d'une embolie pulmonaire à Grenoble après un appel au Samu, portent plainte pour homicide involontaire",
+      "desc": "Le CHU de Grenoble, dont dépend le Samu, a expliqué avoir \"engagé une analyse interne dans le cadre de sa procédure relative aux événements indésirables graves\". Les parents de la victime reprochent à l'interlocuteur du Samu d'avoir tardé avant de prendre en charge sa demande.",
+      "url": "https://www.franceinfo.fr/faits-divers/je-suis-en-train-de-mourir-les-parents-d-une-jeune-femme-morte-d-une-embolie-pulmonaire-a-grenoble-apres-un-appel-au-samu-portent-plainte-pour-homicide-involontaire_8318193.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/Q3ea_Rdkrt1pUSl03P_kG9zGoxk/0x701:6737x4491/432x243/filters:format(jpg)/2026/12/07/6b1691cbc0ce2470635138.jpg",
+      "date": "2026-12-07T12:17:12+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "De l’ADN à l’IA : comment les biotechnologies ont transformé la médecine",
+      "desc": "Les biotechnologies ont profondément transformé notre compréhension du vivant et bouleversé la médecine moderne. Des découvertes fondamentales aux innovations technologiques, jusqu’à leurs applications médicales, elles ont permis de mieux comprendre les maladies, d’en identifier les mécanismes...",
+      "url": "https://www.futura-sciences.com/sante/actualites/medecine-adn-ia-biotechnologies-ont-transforme-medecine-138345/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/d/d/0/dd04af35f4_50261737_biotechnologie-adn-ia.jpg",
+      "date": "2026-12-07T10:30:00+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Des gouttes nasales ont rendu à de vieilles souris une mémoire de jeunesse, une nouvelle piste contre Alzheimer selon les experts",
+      "desc": "Et si soigner Alzheimer passait par quelques gouttes dans le nez ? Des chercheurs australiens ont obtenu des résultats surprenants sur des souris, en utilisant la même technologie que les vaccins ARN contre la Covid-19. La mémoire restaurée, sans toucher aux fameuses plaques amyloïdes… De quoi...",
+      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-gouttes-nasales-ont-rendu-vieilles-souris-memoire-jeunesse-nouvelle-piste-alzheimer-selon-experts-k8p9-139904/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/b/c/9/bc93a36e75_50264324_spray-nasal-alzheimer.jpg",
+      "date": "2026-12-07T10:00:00+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
     {
       "title": "Des années avant les premières pertes de mémoire, notre cerveau pourrait déjà envoyer des signaux annonçant Alzheimer",
       "desc": "Et si l’on pouvait détecter le risque de développer la maladie d’Alzheimer plusieurs années avant les premiers trous de mémoire, et surtout intervenir avant qu’il ne soit trop tard ? C’est la piste particulièrement prometteuse explorée par des chercheurs de Stanford. En étudiant l’activité...",
@@ -11,16 +151,6 @@
       "date_formatted": "7 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Mort à 100 ans de la Française Frania Eisenbach Haverland, une des dernières rescapées de la Shoah",
-      "desc": "Déportée à 17 ans, la rescapée née en Pologne a survécu à quatre camps nazis avant de s’établir en France et de raconter son histoire dans un souci de mémoire et de transmission. Elle est morte vendredi 4 décembre.",
-      "url": "https://www.liberation.fr/sciences/histoire/mort-a-100-ans-de-la-francaise-frania-eisenbach-haverland-une-des-dernieres-rescapees-de-la-shoah-20261206_AISKLYWGH5ENZELFNMUSDIJOVA/",
-      "image": null,
-      "date": "2026-12-06T19:53:08+00:00",
-      "date_formatted": "6 December 2026",
-      "source": "Libération",
-      "type": "presse"
     },
     {
       "title": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
@@ -33,26 +163,6 @@
       "type": "presse"
     },
     {
-      "title": "A Paris, quarante ans après la mort de Malik Oussekine : «La répression aveugle, comme aujourd’hui, ça peut tuer»",
-      "desc": "Ce dimanche 6 décembre dans la capitale, proches, militants et anonymes ont rendu hommage à l’étudiant tué par des policiers en 1986. Le maire de la ville, Emmanuel Grégoire, a annoncé qu’une avenue du XIIe arrondissement porterait son nom.",
-      "url": "https://www.liberation.fr/societe/a-paris-quarante-ans-apres-la-mort-de-malik-oussekine-la-repression-aveugle-comme-aujourdhui-ca-peut-tuer-20261206_3GC6WGEAUNFOPDMHTQYCRJS74U/",
-      "image": null,
-      "date": "2026-12-06T18:41:51+00:00",
-      "date_formatted": "6 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Mort de La Monte Young, monstre sacré de la musique américaine",
-      "desc": "Le compositeur américain à la poursuite d’une musique infinie, pionnier de l’art conceptuel et père du minimalisme, est mort le 4 décembre à New York. Il avait 91 ans.",
-      "url": "https://www.liberation.fr/culture/musique/mort-de-la-monte-young-monstre-sacre-de-la-musique-americaine-20261206_DVZCYOMGRJAKNEM35YMEG6I6WQ/",
-      "image": null,
-      "date": "2026-12-06T17:46:42+00:00",
-      "date_formatted": "6 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
       "title": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
       "desc": "La recrudescence des affrontements dans l’Est « perturbe grandement la réponse à Ebola en Ituri, au Haut-Uele et au Nord-Kivu », l’épicentre de l’épidémie où plus de 95 % des nouveaux cas sont signalés, a déclaré, dimanche, le chef de l’OMS.",
       "url": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html",
@@ -60,16 +170,6 @@
       "date": "2026-12-06T12:39:48+00:00",
       "date_formatted": "6 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Gaz lacrymogène : le contenu d'une grenade dévoilé",
-      "desc": "Le contenu des grenades lacrymogènes utilisées en France est confidentiel. La Cellule Investigation de Radio France a pu avoir accès à la composition de l'une d'entre elles, la MP7. Cette grenade, qui libère sept palets de gaz, est soupçonnée d'avoir éborgné une adolescente à Mulhouse, le 17 octobre",
-      "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/gaz-lacrymogene-le-contenu-d-une-grenade-devoile_8315151.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/XgLGug6a54za1hDWOyta64GV2yw/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/04/6b12ec7d5c1ab359017205.jpg",
-      "date": "2026-12-06T06:00:04+00:00",
-      "date_formatted": "6 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -93,16 +193,6 @@
       "type": "presse"
     },
     {
-      "title": "Trois cas de diphtérie diagnostiqués au sein d'une même famille au CHU de Lille",
-      "desc": "Le premier cas a été détecté chez un enfant en bas âge admis aux urgences pédiatriques de l'hôpital qui a immédiatement mis en place un dépistage auprès des membres de sa famille ainsi que des soignants ayant été en contact avec l'enfant.",
-      "url": "https://www.franceinfo.fr/sante/maladie/trois-cas-de-diphterie-diagnostiques-au-sein-d-une-meme-famille-au-chu-de-lille_8316237.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/57bXbJ1gbnwLzAAK_x98gJ8NWvY/0x0:4000x2250/432x243/filters:format(jpg)/2026/12/05/6b14295a15f16686594817.jpg",
-      "date": "2026-12-05T16:11:10+00:00",
-      "date_formatted": "5 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Marche, course à pied, yoga, tai-chi… : une vaste étude révèle l’exercice qui se démarque pour garder des os solides après 60 ans, et cela risque de vous surprendre",
       "desc": "L’activité physique est un pilier essentiel pour prévenir et freiner la perte de densité osseuse liée à l’âge. Des chercheurs ont testé plusieurs types d’exercices pour renforcer les os. Ceux généralement recommandés ne seraient pas les plus efficaces.",
       "url": "https://www.futura-sciences.com/sante/actualites/osteoporose-marche-course-pied-yoga-tai-chi-vaste-etude-revele-exercice-demarque-garder-os-solides-apres-60-ans-cela-risque-vous-surprendre-139889/#xtor%3DRSS-8",
@@ -121,16 +211,6 @@
       "date_formatted": "5 December 2026",
       "source": "Le Monde Science",
       "type": "science"
-    },
-    {
-      "title": "Fumer du cannabis est \"probablement cancérogène\", selon une étude de l'OMS",
-      "desc": "Le cannabis fumé n'avait jusqu'à présent jamais fait l'objet d'une évaluation de son éventuel danger par le Centre international de recherche sur le cancer.",
-      "url": "https://www.franceinfo.fr/sante/fumer-du-cannabis-est-probablement-cancerogene-selon-une-etude-de-l-oms_8315280.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/ML4etVw59dxz3QeQ1YBda5woVSU/0x293:5000x3106/432x243/filters:format(jpg)/2026/12/04/6b1300ea3a530158741194.jpg",
-      "date": "2026-12-04T19:39:10+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "Le gouvernement lance le premier programme national de recherche sur la prévention en santé : « Nombre de maladies pourraient être évitées ou traitées plus tôt »",
@@ -171,16 +251,6 @@
       "date_formatted": "4 December 2026",
       "source": "Sciences & Avenir",
       "type": "science"
-    },
-    {
-      "title": "Qu'est-ce que le virus respiratoire syncytial, cette maladie très contagieuse qui fait revenir le masque dans les hôpitaux parisiens et normands ?",
-      "desc": "Le VRS, qui provoque le plus souvent des symptômes légers chez l'adulte, est à l'origine de la bronchiolite chez les nourrissons et peut entraîner des complications respiratoires graves chez les plus âgés.",
-      "url": "https://www.franceinfo.fr/sante/qu-est-ce-que-le-virus-respiratoire-syncytial-cette-maladie-tres-contagieuse-qui-fait-revenir-le-masque-dans-les-hopitaux-parisiens-et-normands_8313942.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/_IjXhZUzo-cSjbe5OmUbTuLmdR8/0x414:7942x4882/432x243/filters:format(jpg)/2026/12/04/6b128a89eea0c380496087.jpg",
-      "date": "2026-12-04T14:35:56+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "Près de deux personnes sur trois de moins de 50 ans portent ce virus : les indices d’un lien avec Alzheimer s’accumulent",
@@ -303,16 +373,6 @@
       "type": "science"
     },
     {
-      "title": "Plus d’une personne handicapée sur quatre n’a pas pu accéder à des soins, de grosses disparités entre régions",
-      "desc": "Selon le dernier baromètre handifaction de l'Assurance Maladie, mesurant l’accès aux soins des personnes en situation de handicap, 28 % des répondants n’ont pas pu accéder aux soins nécessaires.",
-      "url": "https://www.20minutes.fr/sante/4267388-20261203-plus-personne-handicapee-quatre-pu-acceder-soins-grosses-disparites-entre-regions?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/1797k49dRV291Mw2od_QMCk/1200x768_personne-en-fauteuil-roulant-lors-de-l-inspection-des-commerces-pour-le-respect-des-regles-d-accessibilite-pour-les-personnes-handicapees-a-grigny-sur-rhone-le-mardi-2-decembre-2025-en-presence-de-m-xavier-odo-maire-de-grigny-et-de-m-jean-joseph-parriat-president-de-la-carpa-personne-en-fauteuil-roulant-lors-du-controle-des-commerces-sur-le-respect-de-la-reglementation-sur-l-accessibilite-pour-les-personnes-handicapees-a-grigny-sur-rhone-le-mardi-02-decembre-2025-avec-la-presence-de-m-xavier-odo-maire-de-grigny-et-de-m-jean-joseph-parriat-president-du-carpa-doucelin-romain-dsc-3665-credit-romain-doucelin-sipa-2512021409",
-      "date": "2026-12-03T07:09:10+00:00",
-      "date_formatted": "3 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "« Ça risque d’être la plus grande épidémie d’Ebola jamais observée » : des modélisations alertent sur une contagion régionale en Afrique",
       "desc": "L’épidémie qui fait rage actuellement en République démocratique du Congo menace 11 pays de la région, et notamment les plus fragiles (Soudan du Sud, Burundi, République centrafricaine), d’après des modélisations publiées dans « Nature Health ».",
       "url": "https://www.lemonde.fr/planete/article/2026/12/03/ca-risque-d-etre-la-plus-grande-epidemie-d-ebola-jamais-observee-des-modelisations-alertent-sur-une-contagion-regionale-en-afrique_6817824_3244.html",
@@ -333,33 +393,13 @@
       "type": "presse"
     },
     {
-      "title": "La durée des arrêts maladie augmente dans tout l’OCDE, mais davantage en France",
-      "desc": "La durée moyenne des arrêts maladie a bondi de 28 % en France en dix ans, contre 23,5 % dans les pays de l’OCDE, selon une note publiée mercredi par l’organisation",
-      "url": "https://www.20minutes.fr/sante/4267451-20261202-duree-arrets-maladie-augmente-tout-ocde-davantage-france?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/Ij3Wl9oiQ1SubYPtUz2mXyk/1200x768_france-angers-3-fevrier-2026-illustrations-relatives-aux-conges-de-maladie-un-formulaire-de-declaration-d-arret-maladie-cerfa-avec-la-carte-d-assurance-maladie-de-l-utilisateur-photographe-jean-michel-delage-hans-lucas-france-angers-3-fevrier-2026-illustrations-autour-de-l-arret-de-travail-un-document-cerfa-de-declaration-d-arret-de-travail-avec-la-carte-vitale-de-l-utilisateur-photo-jean-michel-delage-hans-lucas-photo-de-jean-michel-delage-hans-lucas-via-afp",
-      "date": "2026-12-02T18:31:04+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Cancer du sein : les députés appellent le gouvernement à reconnaître l’origine professionnelle de la maladie aujourd’hui « invisibilisée »",
       "desc": "L’Assemblée a adopté à l’unanimité une résolution invitant le gouvernement à inscrire le cancer du sein dans les tableaux de maladie professionnelle. Travail de nuit, rayonnements ionisants, produits chimiques : les femmes sont exposées à des facteurs de risque sans en être informées.",
       "url": "https://www.lemonde.fr/planete/article/2026/12/02/cancer-du-sein-le-gouvernement-appele-a-reconnaitre-son-origine-professionnelle-aujourd-hui-invisibilisee_6817587_3244.html",
       "image": "https://img.lemde.fr/2026/12/02/483/0/5796/2898/644/322/60/0/88cb44e_upload-1-4jhkgbfixfpa-afp-20260807-c44y7ke-v1-highres-francehealthcancerwomen.jpg",
       "date": "2026-12-02T18:00:02+00:00",
       "date_formatted": "2 December 2026",
-      "source": "Le Monde Science",
-      "type": "science"
-    },
-    {
-      "title": "Coopérative U : Des gâteaux apéritif rappelés dans toute la France à cause d’un risque d’allergie",
-      "desc": "Des soufflés au fromage vendus dans tous les magasins de l’enseigne U font l’objet d’un rappel depuis ce lundi car des substances allergènes présentes dans la composition ne sont pas indiquées sur l’emballage",
-      "url": "https://www.20minutes.fr/sante/4267329-20261202-cooperative-u-gateaux-aperitif-rappeles-toute-france-cause-risque-allergie?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/AvInG1vGSfiZkFqHSh-C4yk/1200x768_image-d-illustration-montrant-une-enseigne-de-supermarche-marche-u-super-u-le-detaillant-lancera-debut-fevrier-un-panier-anti-inflation-de-150-produits-du-quotidien-a-marges-reduites-afin-de-lutter-contre-l-inflation-plascassier-france-1er-fevrier-2023-image-d-illustration-montrant-un-enseignement-de-grande-distribution-marche-u-super-u-l-enseigne-va-lancer-debut-fevrier-un-panier-anti-inflation-de-150-produits-du-quotidien-aux-marges-reduites-afin-de-lutter-contre-l-inflation-plascassier-france-le-10-fevrier-2023-dides-frederic-sipa-33402-credit-frederic-dides-sipa-2302021448",
-      "date": "2026-12-02T12:38:21+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "20 Minutes Santé",
+      "source": "Le Monde Santé",
       "type": "presse"
     },
     {
@@ -383,16 +423,6 @@
       "type": "science"
     },
     {
-      "title": "En 1996, une révolution médicale a changé le cours de l’épidémie de sida : voici ce qu’elle a rendu possible",
-      "desc": "On ne guérit toujours pas du VIH mais, aujourd'hui, on n'en meurt beaucoup moins et on vieillit avec. La trithérapie a renversé la donne en 1996, avec des traitements capables de rendre le virus indétectable, donc intransmissible. Comment une combinaison de trois molécules a-t-elle transformé...",
-      "url": "https://www.futura-sciences.com/sante/actualites/sida-1996-revolution-medicale-change-cours-epidemie-sida-voici-ce-quelle-rendu-possible-139787/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/e/9/7/e97feb6a48_50264177_vih-sida-antiretroviraux.jpg",
-      "date": "2026-12-01T16:28:11+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
       "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
       "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
       "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
@@ -400,16 +430,6 @@
       "date": "2026-12-01T16:00:41+00:00",
       "date_formatted": "1 December 2026",
       "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Des mini-cerveaux humains envoyés dans l’espace pour mieux comprendre Alzheimer : des découvertes majeures en un temps record",
-      "desc": "La maladie d’Alzheimer évolue lentement. Les symptômes apparaissent généralement 10 à 20 ans après les lésions cérébrales. Que se passe-t-il dans le cerveau durant cette période ? L’espace nous a permis d'en savoir plus. Des chercheurs ont tenté l’expérience.",
-      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-mini-cerveaux-humains-envoyes-espace-mieux-comprendre-alzheimer-decouvertes-majeures-temps-record-139755/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/2/5/b/25b4dcd636_50264141_collage-cerveau-orbite.jpg",
-      "date": "2026-11-30T16:18:14+00:00",
-      "date_formatted": "30 November 2026",
-      "source": "Futura Santé",
       "type": "science"
     },
     {
