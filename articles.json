@@ -1,13 +1,103 @@
 {
-  "generated_at": "2026-12-07T17:43:50.728757+00:00",
-  "count": 63,
+  "generated_at": "2026-12-08T05:50:45.890401+00:00",
+  "count": 64,
   "articles": [
+    {
+      "title": "Notre personnalité est-elle inscrite dans notre ADN ?",
+      "desc": "Vous êtes joyeux, empathique et curieux ? Ou anxieux, solitaire et sombre ? C’est peut-être en partie à cause de votre ADN, selon une étude menée par une équipe de chercheurs de l’université de Tartu, en Estonie, et publiée dans la prestigieuse revue scientifique « Nature ».",
+      "url": "https://www.franceinfo.fr/sante/notre-personnalite-est-elle-inscrite-dans-notre-adn_8318733.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/2okI8il8C4kEYd58h9ZIPr-Zpgk/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/07/6b16eabca004f197293987.jpg",
+      "date": "2026-12-08T06:00:02+00:00",
+      "date_formatted": "8 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Alzheimer : un risque accru de 53 % chez les diabétiques de type 2, ce que révèle l’analyse de 40 études",
+      "desc": "Une revue d’études menées dans le monde entier nous en dit plus sur le lien entre la maladie d’Alzheimer et le diabète de type 2. Elle est la première à établir la fréquence d’apparition de nouveaux cas de ce type démence chez les personnes atteintes de diabète de type 2, chaque année.",
+      "url": "https://www.futura-sciences.com/sante/actualites/diabete-type-2-alzheimer-risque-accru-53-chez-diabetiques-type-2-ce-revele-analyse-40-etudes-139958/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/6/d/9/6d9ced1635_50264401_controle-glycemie-doigt.jpg",
+      "date": "2026-12-08T05:27:20+00:00",
+      "date_formatted": "8 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Colorants et contaminants alimentaires : l’Inserm pointe des «associations» inquiétantes avec l’hypertension et les maladies cardiovasculaires",
+      "desc": "Menées grâce au suivi de plus de 100 000 Français membres de la cohorte NutriNet-Santé, deux études scientifiques sont publiées ce mardi 8 décembre. L’épidémiologiste Mathilde Touvier, qui les a coordonnées, demande que la mention «aliment ultratransformé» figure sur les produits concernés.",
+      "url": "https://www.liberation.fr/societe/sante/colorants-et-contaminants-alimentaires-linserm-pointe-des-associations-inquietantes-avec-lhypertension-et-les-maladies-cardiovasculaires-20261208_BS7X7FSFFBB6TKWBFXJQKWHPGU/",
+      "image": null,
+      "date": "2026-12-08T04:30:00+00:00",
+      "date_formatted": "8 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
+      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
+      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
+      "image": null,
+      "date": "2026-12-07T23:30:13+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Ce que l'on sait de la mort de Morgane, 28 ans, victime d'une embolie pulmonaire après un appel au Samu de l'Isère",
+      "desc": "Les parents d'une étudiante grenobloise ont déposé plainte contre X pour homicide involontaire pour comprendre pourquoi son appel de détresse aux urgences n'a pas donné lieu à une intervention plus rapide.",
+      "url": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-morgane-28-ans-victime-d-une-embolie-pulmonaire-apres-un-appel-au-samu-de-l-isere_8318460.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/AKEbgjnmLYErBj6lrIFPsP847Y0/0x86:1024x662/432x243/filters:format(jpg)/2026/12/07/6b16cdc0a6add134359128.jpg",
+      "date": "2026-12-07T22:00:11+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Le parquet de Grenoble rouvre l'enquête préliminaire sur la mort de Morgane, une jeune femme de 28 ans qui avait appelé le Samu, affirme l'avocat de ses parents",
+      "desc": "Malgré ses appels au 15, Morgane a succombé à une embolie pulmonaire chez elle après avoir été mise en attente, en avril. Ses parents avaient révélé l'affaire lundi matin et annoncé une plainte contre X pour homicide involontaire.",
+      "url": "https://www.franceinfo.fr/sante/hopital/le-parquet-de-grenoble-rouvre-l-enquete-preliminaire-sur-la-mort-d-une-jeune-femme-de-28-ans-qui-avait-appele-le-samu-affirme-l-avocat-de-ses-parents_8318880.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/PKX3nSFX7-z3bHQLm9IvJG6_vjk/0x112:1200x787/432x243/filters:format(jpg)/2026/12/07/6b170ae06f903794967858.jpg",
+      "date": "2026-12-07T21:21:50+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Jean-François Delfraissy, président du Comité consultatif national d’éthique : « Soigner ne suffit plus, il faut prendre le virage de la prévention »",
+      "desc": "Le professeur d’immunologie revient, dans un entretien au « Monde », sur l’avis publié lundi 7 décembre par l’organisation qu’il préside et qui insiste notamment sur la nécessité de mettre en place une « grande stratégie de prévention » à l’échelle nationale pour prendre en compte le vieillissement ",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/07/jean-francois-delfraissy-president-du-comite-consultatif-national-d-ethique-soigner-ne-suffit-plus-il-faut-prendre-le-virage-de-la-prevention_6819172_3224.html",
+      "image": "https://img.lemde.fr/2026/12/07/191/0/2667/1333/644/322/60/0/51e83d5_upload-1-gbdjrv3rdzjm-saifimages-arthurmaia-7214-am092023142836.JPG",
+      "date": "2026-12-07T21:00:04+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "\"Je vais mourir\" : une femme de 28 ans décède d'une embolie pulmonaire après plus d'une heure d'attente au téléphone avec le Samu de l'Isère",
+      "desc": "Morgane, 28 ans, est décédée d'une embolie pulmonaire dans son appartement, le 2 avril dernier, alors qu'elle était en ligne avec le Samu de l'Isère. Convaincus que leur fille aurait pu être sauvée, ses parents ont déposé plainte pour homicide involontaire.",
+      "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/isere/je-vais-mourir-une-femme-de-28-ans-decede-d-une-embolie-pulmonaire-apres-plus-d-une-heure-d-attente-au-telephone-avec-le-samu-de-l-isere_8318898.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/Dfl6UHvbGzixMoJF_9o3XW-1dzU/0x19:767x451/432x243/filters:format(jpg)/2026/12/07/6b170f77eb288223502004.jpg",
+      "date": "2026-12-07T21:00:04+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Après la mort d’une jeune femme malgré son appel au SAMU, la ministre de la santé, Stéphanie Rist, promet d’être « particulièrement attentive » aux circonstances",
+      "desc": "L’étudiante de 28 ans est morte après la mise en attente de son appel. Une enquête a été rouverte. Mme Rist a également affirmé vouloir « mieux former les professionnels de santé » aux risques et symptômes spécifiques que peuvent présenter les femmes.",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/07/apres-la-mort-d-une-jeune-femme-malgre-son-appel-au-samu-la-ministre-de-la-sante-stephanie-rist-promet-d-etre-particulierement-attentive-aux-circonstances_6819164_1651302.html",
+      "image": "https://img.lemde.fr/2024/10/24/375/0/2250/1125/644/322/60/0/4e171be_1729786778722-frame-159.jpg",
+      "date": "2026-12-07T19:32:13+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
     {
       "title": "Carte Vitale : d’où viennent les milliards d’euros d’économies espérés par le camp de David Lisnard ?",
       "desc": "L’équipe du candidat Nouvelle Energie cible le maintien des droits à l’Assurance-maladie après la fin d’un contrat de travail ou un départ à l’étranger. Le montant qui pourrait être économisé n’a cependant jamais été précisément établi.",
       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/carte-vitale-d-ou-viennent-les-milliards-d-euros-d-economies-esperes-par-le-camp-de-david-lisnard_6819148_4355770.html",
       "image": "https://img.lemde.fr/2026/12/07/414/0/5000/2500/644/322/60/0/fdc507e_upload-1-k6jzxfmejeci-afp-20241205-hl-souzounoff-2597428-v1-highres-francesaintouenpharmacydrugshealt.jpg",
-      "date": "2026-12-07T18:00:15+00:00",
+      "date": "2026-12-07T18:00:04+00:00",
       "date_formatted": "7 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
@@ -21,16 +111,6 @@
       "date_formatted": "7 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "«Mes clientes ne comprennent pas qu’il y ait autant d’accidents et de morts» : la multinationale Paprec de retour devant la justice",
-      "desc": "Le géant du recyclage français comparaît pour homicide involontaire devant le tribunal de Nîmes, ce mardi 8 décembre, après la mort d’un salarié en 2025. L’entreprise a déjà été condamnée en première instance dans deux autres affaires depuis le début de l’année.",
-      "url": "https://www.liberation.fr/economie/social/mes-clientes-ne-comprennent-pas-quil-y-ait-autant-daccidents-et-de-morts-la-multinationale-paprec-de-retour-devant-la-justice-20261207_VR4A7TQWFJBITPOAT73WHX2SX4/",
-      "image": null,
-      "date": "2026-12-07T17:41:00+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Libération",
-      "type": "presse"
     },
     {
       "title": "Le ministre de la Santé du Nigeria déclare le pays \"exempt\" du virus Ebola, après 42 jours sans nouveau cas recensé",
@@ -50,26 +130,6 @@
       "date": "2026-12-07T16:40:13+00:00",
       "date_formatted": "7 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "«Pourquoi ce régulateur n’a pas voulu écouter notre fille ?» : les parents de Morgane, 28 ans, morte lors d’un appel au Samu, portent plainte pour «homicide involontaire»",
-      "desc": "Le 2 avril, la jeune femme iséroise a été placée en attente durant plus d’une heure malgré ses supplications. Huit mois après le drame, ses proches cherchent à comprendre les défaillances de sa prise en charge.",
-      "url": "https://www.liberation.fr/societe/police-justice/les-parents-dune-jeune-femme-morte-lors-dun-appel-au-samu-portent-plainte-pour-homicide-involontaire-20261207_FVF4NPTX4RGNZDTX7KEVCR3AJY/",
-      "image": null,
-      "date": "2026-12-07T16:36:55+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "«Ma cliente perd un combat pour la vérité» : Francis Heaulme meurt avant son ultime procès",
-      "desc": "Avec le décès du tueur en série s’éteint aussi la procédure judiciaire concernant la mort de Jean-Christophe Clément qui devait se tenir début 2027. L’avocat de sa fille fait part de sa «colère» et de son sentiment «d’injustice» à l’issue d’un marathon judiciaire long de trente-sept ans.",
-      "url": "https://www.liberation.fr/societe/police-justice/ma-cliente-perd-un-combat-pour-la-verite-francis-heaulme-meurt-avant-son-ultime-proces-20261207_HU5EMSRGJJCZ3AGZ3RUAHASOMA/",
-      "image": null,
-      "date": "2026-12-07T15:55:31+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -151,16 +211,6 @@
       "date_formatted": "7 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
-      "desc": "\"Si la violence ne cesse pas immédiatement, il deviendra presque impossible de contenir le virus Ebola Bundibugyo\", a averti le patron de l'OMS.",
-      "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/x6gu5CnBgXpykYFzoPRTW-6yGrI/0x248:5472x3326/432x243/filters:format(jpg)/2026/12/06/6b153a54d4eb5618411689.jpg",
-      "date": "2026-12-06T18:56:36+00:00",
-      "date_formatted": "6 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
@@ -349,8 +399,8 @@
       "image": "https://img.lemde.fr/2025/07/17/250/0/3000/1500/644/322/60/0/d33660a_upload-1-4lpypshguabo-frame-429.jpg",
       "date": "2026-12-03T12:00:01+00:00",
       "date_formatted": "3 December 2026",
-      "source": "Le Monde Science",
-      "type": "science"
+      "source": "Le Monde Santé",
+      "type": "presse"
     },
     {
       "title": "Cancer du sein : l'Assemblée appelée à reconnaître le rôle des expositions professionnelles",
@@ -381,46 +431,6 @@
       "date_formatted": "3 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
-    },
-    {
-      "title": "Arrêts maladie : la durée moyenne en France a augmenté de 23,5 %, soit plus fortement qu’ailleurs en Europe, selon l’OCDE",
-      "desc": "La France, qui était le septième pays de l’OCDE pour la durée des arrêts de travail en 2015, remonte à la cinquième place, mais reste derrière la Norvège (5,7 semaines), la Slovénie (5,1), l’Espagne (5) et la Finlande (4,8).",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/02/en-france-la-duree-des-arrets-maladie-a-augmente-plus-fortement-qu-ailleurs-selon-l-ocde_6817591_3224.html",
-      "image": "https://img.lemde.fr/2025/07/17/250/0/3000/1500/644/322/60/0/030abad_upload-1-zsvnzqe57z3f-frame-459.jpg",
-      "date": "2026-12-02T18:35:02+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Cancer du sein : les députés appellent le gouvernement à reconnaître l’origine professionnelle de la maladie aujourd’hui « invisibilisée »",
-      "desc": "L’Assemblée a adopté à l’unanimité une résolution invitant le gouvernement à inscrire le cancer du sein dans les tableaux de maladie professionnelle. Travail de nuit, rayonnements ionisants, produits chimiques : les femmes sont exposées à des facteurs de risque sans en être informées.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/02/cancer-du-sein-le-gouvernement-appele-a-reconnaitre-son-origine-professionnelle-aujourd-hui-invisibilisee_6817587_3244.html",
-      "image": "https://img.lemde.fr/2026/12/02/483/0/5796/2898/644/322/60/0/88cb44e_upload-1-4jhkgbfixfpa-afp-20260807-c44y7ke-v1-highres-francehealthcancerwomen.jpg",
-      "date": "2026-12-02T18:00:02+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Alain Carpentier, chirurgien français, pionnier du cœur artificiel, est mort à l’âge de 93 ans",
-      "desc": "Le chirurgien avait créé, avec l’industriel Jean-Luc Lagardère, la société Carmat, qui commercialisait des cœurs artificiels qu’il avait réussi à mettre au point après des années de recherches.",
-      "url": "https://www.lemonde.fr/sante/article/2026/12/02/alain-carpentier-chirurgien-francais-pionnier-du-c-ur-artificiel-est-mort-a-l-age-de-93-ans_6817498_1651302.html",
-      "image": "https://img.lemde.fr/2015/01/19/164/0/3432/1716/644/322/60/0/d6e3998_5770831-01-06.jpg",
-      "date": "2026-12-02T07:59:28+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Ce n'est pas forcément après 60 ans : le vieillissement s’accélère avant, des chercheurs identifient un point de bascule à cet âge précis",
-      "desc": "Une étude a identifié un point d’inflexion où le vieillissement s’accélère. Dans le corps, cela se traduit par un remodelage important de nombreux tissus. Et il survient plus tôt qu’on ne le pense.",
-      "url": "https://www.futura-sciences.com/sante/actualites/vieillissement-ce-nest-pas-forcement-apres-60-ans-vieillissement-accelere-avant-chercheurs-identifient-point-bascule-cet-age-precis-139797/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/1/5/3/153b48efbd_50264192_veillissement-femme.jpg",
-      "date": "2026-12-02T05:38:19+00:00",
-      "date_formatted": "2 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
     },
     {
       "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
