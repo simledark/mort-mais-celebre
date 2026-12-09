@@ -1,25 +1,95 @@
 {
-  "generated_at": "2026-12-09T02:58:07.721257+00:00",
-  "count": 70,
+  "generated_at": "2026-12-09T19:32:21.780548+00:00",
+  "count": 65,
   "articles": [
+    {
+      "title": "L’épidémie de grippe s’accélère et touche désormais dix régions de l’Hexagone",
+      "desc": "L’épidémie de grippe touche dix régions de l’Hexagone. Huit sont entrées en phase épidémique en à peine une semaine a annoncé Santé publique France ce mercredi",
+      "url": "https://www.20minutes.fr/sante/4268997-20261209-epidemie-grippe-accelere-touche-desormais-large-partie-hexagone?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/D-C2b3mWSDOOleXRsddHlyk/1200x768_vaccin-grippal-sanofi-vaxigrip-saison-2026-2027-campagne-automnale-de-vaccination-covid-19-variant-comirnaty-xfg-et-grippe-saisonniere-2026-2027-centre-de-vaccination-hancy-nice-france-15-10-2026-syspeo-sys-b014-credit-syspeo-sipa-2610151748",
+      "date": "2026-12-09T18:32:47+00:00",
+      "date_formatted": "9 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Enquête sur la mort de Morgane : Pourquoi la douleur des femmes est souvent sous-estimée en médecine ?",
+      "desc": "Dans l’affaire de la mort de Morgane, certains dénoncent le sexisme médical dont la jeune femme aurait été victime et qui a conduit à mal évaluer la gravité de la situation",
+      "url": "https://www.20minutes.fr/sante/4268819-20261209-enquete-mort-morgane-pourquoi-douleur-femmes-souvent-sous-estimee-medecine?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/AvxipEF8RzqmucAx5AcALik/1200x768_illustration-d-une-patiente-utilisant-un-masque-a-oxygene-pour-l-assistance-respiratoire-lors-de-son-hospitalisation-suite-a-une-infection-pulmonaire-dans-la-clinique-fleurs-a-ollioules-var-benayacheadil-sipa-29846-credit-adil-benayache-sipa-2401081412",
+      "date": "2026-12-09T17:14:22+00:00",
+      "date_formatted": "9 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Mort de Morgane : un diplôme d'État pour les assistants de régulation médicale ?",
+      "desc": "Après la mort de Morgane, une étudiante de 28 ans décédée d'une embolie pulmonaire en avril à Grenoble malgré ses appels de détresse au Samu, Stéphanie Rist, la ministre de la Santé, envisage sur franceinfo mercredi la création d’un diplôme d’Etat pour les assistants de régulation médicale.",
+      "url": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/mort-de-morgane-a-grenoble/mort-de-morgane-un-diplome-d-etat-pour-les-assistants-de-regulation-medicale_8321766.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/vOw3x8MMv-ku8hfViu6OnS0Y0Hw/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/09/6b195f7228c7c168937653.jpg",
+      "date": "2026-12-09T16:00:01+00:00",
+      "date_formatted": "9 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "REPORTAGE. \"Je n'ai jamais connu cette pression et cette fatigue\" : les assistants de régulation médicale face à la saturation du 15",
+      "desc": "Après la mort de Morgane, une étudiante de 28 ans qui avait appelé le 15 avant de succomber à une embolie pulmonaire, la profession d'assistant de régulation médicale est à nouveau pointée du doigt. Ces professionnels de santé dénoncent un manque d'effectifs et une surcharge d'appels.",
+      "url": "https://www.franceinfo.fr/sante/reportage-je-n-ai-jamais-connu-cette-pression-et-cette-fatigue-les-assistants-de-regulation-medicale-face-a-la-saturation-du-15_8321049.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/P8jQivZ5bj-IGE_02jfJ5TQrWLU/0x164:3200x1964/432x243/filters:format(jpg)/2026/12/09/6b18f575e4d34723658724.jpg",
+      "date": "2026-12-09T13:07:32+00:00",
+      "date_formatted": "9 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "\"Vous faites une crise d'angoisse ?\" : la mort de Morgane malgré son appel au Samu soulève à nouveau la question de la prise en charge médicale des femmes",
+      "desc": "L'étudiante de 28 ans a succombé à une embolie pulmonaire, malgré son coup de fil au 15. Le parquet de Grenoble, qui a rouvert une enquête, a ordonné une expertise pour déterminer si la jeune femme aurait pu être sauvée par une prise en charge plus rapide.",
+      "url": "https://www.franceinfo.fr/sante/vous-faites-une-crise-d-angoisse-la-mort-de-morgane-malgre-son-appel-au-samu-souleve-a-nouveau-la-question-de-la-prise-en-charge-medicale-des-femmes_8319720.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/hOPtOToQn3hPqzxqSpVSXewoei0/0x0:1024x576/432x243/filters:format(jpg)/2026/12/08/6b17da0bb3f36888463910.jpg",
+      "date": "2026-12-09T10:27:28+00:00",
+      "date_formatted": "9 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
     {
       "title": "Comment la régulation des appels au Samu a-t-elle évolué ces dernières années ?",
       "desc": "Les parents de Morgane, une étudiante de 28 ans morte en avril dernier, à Grenoble, ont déposé une plainte contre X pour homicide involontaire. Son appel de détresse au 15 n'avait pas donné lieu à une intervention rapide, tout comme un autre cas survenu en 2017.",
       "url": "https://www.franceinfo.fr/faits-divers/comment-la-regulation-des-appels-au-samu-a-t-elle-evolue-ces-dernieres-annees_8320446.html#xtor=RSS-3-%5Bsante%5D",
       "image": "https://www.franceinfo.fr/pictures/-hnEnjSjHm2oyVEZ-S0mTUn_yk8/0x847:1280x1567/432x243/filters:format(jpg)/2026/12/08/6b183352e4f4c573660036.jpeg",
-      "date": "2026-12-08T17:45:15+00:00",
-      "date_formatted": "8 December 2026",
+      "date": "2026-12-09T08:44:34+00:00",
+      "date_formatted": "9 December 2026",
       "source": "France Info Santé",
       "type": "presse"
     },
     {
-      "title": "Frank Miller, dessinateur et auteur de «Batman : Dark Knight» et «Sin City», est mort",
-      "desc": "L’artiste américain, l’un des plus populaires auteurs de comics de ces dernières décennies, est mort dimanche à l’âge de 69 ans.",
-      "url": "https://www.liberation.fr/culture/bd/frank-miller-dessinateur-et-auteur-de-batman-dark-knight-et-sin-city-est-mort-20261208_EQJPI3DINBE6FA3USFNZYPQDJU/",
-      "image": null,
-      "date": "2026-12-08T17:08:07+00:00",
+      "title": "VIDEO. Mort de Morgane à Grenoble : la ministre de la Santé Stéphanie Rist souhaite aller vers \"un diplôme d'État\" pour les assistants de régulation médicale",
+      "desc": "Morgane, une étudiante de 28 ans, est morte à Grenoble, le 2 avril, d'une embolie pulmonaire alors qu'elle avait appelé le 15, le numéro du Samu.",
+      "url": "https://www.franceinfo.fr/sante/mort-de-morgane-a-grenoble-la-ministre-de-la-sante-stephanie-rist-souhaite-aller-vers-un-diplome-d-etat-pour-les-assistants-de-regulation-medicale_8321172.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/8ByF1O_HktZ3BXiYn--21MvWMcY/0x0:1280x720/432x243/filters:format(jpg)/2026/12/09/6b18f763bc079179149515.jpg",
+      "date": "2026-12-09T07:54:37+00:00",
+      "date_formatted": "9 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Dans les années 1990, l’Inde utilise un médicament pour soigner son bétail : ses vautours disparaissent et la mortalité humaine augmente",
+      "desc": "Dans les années 1990, un simple antidouleur vétérinaire a décimé les vautours indiens. Selon deux économistes, l’effondrement de ces charognards aurait indirectement entraîné plus de 100 000 décès humains par an au début des années 2000.",
+      "url": "https://www.futura-sciences.com/sante/actualites/medicaments-annees-1990-inde-utilise-medicament-soigner-son-betail-vautours-disparaissent-mortalite-humaine-augmente-139951/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/7/a/3/7a3ccd7949_50264470_vautoursinde.jpg",
+      "date": "2026-12-09T05:23:55+00:00",
+      "date_formatted": "9 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Enquête sur la mort de Morgane : Pourquoi les signes d’une embolie pulmonaire peuvent être trompeurs ?",
+      "desc": "Si l’embolie pulmonaire se caractérise majoritairement par un essoufflement soudain et inhabituel et une douleur thoracique unilatérale, les symptômes peuvent être parfois plus insidieux",
+      "url": "https://www.20minutes.fr/sante/4268616-20261208-enquete-mort-morgane-pourquoi-signes-embolie-pulmonaire-peuvent-etre-trompeurs?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/QLQv25R3Q86ekOePfZ84Lyk/1200x768_un-essoufflement-soudain-une-douleur-toracique",
+      "date": "2026-12-08T16:18:37+00:00",
       "date_formatted": "8 December 2026",
-      "source": "Libération",
+      "source": "20 Minutes Santé",
       "type": "presse"
     },
     {
@@ -93,51 +163,11 @@
       "type": "presse"
     },
     {
-      "title": "Les parents de Morgane, morte à Grenoble après un appel au Samu, appellent à \"une réforme de la régulation médicale\"",
-      "desc": "Dans un communiqué transmis mardi à la presse, l'avocat des parents de la jeune femme morte en avril d'une embolie pulmonaire salue l'appel de la ministre de la Santé à mieux former les soignants à reconnaître les symptômes cardiovasculaires.",
-      "url": "https://www.franceinfo.fr/faits-divers/mort-de-morgane-a-grenoble-ses-parents-appellent-a-une-reforme-de-la-regulation-medicale_8319564.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/52CWD9iNhyp864rKkqWfjmxhEhc/0x670:2928x2317/432x243/filters:format(jpg)/2026/12/08/6b17b69d6e843965207169.jpg",
-      "date": "2026-12-08T09:24:05+00:00",
-      "date_formatted": "8 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "PODCAST. Nouvelles annonces pour la jeunesse, drame malgré un appel au Samu et fromage volé : ça dit quoi ce 8 décembre ?",
       "desc": "Ce mardi 8 décembre, le gouvernement a fait de nouvelles annonces pour répondre au mouvement lycéen et étudiant, une Grenobloise de 28 ans est morte malgré avoir appelé le Samu et 300 kg de tomme ont été volés dans une fromagerie en Haute-Savoie.",
       "url": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/podcast-nouvelles-annonces-pour-la-jeunesse-drame-malgre-un-appel-au-samu-et-fromage-vole-ca-dit-quoi-ce-8-decembre_8310117.html#xtor=RSS-3-%5Bsante%5D",
       "image": "https://www.franceinfo.fr/pictures/liFBuFa-JX7heay11cE9exdb8Yo/0x0:2998x1686/432x243/filters:format(jpg)/2026/12/08/6b17b8decbf16762223528.jpg",
       "date": "2026-12-08T09:03:16+00:00",
-      "date_formatted": "8 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Mort de Morgane à Grenoble : \"Une situation d'une extrême gravité qui bouleverse la profession\", réagit le président de Samu-Urgences de France",
-      "desc": "Morgane, 28 ans, a succombé à une embolie pulmonaire chez elle après avoir appelé le Samu, en avril. Le parquet de Grenoble a rouvert une enquête préliminaire.",
-      "url": "https://www.franceinfo.fr/sante/hopital/mort-de-morgane-a-grenoble-une-situation-d-une-extreme-gravite-qui-bouleverse-la-profession-reagit-le-president-de-samu-urgences-de-france_8319510.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/nto3OGU-IxZPnBqK5rNtaWxY0Gk/0x0:6720x3780/432x243/filters:format(jpg)/2026/12/08/6b17ac99bca23705817682.jpg",
-      "date": "2026-12-08T08:07:19+00:00",
-      "date_formatted": "8 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "L'épidémie d'Ebola est \"hors de tout contrôle\" en République démocratique du Congo à cause de la guerre, alerte l'Organisation mondiale de la santé",
-      "desc": "L'épidémie tue une personne toutes les 30 minutes au Congo, selon l'ONU. Mais en raison de la guerre qui touche l'est du pays, il est difficile d'estimer précisément le nombre de personnes touchées, de leur apporter les soins nécessaires et d'appliquer une politique de prévention.",
-      "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/l-epidemie-d-ebola-est-hors-de-tout-controle-en-republique-democratique-du-congo-a-cause-de-la-guerre-alerte-l-organisation-mondiale-de-la-sante_8296929.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/Fvo5HFGy3wxgueZ6xIOyxu1PqDU/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/08/6b1799bd68f44743544686.jpg",
-      "date": "2026-12-08T07:18:20+00:00",
-      "date_formatted": "8 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Notre personnalité est-elle inscrite dans notre ADN ?",
-      "desc": "Vous êtes joyeux, empathique et curieux ? Ou anxieux, solitaire et sombre ? C’est peut-être en partie à cause de votre ADN, selon une étude menée par une équipe de chercheurs de l’université de Tartu, en Estonie, et publiée dans la prestigieuse revue scientifique « Nature ».",
-      "url": "https://www.franceinfo.fr/sante/notre-personnalite-est-elle-inscrite-dans-notre-adn_8318733.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/2okI8il8C4kEYd58h9ZIPr-Zpgk/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/07/6b16eabca004f197293987.jpg",
-      "date": "2026-12-08T06:00:02+00:00",
       "date_formatted": "8 December 2026",
       "source": "France Info Santé",
       "type": "presse"
@@ -163,16 +193,6 @@
       "type": "science"
     },
     {
-      "title": "Le parquet de Grenoble rouvre l'enquête préliminaire sur la mort de Morgane, une jeune femme de 28 ans qui avait appelé le Samu, affirme l'avocat de ses parents",
-      "desc": "Malgré ses appels au 15, Morgane a succombé à une embolie pulmonaire chez elle après avoir été mise en attente, en avril. Ses parents avaient révélé l'affaire lundi matin et annoncé une plainte contre X pour homicide involontaire.",
-      "url": "https://www.franceinfo.fr/sante/hopital/le-parquet-de-grenoble-rouvre-l-enquete-preliminaire-sur-la-mort-d-une-jeune-femme-de-28-ans-qui-avait-appele-le-samu-affirme-l-avocat-de-ses-parents_8318880.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/PKX3nSFX7-z3bHQLm9IvJG6_vjk/0x112:1200x787/432x243/filters:format(jpg)/2026/12/07/6b170ae06f903794967858.jpg",
-      "date": "2026-12-07T21:21:50+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Jean-François Delfraissy, président du Comité consultatif national d’éthique : « Soigner ne suffit plus, il faut prendre le virage de la prévention »",
       "desc": "Le professeur d’immunologie revient, dans un entretien au « Monde », sur l’avis publié lundi 7 décembre par l’organisation qu’il préside et qui insiste notamment sur la nécessité de mettre en place une « grande stratégie de prévention » à l’échelle nationale pour prendre en compte le vieillissement ",
       "url": "https://www.lemonde.fr/societe/article/2026/12/07/jean-francois-delfraissy-president-du-comite-consultatif-national-d-ethique-soigner-ne-suffit-plus-il-faut-prendre-le-virage-de-la-prevention_6819172_3224.html",
@@ -181,16 +201,6 @@
       "date_formatted": "7 December 2026",
       "source": "Le Monde Science",
       "type": "science"
-    },
-    {
-      "title": "\"Je vais mourir\" : une femme de 28 ans décède d'une embolie pulmonaire après plus d'une heure d'attente au téléphone avec le Samu de l'Isère",
-      "desc": "Morgane, 28 ans, est décédée d'une embolie pulmonaire dans son appartement, le 2 avril dernier, alors qu'elle était en ligne avec le Samu de l'Isère. Convaincus que leur fille aurait pu être sauvée, ses parents ont déposé plainte pour homicide involontaire.",
-      "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/isere/je-vais-mourir-une-femme-de-28-ans-decede-d-une-embolie-pulmonaire-apres-plus-d-une-heure-d-attente-au-telephone-avec-le-samu-de-l-isere_8318898.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/Dfl6UHvbGzixMoJF_9o3XW-1dzU/0x19:767x451/432x243/filters:format(jpg)/2026/12/07/6b170f77eb288223502004.jpg",
-      "date": "2026-12-07T21:00:04+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "Après la mort d’une jeune femme malgré son appel au SAMU, la ministre de la santé, Stéphanie Rist, promet d’être « particulièrement attentive » aux circonstances",
@@ -221,16 +231,6 @@
       "date_formatted": "7 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Le ministre de la Santé du Nigeria déclare le pays \"exempt\" du virus Ebola, après 42 jours sans nouveau cas recensé",
-      "desc": "Après un premier signalement en octobre, lié à l'épidémie qui fait rage en République démocratique du Congo, le Nigeria n'a plus recensé aucun cas.",
-      "url": "https://www.franceinfo.fr/sante/maladie/ebola/le-ministre-de-la-sante-du-nigeria-declare-le-pays-exempt-du-virus-ebola_8318370.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/chiEkkK8KwZq_MG-t3tTOV06u0E/0x221:4200x2583/432x243/filters:format(jpg)/2026/12/07/6b16af0ea31e1451374464.jpg",
-      "date": "2026-12-07T17:10:14+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "Mayotte : la variole B, ou mpox, gagne du terrain, alertent les autorités sanitaires",
@@ -353,16 +353,6 @@
       "type": "science"
     },
     {
-      "title": "Le gouvernement lance le premier programme national de recherche sur la prévention en santé : « Nombre de maladies pourraient être évitées ou traitées plus tôt »",
-      "desc": "En agissant sur les facteurs modifiables, tels que le tabac ou les polluants, 80 % des maladies cardio-vasculaires et près de 40 % des cancers pourraient être évités. Avec un budget de 62,5 millions d’euros sur cinq ans, le plan annoncé vendredi permettra notamment d’identifier les expositions évita",
-      "url": "https://www.lemonde.fr/sciences/article/2026/12/04/le-gouvernement-lance-le-premier-programme-national-de-recherche-sur-la-prevention-en-sante-nombre-de-maladies-pourraient-etre-evitees-ou-traitees-plus-tot_6818284_1650684.html",
-      "image": "https://img.lemde.fr/2026/12/04/368/0/4417/2208/644/322/60/0/6f23814_upload-1-uiradwrccgsa-afp-20240118-34fr9ex-v3-highres-francecorsicademographicsfamilychildrenmaternit.jpg",
-      "date": "2026-12-04T18:30:00+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Le Monde Science",
-      "type": "science"
-    },
-    {
       "title": "Maladie de Charcot : à 58 ans, cette ancienne chanteuse a réussi à chanter de nouveau grâce à un implant",
       "desc": "384 électrodes plantées dans le cerveau. Une femme de 58 ans qui pleure de joie en entendant sa propre voix chanter de nouveau. L'implant cérébral vient de franchir une frontière que personne n'osait vraiment espérer si tôt. Voici ce que cette avancée change concrètement.",
       "url": "https://www.futura-sciences.com/sante/actualites/maladie-charcot-maladie-charcot-58-ans-cette-ancienne-chanteuse-reussi-chanter-nouveau-grace-implant-k8p9-139824/#xtor%3DRSS-8",
@@ -453,36 +443,6 @@
       "type": "presse"
     },
     {
-      "title": "Cancer du sein : l’Assemblée unanime pour faciliter sa reconnaissance comme maladie professionnelle",
-      "desc": "Le ministre du travail Jean-Pierre Farandou a soutenu cette démarche, sans s’engager sur les « cent vingt jours » réclamés par Mme Simonnet pour publier un décret. Le gouvernement dit attendre une expertise de l’Agence nationale de sécurité sanitaire (Anses), dont les conclusions, initialement deman",
-      "url": "https://www.lemonde.fr/societe/video/2026/12/03/cancer-du-sein-l-assemblee-unanime-pour-faciliter-sa-reconnaissance-comme-maladie-professionnelle_6817927_3224.html",
-      "image": "https://img.lemde.fr/2026/12/03/40/0/1280/640/644/322/60/0/e7ceef6_upload-1-ri4g0p7ojdfw-hemi-20261203084505-1-933553-4868185-mp4-01-03-40-05-still001.jpg",
-      "date": "2026-12-03T18:15:21+00:00",
-      "date_formatted": "3 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Les arrêts maladie sont-ils plus longs en France qu’ailleurs ? Nos infographies pour le savoir",
-      "desc": "En France, la durée annuelle des absences pour maladie a bondi, passant de 3,2 semaines en 2015 à 4,1 semaines en 2025. Découvrez nos infographies sur les moyennes observées dans les pays de l’OCDE",
-      "url": "https://www.20minutes.fr/societe/4267645-20261203-arrets-maladie-plus-longs-france-ailleurs-infographies-savoir?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/uauWT8TqS_Stt-uN-z5bzik/1200x768_l-ocde-evoque-notamment-l-augmentation-des-troubles-de-sante-mentale-et-le-vieillissement-de-la-population-active-pour-expliquer-ces-hausses",
-      "date": "2026-12-03T15:40:33+00:00",
-      "date_formatted": "3 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Cancer du sein : L’Assemblée unanime pour faciliter sa reconnaissance comme maladie professionnelle",
-      "desc": "La proposition de résolution de Danielle Simonnet visant à faciliter la reconnaissance de l’origine professionnelle du cancer du sein a été approuvée à l’unanimité jeudi par les députés",
-      "url": "https://www.20minutes.fr/sante/4267614-20261203-cancer-sein-assemblee-unanime-faciliter-reconnaissance-comme-maladie-professionnelle?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/a3jG5TS0SHCcv2fggH45JSk/1200x768_danielle-simonnet-seance-hebdomaire-des-questions-au-gouvernement-par-les-deputes-assemblee-nationale-palais-bourbon-paris-france-le-3-novembre-2026-session-hebdomadaire-de-questions-au-gouvernement-par-les-membres-du-parlement-mp-assemblee-nationale-palais-bourbon-paris-france-3-novembre-2026-photo-d-arthur-n-orchard-hans-lucas-via-afp",
-      "date": "2026-12-03T14:10:36+00:00",
-      "date_formatted": "3 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Cancer du sein : l'Assemblée appelée à reconnaître le rôle des expositions professionnelles",
       "desc": "L’Assemblée nationale examine ce jeudi 3 décembre, une proposition de résolution visant à faire reconnaître le cancer du sein comme maladie professionnelle, notamment en cas d’exposition à certains facteurs comme le travail de nuit.",
       "url": "https://www.sciencesetavenir.fr/sante/cancer-du-sein-l-assemblee-s-apprete-a-examiner-une-resolution-pour-reconnaitre-l-origine-professionnelle_196666?xtor=RSS-16",
@@ -490,16 +450,6 @@
       "date": "2026-12-03T11:20:54+00:00",
       "date_formatted": "3 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Intestin enflammé : une molécule de nos propres bactéries montre un effet inattendu chez la souris",
-      "desc": "Une molécule produite par des bactéries intestinales « amies » pourrait transformer la prise en charge des maladies inflammatoires chroniques de l'intestin. Des chercheurs de Rutgers University ont identifié en novembre 2026 le N-MNA, un composé microbien capable de réparer la muqueuse...",
-      "url": "https://www.futura-sciences.com/sante/actualites/intestins-intestin-enflamme-molecule-nos-propres-bacteries-montre-effet-inattendu-chez-souris-k8p9-139809/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/f/5/d/f5d767d3ab_50264209_intestins-bacteries-molecule.jpg",
-      "date": "2026-12-03T10:00:00+00:00",
-      "date_formatted": "3 December 2026",
-      "source": "Futura Santé",
       "type": "science"
     },
     {
