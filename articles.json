@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-09T19:32:21.780548+00:00",
-  "count": 65,
+  "generated_at": "2026-12-10T11:49:19.121571+00:00",
+  "count": 63,
   "articles": [
+    {
+      "title": "«Une grande voix de la mémoire de la Shoah s’éteint» : pluie d’hommages après la mort de Ginette Kolinka",
+      "desc": "De nombreuses personnalités politiques et associatives ont salué le parcours de cette rescapée d’Auschwitz morte mercredi à 101 ans, qui a consacré sa vie à témoigner de l’horreur des camps nazis.",
+      "url": "https://www.liberation.fr/sciences/histoire/une-grande-voix-de-la-memoire-de-la-shoah-seteint-pluie-dhommages-apres-la-mort-de-ginette-kolinka-20261210_XAWI35XOCRHXVFPIKYVFKYGHJE/",
+      "image": null,
+      "date": "2026-12-10T09:50:18+00:00",
+      "date_formatted": "10 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Sanofi : la nouvelle directrice générale, Belén Garijo, veut « reconstruire la capacité à innover » du groupe",
+      "desc": "Présentée mercredi, la nouvelle feuille de route du groupe pharmaceutique français vise à renforcer les investissements en recherche et développement dans trois domaines-clés : l’immunologie, les maladies rares et les vaccins.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/10/sanofi-la-nouvelle-directrice-generale-belen-garijo-veut-reconstruire-la-capacite-a-innover-du-groupe_6820286_3234.html",
+      "image": "https://img.lemde.fr/2025/12/15/383/0/4436/2218/644/322/60/0/377c32a_ftp-1-jugab86nwrje-5686011-01-06.jpg",
+      "date": "2026-12-10T08:26:49+00:00",
+      "date_formatted": "10 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Grippe, Covid-19, bronchiolite... Visualisez la reprise des épidémies en France à l'approche des fêtes de fin d'année",
+      "desc": "En décembre, la circulation des maladies infectieuses s'accélère. Si la situation de la grippe et du Covid-19 est à surveiller, la bronchiolite semble moins virulente que ces dernières années.",
+      "url": "https://www.franceinfo.fr/sante/grippe-covid-19-bronchiolite-visualisez-la-reprise-des-epidemies-en-france-a-l-approche-des-fetes-de-fin-d-annee_8320416.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/XR6xSw5RO8CvtMNqmkyWYuYO_vM/0x96:4000x2345/432x243/filters:format(jpg)/2026/01/21/maxnewsspecialtwo456097-69712b1415487964275224.jpg",
+      "date": "2026-12-10T05:58:17+00:00",
+      "date_formatted": "10 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Alzheimer : ce que nos muscles libèrent dans le sang quand nous faisons du sport ouvre une nouvelle piste thérapeutique",
+      "desc": "Et si les effets protecteurs de l’activité physique sur le cerveau pouvaient voyager d'un organisme à un autre ? Une expérience chez la souris a permis aux chercheurs de suivre cette piste dans le cadre de la maladie d’Alzheimer.",
+      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-alzheimer-ce-nos-muscles-liberent-sang-nous-faisons-sport-ouvre-nouvelle-piste-therapeutique-140020/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/b/a/d/bad84ad92e_50264530_entrainement-me-moire.jpg",
+      "date": "2026-12-10T05:28:55+00:00",
+      "date_formatted": "10 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
     {
       "title": "L’épidémie de grippe s’accélère et touche désormais dix régions de l’Hexagone",
       "desc": "L’épidémie de grippe touche dix régions de l’Hexagone. Huit sont entrées en phase épidémique en à peine une semaine a annoncé Santé publique France ce mercredi",
@@ -46,7 +86,7 @@
       "title": "\"Vous faites une crise d'angoisse ?\" : la mort de Morgane malgré son appel au Samu soulève à nouveau la question de la prise en charge médicale des femmes",
       "desc": "L'étudiante de 28 ans a succombé à une embolie pulmonaire, malgré son coup de fil au 15. Le parquet de Grenoble, qui a rouvert une enquête, a ordonné une expertise pour déterminer si la jeune femme aurait pu être sauvée par une prise en charge plus rapide.",
       "url": "https://www.franceinfo.fr/sante/vous-faites-une-crise-d-angoisse-la-mort-de-morgane-malgre-son-appel-au-samu-souleve-a-nouveau-la-question-de-la-prise-en-charge-medicale-des-femmes_8319720.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/hOPtOToQn3hPqzxqSpVSXewoei0/0x0:1024x576/432x243/filters:format(jpg)/2026/12/08/6b17da0bb3f36888463910.jpg",
+      "image": "https://www.franceinfo.fr/pictures/4ISXfSTP0LIUiU0ledHneCMcDUA/0x5:1024x581/432x243/filters:format(jpg)/2026/12/08/6b17da0bb3f36888463910.jpg",
       "date": "2026-12-09T10:27:28+00:00",
       "date_formatted": "9 December 2026",
       "source": "France Info Santé",
@@ -143,16 +183,6 @@
       "type": "science"
     },
     {
-      "title": "Les contaminants et colorants alimentaires peuvent favoriser certaines maladies chroniques, suggèrent deux études françaises",
-      "desc": "Ces substances, comme l'acrylamide ou des hydrocarbures aromatiques polycycliques, pourraient accroître le risque de souffrir d'hypertension, de maladie cardiovasculaire et de diabète de type 2.",
-      "url": "https://www.franceinfo.fr/sante/les-contaminants-et-colorants-alimentaires-peuvent-favoriser-certaines-maladies-chroniques-suggerent-deux-etudes-francaises_8319555.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/Hbixzllwi1_1XGiSUL3zLOnbPro/0x12:1024x588/432x243/filters:format(jpg)/2026/12/08/6b17b6e097aa7011720642.jpg",
-      "date": "2026-12-08T10:45:24+00:00",
-      "date_formatted": "8 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Omniprésents, les colorants alimentaires et certains emballages favorisent des maladies chroniques",
       "desc": "Les résultats de deux études françaises publiées mardi indiquent que certains colorants contenus dans les aliments ainsi que plusieurs substances présentes dans les emballages alimentaires peuvent accroître le risque de maladies chroniques",
       "url": "https://www.20minutes.fr/sante/4268581-20261208-omnipresents-colorants-alimentaires-certains-emballages-favorisent-maladies-chroniques?at_medium=display&at_campaign=149",
@@ -160,16 +190,6 @@
       "date": "2026-12-08T10:13:18+00:00",
       "date_formatted": "8 December 2026",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "PODCAST. Nouvelles annonces pour la jeunesse, drame malgré un appel au Samu et fromage volé : ça dit quoi ce 8 décembre ?",
-      "desc": "Ce mardi 8 décembre, le gouvernement a fait de nouvelles annonces pour répondre au mouvement lycéen et étudiant, une Grenobloise de 28 ans est morte malgré avoir appelé le Samu et 300 kg de tomme ont été volés dans une fromagerie en Haute-Savoie.",
-      "url": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/podcast-nouvelles-annonces-pour-la-jeunesse-drame-malgre-un-appel-au-samu-et-fromage-vole-ca-dit-quoi-ce-8-decembre_8310117.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/liFBuFa-JX7heay11cE9exdb8Yo/0x0:2998x1686/432x243/filters:format(jpg)/2026/12/08/6b17b8decbf16762223528.jpg",
-      "date": "2026-12-08T09:03:16+00:00",
-      "date_formatted": "8 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -343,16 +363,6 @@
       "type": "science"
     },
     {
-      "title": "Douze livres scientifiques à découvrir : Albert Einstein, la génétique, les oiseaux…",
-      "desc": "Les journalistes Sciences du « Monde » ont sélectionné leurs ouvrages préférés. Au programme, le mythe de l’ADN, des ovnis ou encore les épidémies.",
-      "url": "https://www.lemonde.fr/livres/article/2026/12/05/douze-livres-scientifiques-a-decouvrir-albert-einstein-la-genetique-les-oiseaux_6818501_3260.html",
-      "image": "https://img.lemde.fr/2026/12/05/731/128/976/488/644/322/60/0/1591173_upload-1-wibkvdkumvnx-715zcfne4nl-sl1500.jpg",
-      "date": "2026-12-05T05:00:15+00:00",
-      "date_formatted": "5 December 2026",
-      "source": "Le Monde Science",
-      "type": "science"
-    },
-    {
       "title": "Maladie de Charcot : à 58 ans, cette ancienne chanteuse a réussi à chanter de nouveau grâce à un implant",
       "desc": "384 électrodes plantées dans le cerveau. Une femme de 58 ans qui pleure de joie en entendant sa propre voix chanter de nouveau. L'implant cérébral vient de franchir une frontière que personne n'osait vraiment espérer si tôt. Voici ce que cette avancée change concrètement.",
       "url": "https://www.futura-sciences.com/sante/actualites/maladie-charcot-maladie-charcot-58-ans-cette-ancienne-chanteuse-reussi-chanter-nouveau-grace-implant-k8p9-139824/#xtor%3DRSS-8",
@@ -403,16 +413,6 @@
       "type": "science"
     },
     {
-      "title": "« La maladie est une étape difficile », Aurélien Paret-Peintre souffre d’un lymphome",
-      "desc": "Vainqueur d’étape sur le Tour d’Italie en 2023, le coureur de Décathlon CMA-CGM souffre d’un cancer du système lymphatique",
-      "url": "https://www.20minutes.fr/sport/cyclisme/4267857-20261204-maladie-etape-difficile-aurelien-paret-peintre-souffre-lymphome?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/CBq33VDuTPSlrAJ_DchB0Sk/1200x768_le-francais-aurelien-paret-peintre-de-l-equipe-decathlon-cma-cgm-sur-la-cote-du-mont-lors-de-la-quinzieme-etape-du-113e-tour-de-france-cycliste-sur-183-9-kilometres-114-2-miles-avec-un-depart-a-champagnole-et-une-arrivee-au-plateau-de-solaison-en-france-le-dimanche-19-juillet-2026-jeep-vidon-tdfs15-jeep-vidon06-credit-jeep-vidon-sipa-2607192135",
-      "date": "2026-12-04T10:48:55+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Le virus du Nil gagne toute la France",
       "desc": "Avec 237 cas recensés en 2026, près de quatre fois plus qu'en 2025, le virus du Nil occidental bat tous les records en France. Désormais présent dans toutes les régions, il progresse notamment sous l'effet du réchauffement climatique.",
       "url": "https://www.sciencesetavenir.fr/sante/virus-du-nil-occidental-une-annee-2026-largement-record-en-france_196656?xtor=RSS-16",
@@ -431,16 +431,6 @@
       "date_formatted": "4 December 2026",
       "source": "Sciences & Avenir",
       "type": "science"
-    },
-    {
-      "title": "Nouvelle journée de mobilisation des pompiers professionnels vendredi",
-      "desc": "Leur intersyndicale demande notamment « de meilleurs financements » des SDIS, « une reconnaissance de l’exposition aux agents toxiques et cancérogènes », et des discussions sur les salaires.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/04/nouvelle-journee-de-mobilisation-des-pompiers-professionnels-vendredi_6818002_3224.html",
-      "image": "https://img.lemde.fr/2026/11/05/1033/0/6500/3250/644/322/60/0/a5469c1_upload-1-j0zlf3gamzdf-kzihnioglu-sens-auxerre-mobilisation-05112026-24.jpg",
-      "date": "2026-12-04T01:36:38+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
     },
     {
       "title": "Cancer du sein : l'Assemblée appelée à reconnaître le rôle des expositions professionnelles",
@@ -639,16 +629,6 @@
       "image": null,
       "date": "2026-10-12T14:40:34+00:00",
       "date_formatted": "12 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Au Nigeria, une stratégie innovante associe vaccination et nutrition préventive pour augmenter la couverture vaccinale des enfants",
-      "desc": "Au Nigeria, la sous-nutrition et les maladies infectieuses constituent une double menace pour la survie de l'enfant, en particulier dans les zones où le fardeau de la malnutrition est élevé et les couvertures vaccinales faibles. Face à ce double enjeu de santé publique, des scientifiques et des huma",
-      "url": "https://presse.inserm.fr/au-nigeria-une-strategie-innovante-associe-vaccination-et-nutrition-preventive-pour-augmenter-la-couverture-vaccinale-des-enfants/73337/",
-      "image": null,
-      "date": "2026-10-02T10:00:59+00:00",
-      "date_formatted": "2 October 2026",
       "source": "Inserm",
       "type": "science"
     }
