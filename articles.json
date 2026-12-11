@@ -1,16 +1,126 @@
 {
-  "generated_at": "2026-12-11T04:54:28.325870+00:00",
-  "count": 61,
+  "generated_at": "2026-12-11T22:33:25.808362+00:00",
+  "count": 65,
   "articles": [
     {
-      "title": "Qui est Gadi Eisenkot, l’anti-Nétanyahou qui désormais dirige Israël ?",
-      "desc": "Ce jeudi, les députés israéliens étaient appelés à désigner comme Premier ministre l’ancien chef d’état-major, marqué par la mort de son fils à Gaza, qui a fait preuve de pragmatisme pour tenter d’évincer Benyamin Nétanyahou. Sans pour autant promettre un changement politique de fond.",
-      "url": "https://www.liberation.fr/international/moyen-orient/qui-est-gadi-eisenkot-lanti-netanyahou-qui-pourrait-diriger-israel-20261210_3T5CPMCMFVC2VNPCLK6WJVJUHI/",
+      "title": "La doyenne de l'humanité, la Britannique Ethel Caterham, est morte à l'âge de 117 ans et 111 jours",
+      "desc": "Elle s'est éteinte jeudi, \"paisiblement dans son sommeil\", dans la maison de retraite anglaise où elle résidait.",
+      "url": "https://www.franceinfo.fr/monde/royaume-uni/la-doyenne-de-l-humanite-la-britannique-ethel-caterham-est-morte-a-l-age-de-117-ans-et-111-jours_8325963.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/IQmXHuFgVoBchaEJN6H3yyX-rCE/0x329:961x870/432x243/filters:format(jpg)/2026/12/11/6b1c6eda9a7bd819050134.jpg",
+      "date": "2026-12-11T22:52:54+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Etats-Unis : une fusillade dans un centre islamique fait au moins un mort dans le Wisconsin",
+      "desc": "La police est intervenue ce vendredi 11 décembre après qu’un homme a ouvert le feu dans une mosquée de Dawa, à Milwaukee. Selon ABC News, l’assaillant est mort.",
+      "url": "https://www.liberation.fr/international/amerique/etats-unis-une-fusillade-dans-un-centre-islamique-fait-au-moins-un-mort-dans-le-wisconsin-20261211_QEXT3UHYFJCTBJMCBONEMCA4XM/",
       "image": null,
-      "date": "2026-12-10T20:21:16+00:00",
-      "date_formatted": "10 December 2026",
+      "date": "2026-12-11T21:18:44+00:00",
+      "date_formatted": "11 December 2026",
       "source": "Libération",
       "type": "presse"
+    },
+    {
+      "title": "«On en a marre de Noël» : une directrice d’école menacée de mort à Rivesaltes pour une chanson humoristique",
+      "desc": "L’Académie de Montpellier a porté plainte ce vendredi 11 décembre, après que la cheffe d’un établissement de la commune des Pyrénées-Orientales a reçu insultes et menaces. Le maire RN lui avait demandé de justifier son choix musical pour le spectacle de fin d’année.",
+      "url": "https://www.liberation.fr/societe/police-justice/on-en-a-marre-de-noel-une-directrice-decole-menacee-de-mort-a-rivesaltes-pour-une-chanson-humoristique-20261211_LNRYOIDN35AH5MSE2ECBZQ3Z6I/",
+      "image": null,
+      "date": "2026-12-11T21:06:06+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Le vapotage bientôt taxé dans toute l’Europe",
+      "desc": "Un accord pour harmoniser la fiscalité européenne a été trouvé, vendredi 11 décembre. La Commission européenne et les 27 Etats membres estiment qu’il faut utiliser l’arme fiscale pour réduire la consommation à presque zéro d’ici 2040, dans le cadre d’un plan de lutte contre le cancer.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
+      "image": "https://img.lemde.fr/2026/12/11/788/0/9520/4760/644/322/60/0/3c87dcf_upload-1-5r3ao4fcgjqw-afp-20250302-36yx8mv-v1-highres-francelifestylecarnival.jpg",
+      "date": "2026-12-11T20:24:25+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "La découverte d’un manuscrit du début du XVIIe siècle suggère que Shakespeare était déjà cité de son vivant",
+      "desc": "Un ouvrage destiné à la rédaction de discours par des étudiants en droit à Londres contient plusieurs extraits de la pièce «Beaucoup de bruit pour rien» publiée en 1600. Le dramaturge, mort en 1616, pourrait avoir été érigé en référence littéraire alors qu’il était encore en vie.",
+      "url": "https://www.liberation.fr/culture/livres/la-decouverte-dun-manuscrit-du-debut-du-xviie-siecle-suggere-que-shakespeare-etait-deja-cite-de-son-vivant-20261211_VP4CPAXDLFB3PLP5UUSL2CBG3U/",
+      "image": null,
+      "date": "2026-12-11T18:37:23+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Les suicides se multiplient parmi les troupes russes envoyées en Ukraine",
+      "desc": "Plus de 1 000 militaires russes se sont suicidés depuis le début de l’invasion à grande échelle de l’Ukraine, en février 2022. Un phénomène dissimulé par les autorités, que révèlent deux quotidiens britanniques.",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-suicides-se-multiplient-parmi-les-troupes-russes-envoyees-en-ukraine_8325084.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/JEx5eYPbDXj870Hi-X78pEEu_0c/0x377:5237x3323/432x243/filters:format(jpg)/2026/12/11/6b1be4fd1ff88873506634.jpg",
+      "date": "2026-12-11T13:32:09+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "« L’égalité d’accès au dépistage du cancer du sein ne doit pas se confondre avec l’uniformité »",
+      "desc": "Dans une tribune au « Monde », les professeurs Emmanuel Barranger et Nicolas Sellier plaident pour l’expérimentation d’unités mobiles de dépistage sans radiologue à bord. Alors que la participation au programme diminue, cela permettrait d’atteindre les femmes vivant loin des centres d’imagerie.",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/11/l-egalite-d-acces-au-depistage-du-cancer-du-sein-ne-doit-pas-se-confondre-avec-l-uniformite_6820694_1650684.html",
+      "image": "https://img.lemde.fr/2023/03/29/359/0/4253/2126/644/322/60/0/2d85c17_1680106845701-le-monde-tribune-def-01.jpg",
+      "date": "2026-12-11T11:30:28+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Dordogne : Face à la circulation des virus respiratoires, l’hôpital de Périgueux rétablit le port obligatoire du masque",
+      "desc": "La multiplication des infections respiratoires ces dernières semaines a conduit le centre hospitalier de Périgueux à renforcer ses mesures sanitaires. Selon « Ici.fr », le personnel, les visiteurs et les patients sont concernés par cette décision",
+      "url": "https://www.20minutes.fr/sante/4269416-20261211-dordogne-face-circulation-virus-respiratoires-hopital-perigueux-retablit-port-obligatoire-masque?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/xYrT7YptRTyK3FoYM4WN5Sk/1200x768_la-grippe-ici-le-masque-sereingue-et-stethoscope-le-mans-sarthe-france-10-janvier-2025-07gilemichel-gile-151-credit-gile-michel-sipa-2501101734",
+      "date": "2026-12-11T11:21:50+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "En RDC, l’épidémie de maladie à virus Ebola dépasse les 13 000 cas confirmés",
+      "desc": "Depuis le début de la flambée récente, 6 495 morts sur 13 037 cas confirmés ont été recensés, avec un taux de létalité de près de 50 %, selon les autorités de santé congolaises. Le bilan réel de l’épidémie pourrait être bien supérieur.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/11/en-rdc-l-epidemie-de-maladie-a-virus-ebola-depasse-les-13-000-cas-confirmes_6820684_3212.html",
+      "image": "https://img.lemde.fr/2026/11/25/480/0/5760/2880/644/322/60/0/75d02b2_ftp-1-d0b1gh5tsmvp-588344f597904c8792678d08ba6927dd-0-5a6bfcdc21784ac7a153166118527abc.jpg",
+      "date": "2026-12-11T10:33:26+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Leucémie : chez deux malades sur trois, la maladie avait commencé avant leur 20 ans, soit plus de 50 ans avant leur diagnostic",
+      "desc": "Une première anomalie génétique dans le sang, des décennies avant tout symptôme. Dans deux tiers des cas, la leucémie myéloïde aiguë trouve son origine avant l'âge de 20 ans. Une étude publiée dans Nature en novembre 2026 rebat les cartes de ce que l'on croyait savoir sur ce cancer du sang...",
+      "url": "https://www.futura-sciences.com/sante/actualites/cancer-sang-leucemie-chez-deux-malades-trois-maladie-avait-commence-avant-leur-20-ans-soit-plus-50-ans-avant-leur-diagnostic-k8p9-140032/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/f/e/c/fec80998d5_50264512_leucemie-cancer-sang.jpg",
+      "date": "2026-12-11T10:00:00+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Afghanistan : les femmes désormais interdites de vacciner contre la polio",
+      "desc": "Alors qu'une nouvelle campagne de vaccination contre la poliomyélite débute en Afghanistan, le régime taliban interdit désormais aux femmes de vacciner la population. Une décision qui aura des conséquences graves pour le programme de protection des enfants contre la maladie",
+      "url": "https://www.sciencesetavenir.fr/sante/en-afghanistan-une-nouvelle-interdiction-pour-les-femmes-fragilise-la-campagne-contre-la-polio_196819?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/11/cover-r4x3w1200-6b1bb630b14be-87989887a3440886b7698a60dcd1ee19247e1d64-jpg.jpg",
+      "date": "2026-12-11T09:43:26+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Décès lors d'un appel au Samu : les femmes \"davantage confrontées à une minimisation de leurs symptômes\"",
+      "desc": "Après le décès d'une jeune femme lors d'un appel au Samu se pose la question de la différence de traitements entre hommes et femmes dans une prise en charge. Pour Maud Gelly, chercheuse au CNRS, les symptômes de ces dernières sont davantage négligés.",
+      "url": "https://www.sciencesetavenir.fr/sante/deces-lors-d-un-appel-au-samu-les-femmes-davantage-confrontees-a-une-psychologisation-de-leurs-symptomes_196810?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/07/cover-r4x3w1200-6b1ba78331c46-a9531489ffc8afa6ea4815e76aefbb1545fc9745-jpg.jpg",
+      "date": "2026-12-11T07:34:27+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
     },
     {
       "title": "En Ouganda, un concours de beauté pour lutter contre la stigmatisation du VIH/sida",
@@ -53,16 +163,6 @@
       "type": "presse"
     },
     {
-      "title": "Grippe, Covid-19, bronchiolite... Visualisez la reprise des épidémies en France à l'approche des fêtes de fin d'année",
-      "desc": "En décembre, la circulation des maladies infectieuses s'accélère. Si la situation de la grippe et du Covid-19 est à surveiller, la bronchiolite semble moins virulente que ces dernières années.",
-      "url": "https://www.franceinfo.fr/sante/grippe-covid-19-bronchiolite-visualisez-la-reprise-des-epidemies-en-france-a-l-approche-des-fetes-de-fin-d-annee_8320416.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/XR6xSw5RO8CvtMNqmkyWYuYO_vM/0x96:4000x2345/432x243/filters:format(jpg)/2026/01/21/maxnewsspecialtwo456097-69712b1415487964275224.jpg",
-      "date": "2026-12-10T05:58:17+00:00",
-      "date_formatted": "10 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Alzheimer : ce que nos muscles libèrent dans le sang quand nous faisons du sport ouvre une nouvelle piste thérapeutique",
       "desc": "Et si les effets protecteurs de l’activité physique sur le cerveau pouvaient voyager d'un organisme à un autre ? Une expérience chez la souris a permis aux chercheurs de suivre cette piste dans le cadre de la maladie d’Alzheimer.",
       "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-alzheimer-ce-nos-muscles-liberent-sang-nous-faisons-sport-ouvre-nouvelle-piste-therapeutique-140020/#xtor%3DRSS-8",
@@ -90,36 +190,6 @@
       "date": "2026-12-09T17:14:22+00:00",
       "date_formatted": "9 December 2026",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Mort de Morgane : un diplôme d'État pour les assistants de régulation médicale ?",
-      "desc": "Après la mort de Morgane, une étudiante de 28 ans décédée d'une embolie pulmonaire en avril à Grenoble malgré ses appels de détresse au Samu, Stéphanie Rist, la ministre de la Santé, envisage sur franceinfo mercredi la création d’un diplôme d’Etat pour les assistants de régulation médicale.",
-      "url": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/mort-de-morgane-a-grenoble/mort-de-morgane-un-diplome-d-etat-pour-les-assistants-de-regulation-medicale_8321766.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/vOw3x8MMv-ku8hfViu6OnS0Y0Hw/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/09/6b195f7228c7c168937653.jpg",
-      "date": "2026-12-09T16:00:01+00:00",
-      "date_formatted": "9 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "REPORTAGE. \"Je n'ai jamais connu cette pression et cette fatigue\" : les assistants de régulation médicale face à la saturation du 15",
-      "desc": "Après la mort de Morgane, une étudiante de 28 ans qui avait appelé le 15 avant de succomber à une embolie pulmonaire, la profession d'assistant de régulation médicale est à nouveau pointée du doigt. Ces professionnels de santé dénoncent un manque d'effectifs et une surcharge d'appels.",
-      "url": "https://www.franceinfo.fr/sante/reportage-je-n-ai-jamais-connu-cette-pression-et-cette-fatigue-les-assistants-de-regulation-medicale-face-a-la-saturation-du-15_8321049.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/P8jQivZ5bj-IGE_02jfJ5TQrWLU/0x164:3200x1964/432x243/filters:format(jpg)/2026/12/09/6b18f575e4d34723658724.jpg",
-      "date": "2026-12-09T13:07:32+00:00",
-      "date_formatted": "9 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "VIDEO. Mort de Morgane à Grenoble : la ministre de la Santé Stéphanie Rist souhaite aller vers \"un diplôme d'État\" pour les assistants de régulation médicale",
-      "desc": "Morgane, une étudiante de 28 ans, est morte à Grenoble, le 2 avril, d'une embolie pulmonaire alors qu'elle avait appelé le 15, le numéro du Samu.",
-      "url": "https://www.franceinfo.fr/sante/mort-de-morgane-a-grenoble-la-ministre-de-la-sante-stephanie-rist-souhaite-aller-vers-un-diplome-d-etat-pour-les-assistants-de-regulation-medicale_8321172.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/8ByF1O_HktZ3BXiYn--21MvWMcY/0x0:1280x720/432x243/filters:format(jpg)/2026/12/09/6b18f763bc079179149515.jpg",
-      "date": "2026-12-09T07:54:37+00:00",
-      "date_formatted": "9 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -278,16 +348,6 @@
       "url": "https://www.20minutes.fr/societe/4268480-20261207-voisins-femme-atteinte-syndrome-diogene-peuvent-plus-bailleur-cherche-solution?at_medium=display&at_campaign=149",
       "image": "https://img.20mn.fr/DIfkK5rfSrSPhxOmmvbyfyk/1200x768_serrure-appartement-illustration",
       "date": "2026-12-07T15:40:43+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Espagne : Sortie de l’hôpital sept heures après une opération, cette patiente soignée pour un cancer est morte peu après",
-      "desc": "Les proches d’une patiente morte en 2020 peu après sa sortie d’un hôpital d’Ibiza (Espagne) recevront 227.000 euros versés par l’établissement et une compagnie d’assurances après que la justice a reconnu une erreur médicale, selon « Diario de Ibiza »",
-      "url": "https://www.20minutes.fr/monde/espagne/4268418-20261207-espagne-sortie-hopital-sept-heures-apres-operation-patiente-soignee-cancer-morte-peu-apres?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/qdj7Tvn-QJmlUvAv41sGZik/1200x768_paris-le-05-juillet-2012-ouverture-et-visite-d-un-nouveau-batiment-de-l-hopital-tenon-20e-dedie-a-l-accueil-des-urgences-la-chirurgie-l-imagerie-et-l-anesthesie-reanimation-patients-malades-chambres-lits-d-hopital",
-      "date": "2026-12-07T13:07:21+00:00",
       "date_formatted": "7 December 2026",
       "source": "20 Minutes Santé",
       "type": "presse"
@@ -540,26 +600,6 @@
       "date": "2026-11-24T05:00:51+00:00",
       "date_formatted": "24 November 2026",
       "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Des défis considérables pour endiguer l'épidémie d'Ebola en RDC, selon Handicap International",
-      "desc": "Dans la lutte contre Ebola, les autorités sanitaires sont confrontés à trois défis majeurs: l'accès aux zones infectés, l'insécurité et la méfiance des communautés touchées.",
-      "url": "https://www.sciencesetavenir.fr/sante/des-defis-considerables-pour-endiguer-l-epidemie-d-ebola-en-rdc-selon-handicap-international_196339?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/21/cover-r4x3w1200-6b016513e63b2-38cc43e9c7999139dc245c0eae968a22c687997b-jpg.jpg",
-      "date": "2026-11-23T08:58:07+00:00",
-      "date_formatted": "23 November 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Chronothérapie : et si l’heure du traitement faisait la différence ?",
-      "desc": "Le bon médicament au bon moment. Apparue il y a une trentaine d’années, la chronothérapie cherche à adapter les traitements à notre horloge biologique et au rythme d’activité des cellules concernées.",
-      "url": "https://www.sciencesetavenir.fr/sante/remettre-les-gelules-a-l-heure_195959?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/05/cover-r4x3w1200-6aec92f8ed5ba-ar-1747003-tf-68278637-1-notext-jpg.jpg",
-      "date": "2026-11-21T13:00:00+00:00",
-      "date_formatted": "21 November 2026",
-      "source": "Sciences & Avenir",
       "type": "science"
     },
     {
