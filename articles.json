@@ -1,19 +1,49 @@
 {
-  "generated_at": "2026-12-10T11:49:19.121571+00:00",
-  "count": 63,
+  "generated_at": "2026-12-11T04:54:28.325870+00:00",
+  "count": 61,
   "articles": [
     {
-      "title": "«Une grande voix de la mémoire de la Shoah s’éteint» : pluie d’hommages après la mort de Ginette Kolinka",
-      "desc": "De nombreuses personnalités politiques et associatives ont salué le parcours de cette rescapée d’Auschwitz morte mercredi à 101 ans, qui a consacré sa vie à témoigner de l’horreur des camps nazis.",
-      "url": "https://www.liberation.fr/sciences/histoire/une-grande-voix-de-la-memoire-de-la-shoah-seteint-pluie-dhommages-apres-la-mort-de-ginette-kolinka-20261210_XAWI35XOCRHXVFPIKYVFKYGHJE/",
+      "title": "Qui est Gadi Eisenkot, l’anti-Nétanyahou qui désormais dirige Israël ?",
+      "desc": "Ce jeudi, les députés israéliens étaient appelés à désigner comme Premier ministre l’ancien chef d’état-major, marqué par la mort de son fils à Gaza, qui a fait preuve de pragmatisme pour tenter d’évincer Benyamin Nétanyahou. Sans pour autant promettre un changement politique de fond.",
+      "url": "https://www.liberation.fr/international/moyen-orient/qui-est-gadi-eisenkot-lanti-netanyahou-qui-pourrait-diriger-israel-20261210_3T5CPMCMFVC2VNPCLK6WJVJUHI/",
       "image": null,
-      "date": "2026-12-10T09:50:18+00:00",
+      "date": "2026-12-10T20:21:16+00:00",
       "date_formatted": "10 December 2026",
       "source": "Libération",
       "type": "presse"
     },
     {
-      "title": "Sanofi : la nouvelle directrice générale, Belén Garijo, veut « reconstruire la capacité à innover » du groupe",
+      "title": "En Ouganda, un concours de beauté pour lutter contre la stigmatisation du VIH/sida",
+      "desc": "Dans l'un des pays les plus touchés au monde par l'épidémie de Sida, les porteurs du VIH continuent d'être discriminés. Pour lutter contre cette stigmatisation, un concours de beauté y est organisé depuis 2014.",
+      "url": "https://www.sciencesetavenir.fr/sante/en-ouganda-un-concours-de-beaute-pour-lutter-contre-la-stigmatisation-du-vih-sida_196764?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/10/cover-r4x3w1200-6b1a531bd390f-db042376849cd8f60d2861c00ed32645a3fdc5a4-jpg.jpg",
+      "date": "2026-12-10T13:52:14+00:00",
+      "date_formatted": "10 December 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Cannabis et cancer : 20 experts internationaux viennent de rendre leurs conclusions sur les dangers de la fumée",
+      "desc": "Le 4 décembre, le CIRC a classé le cannabis fumé comme « probablement cancérogène pour l'humain ». Que recouvre exactement ce classement, publié dans The Lancet Oncology, que dit-il des mélanges avec du tabac alors que d'autres formes de consommation restent exclues de l'évaluation ?",
+      "url": "https://www.futura-sciences.com/sante/actualites/cannabis-cannabis-cancer-20-experts-internationaux-viennent-rendre-leurs-conclusions-dangers-fumee-139997/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/3/6/0/360998b497_50264554_cannabis-joint.jpg",
+      "date": "2026-12-10T13:08:49+00:00",
+      "date_formatted": "10 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Chauffage : Quelle est la température idéale chez soi après 65 ans, selon l’OMS ?",
+      "desc": "Avec l’âge, le corps est plus sensible au froid et la température doit être adaptée. Voici celle qui est préconisée pour la santé des seniors, d’après l’Organisation mondiale de la santé, citée par « La République des Pyrénées »",
+      "url": "https://www.20minutes.fr/sante/4269118-20261210-chauffage-temperature-ideale-chez-apres-65-ans-selon-oms?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/tUT1TTmhSly-omw8gZW3ISk/1200x768_apres-65-ans-le-corps-est-plus-sensible-au-froid-et-la-temperature-au-sein-du-domicile-doit-etre-adaptee-photo-d-illustration",
+      "date": "2026-12-10T12:12:24+00:00",
+      "date_formatted": "10 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Chez Sanofi, la directrice générale, Belén Garijo, veut « reconstruire la capacité à innover » du groupe",
       "desc": "Présentée mercredi, la nouvelle feuille de route du groupe pharmaceutique français vise à renforcer les investissements en recherche et développement dans trois domaines-clés : l’immunologie, les maladies rares et les vaccins.",
       "url": "https://www.lemonde.fr/economie/article/2026/12/10/sanofi-la-nouvelle-directrice-generale-belen-garijo-veut-reconstruire-la-capacite-a-innover-du-groupe_6820286_3234.html",
       "image": "https://img.lemde.fr/2025/12/15/383/0/4436/2218/644/322/60/0/377c32a_ftp-1-jugab86nwrje-5686011-01-06.jpg",
@@ -78,26 +108,6 @@
       "url": "https://www.franceinfo.fr/sante/reportage-je-n-ai-jamais-connu-cette-pression-et-cette-fatigue-les-assistants-de-regulation-medicale-face-a-la-saturation-du-15_8321049.html#xtor=RSS-3-%5Bsante%5D",
       "image": "https://www.franceinfo.fr/pictures/P8jQivZ5bj-IGE_02jfJ5TQrWLU/0x164:3200x1964/432x243/filters:format(jpg)/2026/12/09/6b18f575e4d34723658724.jpg",
       "date": "2026-12-09T13:07:32+00:00",
-      "date_formatted": "9 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "\"Vous faites une crise d'angoisse ?\" : la mort de Morgane malgré son appel au Samu soulève à nouveau la question de la prise en charge médicale des femmes",
-      "desc": "L'étudiante de 28 ans a succombé à une embolie pulmonaire, malgré son coup de fil au 15. Le parquet de Grenoble, qui a rouvert une enquête, a ordonné une expertise pour déterminer si la jeune femme aurait pu être sauvée par une prise en charge plus rapide.",
-      "url": "https://www.franceinfo.fr/sante/vous-faites-une-crise-d-angoisse-la-mort-de-morgane-malgre-son-appel-au-samu-souleve-a-nouveau-la-question-de-la-prise-en-charge-medicale-des-femmes_8319720.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/4ISXfSTP0LIUiU0ledHneCMcDUA/0x5:1024x581/432x243/filters:format(jpg)/2026/12/08/6b17da0bb3f36888463910.jpg",
-      "date": "2026-12-09T10:27:28+00:00",
-      "date_formatted": "9 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Comment la régulation des appels au Samu a-t-elle évolué ces dernières années ?",
-      "desc": "Les parents de Morgane, une étudiante de 28 ans morte en avril dernier, à Grenoble, ont déposé une plainte contre X pour homicide involontaire. Son appel de détresse au 15 n'avait pas donné lieu à une intervention rapide, tout comme un autre cas survenu en 2017.",
-      "url": "https://www.franceinfo.fr/faits-divers/comment-la-regulation-des-appels-au-samu-a-t-elle-evolue-ces-dernieres-annees_8320446.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/-hnEnjSjHm2oyVEZ-S0mTUn_yk8/0x847:1280x1567/432x243/filters:format(jpg)/2026/12/08/6b183352e4f4c573660036.jpeg",
-      "date": "2026-12-09T08:44:34+00:00",
       "date_formatted": "9 December 2026",
       "source": "France Info Santé",
       "type": "presse"
@@ -343,16 +353,6 @@
       "type": "science"
     },
     {
-      "title": "Lille : Trois cas de diphtérie repérés dans une même famille, un enfant hospitalisé",
-      "desc": "Un enfant a été testé positifs à la diphtérie après un passage aux urgences pédiatriques du CHU de Lille. Deux autres membres de sa famille, un adulte et un enfant, ont également été diagnostiqués positifs à cette maladie rare selon la Voix du Nord",
-      "url": "https://www.20minutes.fr/sante/4268090-20261205-lille-trois-cas-diphterie-reperes-famille-enfant-hospitalise?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/9SLW1_vhQwaBP0dPTZcfEik/1200x768_vaccins-diphterie-tetanos-polio-coqueluche-certificat-international-de-vaccination-ou-de-prophylaxie-republique-francaise-ministere-charge-de-la-sante-organisation-mondiale-de-la-sante-centre-de-vaccinations-internationales-de-l-aeroport-nice-cote-d-azur-nice-france-27-11-2026-syspeo-sys-a044-credit-syspeo-sipa-2612021756",
-      "date": "2026-12-05T21:30:22+00:00",
-      "date_formatted": "5 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Marche, course à pied, yoga, tai-chi… : une vaste étude révèle l’exercice qui se démarque pour garder des os solides après 60 ans, et cela risque de vous surprendre",
       "desc": "L’activité physique est un pilier essentiel pour prévenir et freiner la perte de densité osseuse liée à l’âge. Des chercheurs ont testé plusieurs types d’exercices pour renforcer les os. Ceux généralement recommandés ne seraient pas les plus efficaces.",
       "url": "https://www.futura-sciences.com/sante/actualites/osteoporose-marche-course-pied-yoga-tai-chi-vaste-etude-revele-exercice-demarque-garder-os-solides-apres-60-ans-cela-risque-vous-surprendre-139889/#xtor%3DRSS-8",
@@ -371,16 +371,6 @@
       "date_formatted": "4 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Oui, fumer du cannabis est « probablement cancérogène », annoncent 20 experts internationaux",
-      "desc": "Le Centre international de recherche sur le cancer (CIRC), agence de l’OMS, classe le cannabis fumé sans tabac comme « probablement cancérogène ». Cette évaluation est publiée dans The Lancet Oncology",
-      "url": "https://www.20minutes.fr/sante/4267971-20261204-oui-fumer-cannabis-probablement-cancerogene-annoncent-20-experts-internationaux?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/esYBFl4XSi2TLgYPJ6Lnwik/1200x768_11-juin-2026-berlin-une-femme-tient-un-joint-dans-ses-mains-a-la-foire-du-cannabis-mary-jane-berlin-environ-700-exposants-presentent-des-produits-lies-au-cannabis-photo-jens-kalaene-dpa-ur-newsml-dpa-com-20090101-260616-99-754434-jens-kalaene-dpa-sipa-2606161550",
-      "date": "2026-12-04T17:17:09+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
     },
     {
       "title": "Vieillissement : la mémoire décline de moins en moins vite",
@@ -569,16 +559,6 @@
       "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/05/cover-r4x3w1200-6aec92f8ed5ba-ar-1747003-tf-68278637-1-notext-jpg.jpg",
       "date": "2026-11-21T13:00:00+00:00",
       "date_formatted": "21 November 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Cancer de la vessie : vers des traitements plus efficaces et moins invasifs ?",
-      "desc": "De nouvelles stratégies thérapeutiques améliorent la prise en charge du cancer de la vessie, notamment lorsque la tumeur a atteint le muscle. Associations d'immunothérapie et d'anticorps conjugués, dispositifs intravésicaux et biomarqueurs : tour d'horizon des avancées récentes.",
-      "url": "https://www.sciencesetavenir.fr/sante/cancer-de-la-vessie-de-nouvelles-armes-pour-mieux-combattre-la-maladie_195869?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/10/28/cover-r4x3w1200-6ae8ac0c5a417-ar-1751845-tf-68438317-1-notext-jpg.jpg",
-      "date": "2026-11-20T17:00:00+00:00",
-      "date_formatted": "20 November 2026",
       "source": "Sciences & Avenir",
       "type": "science"
     },
