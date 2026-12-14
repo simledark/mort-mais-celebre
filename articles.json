@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-13T07:07:55.953249+00:00",
-  "count": 61,
+  "generated_at": "2026-12-14T02:47:05.289481+00:00",
+  "count": 59,
   "articles": [
+    {
+      "title": "Lee Majors, héros bionique de la série «l’Homme qui valait trois milliards», est mort à 87 ans",
+      "desc": "Célèbre pour avoir incarné Steve Austin, le comédien américain qui était aussi «l’Homme qui tombe à pic» s’est éteint «paisiblement» samedi 12 décembre, a annoncé son épouse dans le magazine «People».",
+      "url": "https://www.liberation.fr/culture/series/lee-majors-lhomme-qui-valait-trois-milliards-est-mort-a-87-ans-20261213_DFHLZECW4NEFHLBLOWHBEBTVU4/",
+      "image": null,
+      "date": "2026-12-13T18:41:38+00:00",
+      "date_formatted": "13 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "L’archevêque de Paris Laurent Ulrich nommé cardinal in extremis",
+      "desc": "Le pape Léon XIV a annoncé ce dimanche 13 décembre la création de sept nouveaux cardinaux, dont le prélat parisien. Une nomination «surprise» alors qu’Ulrich avait atteint la limite d’âge théorique pour l’épiscopat et qui traduit un regain d’intérêt du Vatican pour la France.",
+      "url": "https://www.liberation.fr/societe/larcheveque-de-paris-laurent-ulrich-nomme-cardinal-in-extremis-20261213_PNG4WH7WL5BKJOBE7OFFOMQ6CI/",
+      "image": null,
+      "date": "2026-12-13T17:44:10+00:00",
+      "date_formatted": "13 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Mort de Gérard Filoche, éternel militant et figure tonitruante du Parti socialiste",
+      "desc": "L’ancien inspecteur du travail, proche de l’aile gauche du PS, est mort samedi à 80 ans d’un arrêt cardiaque.",
+      "url": "https://www.liberation.fr/politique/mort-de-gerard-filoche-eternel-militant-et-figure-tonitruante-du-parti-socialiste-20261213_VUAEZKZEVVCKHAVL5UOPA67OXU/",
+      "image": null,
+      "date": "2026-12-13T14:37:49+00:00",
+      "date_formatted": "13 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Guérir la drépanocytose avant la naissance, le pari ambitieux d'une équipe de chercheurs",
+      "desc": "Un projet scientifique vise à traiter la drépanocytose, la maladie génétique la plus fréquente en France, grâce à une thérapie génique administrée directement au fœtus, dans le ventre de sa mère.",
+      "url": "https://www.franceinfo.fr/sante/guerir-la-drepanocytose-avant-la-naissance-le-pari-ambitieux-d-une-equipe-de-chercheurs_8326686.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/arf9rAN42Z9wGnAv3eP0pijJLxw/0x0:4624x2601/432x243/filters:format(jpg)/2026/12/12/6b1d5f418bb1d268773633.jpg",
+      "date": "2026-12-13T14:30:01+00:00",
+      "date_formatted": "13 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
     {
       "title": "Pendant près de 20 ans, elle a été soignée pour une sclérose en plaques… une maladie qu'elle n'a jamais eue",
       "desc": "Pendant presque 20 ans, DeMonica Amerson s'est battue contre une maladie qu'elle n'avait pas. Son histoire soulève une question qui dérange : combien de patients atteints de « sclérose en plaques » sont en réalité mal diagnostiqués ? Entre 15 % et 20 %, selon les grandes études. Un chiffre qui...",
@@ -13,16 +53,6 @@
       "type": "science"
     },
     {
-      "title": "Loger ceux qui nous nourrissent : dans le Sud-Ouest, les initiatives pour du logement social paysan fleurissent",
-      "desc": "Dans la crise agricole, la question du logement, notamment dans des projets de transmission ou d’installation, demeure un angle mort des politiques publiques. Au Pays basque et en Gironde, des collectifs veulent proposer des habitations du parc social aux paysans.",
-      "url": "https://www.liberation.fr/economie/loger-ceux-qui-nous-nourrissent-dans-le-sud-ouest-les-initiatives-pour-du-logement-social-paysan-fleurissent-20261212_MGUBILZ7QFGAHJOHXNO36WHBMM/",
-      "image": null,
-      "date": "2026-12-12T15:42:23+00:00",
-      "date_formatted": "12 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
       "title": "La première fois qu’on accompagne son parent chez le médecin : « Je l’ai amenée en étant sa fille, je suis ressortie en étant sa mère »",
       "desc": "La maladie d’un parent âgé conduit parfois l’enfant à devenir le garant de la parole médicale. Si les professionnels de santé recommandent cette présence tierce, cette inversion des rôles habituels peut s’avérer intrusive pour le patient.",
       "url": "https://www.lemonde.fr/intimites/article/2026/12/12/la-premiere-fois-qu-on-accompagne-son-parent-chez-le-medecin-je-l-ai-amenee-en-etant-sa-fille-je-suis-ressortie-en-etant-sa-mere_6821172_6190330.html",
@@ -30,26 +60,6 @@
       "date": "2026-12-12T15:00:05+00:00",
       "date_formatted": "12 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Serbie : entre TNT et munitions, l’usine près de Belgrade déjà théâtre d’explosions meurtrières par le passé",
-      "desc": "Situé à Baric, le complexe industriel où la déflagration a eu lieu ce samedi 12 décembre fabrique notamment divers produits explosifs. Plusieurs accidents y ont causé la mort d’ouvriers ces dernières décennies.",
-      "url": "https://www.liberation.fr/international/europe/serbie-entre-tnt-et-munitions-lusine-de-baric-deja-theatre-dexplosions-meurtrieres-par-le-passe-20261212_O3SL32CU2ZEADCE7ZZ5ROAOOBY/",
-      "image": null,
-      "date": "2026-12-12T14:08:59+00:00",
-      "date_formatted": "12 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Serbie : lourd bilan humain, état d’urgence, hypothèses… Ce que l’on sait de l’explosion d’une usine près de Belgrade",
-      "desc": "La catastrophe survenue ce samedi matin a fait au moins 11 morts et 1 800 blessés, selon un bilan encore provisoire des secours serbes. Les causes sont encore inconnues, mais le gouvernement n’exclut pas la piste d’un «sabotage».",
-      "url": "https://www.liberation.fr/international/europe/en-serbie-une-violente-explosion-dans-une-usine-de-munitions-fait-au-moins-300-blesses-pres-de-belgrade-20261212_TCB6VZ7IXNGZRNY5DDWL7JP77A/",
-      "image": null,
-      "date": "2026-12-12T13:41:08+00:00",
-      "date_formatted": "12 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -80,16 +90,6 @@
       "date": "2026-12-11T20:24:25+00:00",
       "date_formatted": "11 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Les suicides se multiplient parmi les troupes russes envoyées en Ukraine",
-      "desc": "Plus de 1 000 militaires russes se sont suicidés depuis le début de l’invasion à grande échelle de l’Ukraine, en février 2022. Un phénomène dissimulé par les autorités, que révèlent deux quotidiens britanniques.",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-suicides-se-multiplient-parmi-les-troupes-russes-envoyees-en-ukraine_8325084.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/JEx5eYPbDXj870Hi-X78pEEu_0c/0x377:5237x3323/432x243/filters:format(jpg)/2026/12/11/6b1be4fd1ff88873506634.jpg",
-      "date": "2026-12-11T13:32:09+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -393,16 +393,6 @@
       "type": "science"
     },
     {
-      "title": "Il y a 1 000 ans, des scribes écrivent sur des peaux d'animaux : ils préservent sans le savoir les traces d'un virus mortel",
-      "desc": "Vieux d’environ mille ans, les Évangiles d’York ont conservé dans leurs pages les traces d’un virus qui frappait les troupeaux. En retrouvant des fragments de son ADN dans le parchemin, des chercheurs ont pu remonter le fil d’une maladie bien plus ancienne que le manuscrit.",
-      "url": "https://www.futura-sciences.com/sante/actualites/virus-il-y-1-000-ans-scribes-ecrivent-peaux-animaux-ils-preservent-savoir-traces-virus-mortel-139863/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/8/9/5/89590df2be_50264268_adn-parchemin-evangile-dyork.jpg",
-      "date": "2026-12-06T05:27:36+00:00",
-      "date_formatted": "6 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
       "title": "Vieillissement : la mémoire décline de moins en moins vite",
       "desc": "Les générations plus tardives atteignent le troisième âge avec une meilleure mémoire, et celle-ci se dégrade plus lentement par la suite, repoussant le risque de démence.",
       "url": "https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684?xtor=RSS-16",
@@ -538,16 +528,6 @@
       "url": "https://www.sciencesetavenir.fr/sante/l-alcool-progresse-chez-les-mineurs-et-reste-meurtrier-sur-les-routes_196379?xtor=RSS-16",
       "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/24/cover-r4x3w1200-6b0561bde9d6d-jeune-alcool.jpg",
       "date": "2026-11-24T15:37:48+00:00",
-      "date_formatted": "24 November 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Pourquoi les femmes cicatrisent plus vite",
-      "desc": "Le renouvellement des cellules souches cutanées s'avère mieux coordonné sous l'effet des œstrogènes.",
-      "url": "https://www.sciencesetavenir.fr/sante/pourquoi-les-femmes-cicatrisent-plus-vite_196255?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6aff08049e0ad-ar-1790687-tf-70235955-1-notext-jpg.jpg",
-      "date": "2026-11-24T08:00:00+00:00",
       "date_formatted": "24 November 2026",
       "source": "Sciences & Avenir",
       "type": "science"
