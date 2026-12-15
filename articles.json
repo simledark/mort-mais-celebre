@@ -1,15 +1,65 @@
 {
-  "generated_at": "2026-12-14T23:43:31.485479+00:00",
-  "count": 61,
+  "generated_at": "2026-12-15T17:19:48.724311+00:00",
+  "count": 56,
   "articles": [
     {
-      "title": "Après la mort de Raoni, Lula et Macron pleurent la mort d’un «géant» de la lutte pour l’environnement et d’un «ami»",
-      "desc": "Plusieurs personnalités du Brésil et d’ailleurs ont réagi à la mort du chef du peuple Kaiapo, ce lundi 14 décembre. Il s’était mué au fil des années en protecteur symbolique de ses forêts amazoniennes.",
-      "url": "https://www.liberation.fr/international/amerique/apres-la-mort-de-raoni-lula-et-macron-pleurent-la-mort-dun-geant-de-la-lutte-pour-lenvironnement-et-dun-ami-20261214_2AIF4U6JH5HWVFE5UIVUJ5ZQLY/",
+      "title": "Vieillissement de la population française : «Le solde migratoire est devenu le seul moteur de la croissance démographique»",
+      "desc": "La coordinatrice du rapport annuel de l’Ined sur la démographie française entre 1945 et 2025, Magali Barbieri, décrypte ses grandes tendances.",
+      "url": "https://www.liberation.fr/societe/vieillissement-de-la-population-francaise-le-solde-migratoire-est-devenu-le-seul-moteur-de-la-croissance-demographique-20261215_CGVUYEMPVNHGPI6QST2PS4L3HU/",
       "image": null,
-      "date": "2026-12-14T21:08:55+00:00",
-      "date_formatted": "14 December 2026",
+      "date": "2026-12-15T16:14:43+00:00",
+      "date_formatted": "15 December 2026",
       "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Haïti : près de 300 morts en neuf jours dans une opération des autorités contre les gangs, rapporte l’ONU",
+      "desc": "La police locale et des soldats salvadoriens ont mené une offensive à Carrefour, ville contrôlée par les groupes armés. Les Nations unies demandent ce mardi 15 décembre l’ouverture d’une enquête sur de possibles violations des droits de l’homme.",
+      "url": "https://www.liberation.fr/international/amerique/haiti-pres-de-300-morts-en-neuf-jours-dans-une-operation-des-autorites-contre-les-gangs-rapporte-lonu-20261215_OWO7S5CJOZFSVJW7UI7YCCZW4I/",
+      "image": null,
+      "date": "2026-12-15T14:55:46+00:00",
+      "date_formatted": "15 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Le gouvernement prévoit cinq millions d'euros supplémentaires dans le budget 2027 pour la recherche sur les cancers les plus mortels",
+      "desc": "\"C'est une première pièce dans la machine\", se réjouit Pauline Crucis-Mouline, ambassadrice de l'Institut du cerveau, mardi auprès de France Inter.",
+      "url": "https://www.franceinfo.fr/sante/cancer/le-gouvernement-prevoit-cinq-millions-d-euros-supplementaires-dans-le-budget-2027-pour-la-recherche-sur-les-cancers-les-plus-mortels_8330313.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/DdXwjzGxY73bBpOpV8KQln1ENlk/0x369:3543x2362/432x243/filters:format(jpg)/2026/12/15/6b21424020345347048445.jpg",
+      "date": "2026-12-15T14:41:20+00:00",
+      "date_formatted": "15 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Une course pour rajeunir et repousser le vieillissement",
+      "desc": "La start up états-unienne NeuroAge a lancé une compétition hors norme où le but est de faire baisser son âge biologique le plus possible en seulement six mois.",
+      "url": "https://www.sciencesetavenir.fr/sante/une-course-pour-rajeunir-et-repousser-le-vieillissement_196855?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/14/cover-r4x3w1200-6b202353765d6-afp-19990828-sapa990828884880-v1-highres-athleticswcmarathonfeet.jpg",
+      "date": "2026-12-15T10:33:04+00:00",
+      "date_formatted": "15 December 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Plus de 3 patients sur 4 ont progressé : ce traitement cardiaque des années 1970 intrigue les experts d'Alzheimer",
+      "desc": "Un dispositif médical vieux de plus de cinquante ans refait surface dans un contexte inattendu. 78 % des patients atteints de troubles cognitifs légers ou de la maladie d'Alzheimer à un stade précoce ont montré une amélioration après six mois de traitement. Et si la réponse à Alzheimer venait de...",
+      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-plus-3-patients-4-ont-progresse-ce-traitement-cardiaque-annees-1970-intrigue-experts-alzheimer-k8p9-140164/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/5/9/e/59ebdc76dd_50264719_traitement-cardiaque-alzheimer.jpg",
+      "date": "2026-12-15T10:00:00+00:00",
+      "date_formatted": "15 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Grippe, Covid-19, bronchiolite… Une triple épidémie menace les fêtes",
+      "desc": "À l’approche des vacances de Noël, l’épidémie de grippe touche une large part de l’Hexagone. Le Covid-19 et la bronchiolite gagnent aussi du terrain",
+      "url": "https://www.20minutes.fr/sante/4270085-20261215-grippe-covid-19-bronchiolite-triple-epidemie-menace-fetes?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/19ZypZbGTkKIAsm26MTrgyk/1200x768_ipa88950374-italie-milan-un-enfant-malade-qui-a-de-la-fievre-reste-a-la-maison-apres-l-ecole-a-cause-de-la-grippe-traiter-la-grippe-saisonniere-avec-des-antibiotiques-et-gerer-la-fievre-ipa-agency-net-ip-apressitaly-ipa88950374-credit-rich-ipa-sipa-2609251221",
+      "date": "2026-12-15T00:49:17+00:00",
+      "date_formatted": "15 December 2026",
+      "source": "20 Minutes Santé",
       "type": "presse"
     },
     {
@@ -20,26 +70,6 @@
       "date": "2026-12-14T20:00:02+00:00",
       "date_formatted": "14 December 2026",
       "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Disparition de Marion Wagon : un décret publié «dans les prochains jours» pour intégrer son ADN au fichier des empreintes génétiques",
-      "desc": "Emmanuel Macron avait demandé un «point» aux ministères, dimanche 13 décembre, après l’appel que lui a lancé Michel Wagon, qui souhaite voir l’ADN de sa fille disparue en 1996, être intégré à un fichier national.",
-      "url": "https://www.liberation.fr/societe/police-justice/disparition-de-marion-wagon-un-decret-publie-dans-les-prochains-jours-pour-integrer-son-adn-au-fichier-des-empreintes-genetiques-20261214_26CRA7HNWJEFBPIEHLIPXW2QFM/",
-      "image": null,
-      "date": "2026-12-14T18:45:04+00:00",
-      "date_formatted": "14 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Mort de Raoni Metuktire, le visage et les combats de l’Amazonie",
-      "desc": "Toute sa vie, le cacique kayapo, devenu une icône de la lutte pour les droits des tribus indigènes d’Amérique du Sud, s’est battu sans relâche contre l’exploitation de la nature. Il est mort ce lundi 14 décembre.",
-      "url": "https://www.liberation.fr/environnement/mort-de-raoni-metuktire-le-visage-et-les-combats-de-lamazonie-20261214_CLKA2EMLMREKDGUBXTC7KDRQL4/",
-      "image": null,
-      "date": "2026-12-14T18:26:15+00:00",
-      "date_formatted": "14 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -293,16 +323,6 @@
       "type": "science"
     },
     {
-      "title": "Chauffage : Quelle est la température idéale chez soi après 65 ans, selon l’OMS ?",
-      "desc": "Avec l’âge, le corps est plus sensible au froid et la température doit être adaptée. Voici celle qui est préconisée pour la santé des seniors, d’après l’Organisation mondiale de la santé, citée par « La République des Pyrénées »",
-      "url": "https://www.20minutes.fr/sante/4269118-20261210-chauffage-temperature-ideale-chez-apres-65-ans-selon-oms?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/tUT1TTmhSly-omw8gZW3ISk/1200x768_apres-65-ans-le-corps-est-plus-sensible-au-froid-et-la-temperature-au-sein-du-domicile-doit-etre-adaptee-photo-d-illustration",
-      "date": "2026-12-10T12:12:24+00:00",
-      "date_formatted": "10 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Chez Sanofi, la directrice générale, Belén Garijo, veut « reconstruire la capacité à innover » du groupe",
       "desc": "Présentée mercredi, la nouvelle feuille de route du groupe pharmaceutique français vise à renforcer les investissements en recherche et développement dans trois domaines-clés : l’immunologie, les maladies rares et les vaccins.",
       "url": "https://www.lemonde.fr/economie/article/2026/12/10/sanofi-la-nouvelle-directrice-generale-belen-garijo-veut-reconstruire-la-capacite-a-innover-du-groupe_6820286_3234.html",
@@ -323,16 +343,6 @@
       "type": "science"
     },
     {
-      "title": "L’épidémie de grippe s’accélère et touche désormais dix régions de l’Hexagone",
-      "desc": "L’épidémie de grippe touche dix régions de l’Hexagone. Huit sont entrées en phase épidémique en à peine une semaine a annoncé Santé publique France ce mercredi",
-      "url": "https://www.20minutes.fr/sante/4268997-20261209-epidemie-grippe-accelere-touche-desormais-large-partie-hexagone?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/D-C2b3mWSDOOleXRsddHlyk/1200x768_vaccin-grippal-sanofi-vaxigrip-saison-2026-2027-campagne-automnale-de-vaccination-covid-19-variant-comirnaty-xfg-et-grippe-saisonniere-2026-2027-centre-de-vaccination-hancy-nice-france-15-10-2026-syspeo-sys-b014-credit-syspeo-sipa-2610151748",
-      "date": "2026-12-09T18:32:47+00:00",
-      "date_formatted": "9 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Dans les années 1990, l’Inde utilise un médicament pour soigner son bétail : ses vautours disparaissent et la mortalité humaine augmente",
       "desc": "Dans les années 1990, un simple antidouleur vétérinaire a décimé les vautours indiens. Selon deux économistes, l’effondrement de ces charognards aurait indirectement entraîné plus de 100 000 décès humains par an au début des années 2000.",
       "url": "https://www.futura-sciences.com/sante/actualites/medicaments-annees-1990-inde-utilise-medicament-soigner-son-betail-vautours-disparaissent-mortalite-humaine-augmente-139951/#xtor%3DRSS-8",
@@ -341,16 +351,6 @@
       "date_formatted": "9 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Mort d’une jeune femme lors d’un appel au SAMU : le parquet ordonne une expertise pour savoir si la victime aurait pu être sauvée",
-      "desc": "Morgane, étudiante de 28 ans, est morte après avoir été mise en attente au téléphone par le SAMU. Ses parents ont annoncé avoir porté plainte pour homicide involontaire. Les résultats de l’expertise sont attendus avant six mois.",
-      "url": "https://www.lemonde.fr/sante/article/2026/12/08/deces-lors-d-un-appel-au-samu-le-parquet-ordonne-une-expertise-pour-savoir-si-la-victime-aurait-pu-etre-sauvee_6819494_1651302.html",
-      "image": "https://img.lemde.fr/2026/12/08/250/0/3000/1500/644/322/60/0/5352ab2_upload-1-ugi7uaguspwj-frame-558.jpg",
-      "date": "2026-12-08T15:23:17+00:00",
-      "date_formatted": "8 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
     },
     {
       "title": "Hypertension, diabète, maladies cardiovasculaires : deux études françaises pointent des substances présentes dans nos aliments",
@@ -390,36 +390,6 @@
       "date": "2026-12-07T23:30:13+00:00",
       "date_formatted": "7 December 2026",
       "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "La prostate grossit souvent avec l'âge : des chercheurs ont repéré des cellules qui pourraient l'expliquer",
-      "desc": "Chaque année, des millions d'hommes découvrent que leur prostate grossit sans qu'on sache vraiment pourquoi. Un type de cellule jusqu'alors ignoré vient peut-être de changer la donne. Des chercheurs de Johns Hopkins University ont publié en octobre 2026 une découverte qui pourrait transformer...",
-      "url": "https://www.futura-sciences.com/sante/actualites/urologie-prostate-grossit-souvent-age-chercheurs-ont-repere-cellules-pourraient-expliquer-k8p9-139919/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/1/7/4/174e4f86dd_50264343_prostate-age.jpg",
-      "date": "2026-12-07T18:00:00+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
-      "title": "De l’ADN à l’IA : comment les biotechnologies ont transformé la médecine",
-      "desc": "Les biotechnologies ont profondément transformé notre compréhension du vivant et bouleversé la médecine moderne. Des découvertes fondamentales aux innovations technologiques, jusqu’à leurs applications médicales, elles ont permis de mieux comprendre les maladies, d’en identifier les mécanismes...",
-      "url": "https://www.futura-sciences.com/sante/actualites/medecine-adn-ia-biotechnologies-ont-transforme-medecine-138345/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/d/d/0/dd04af35f4_50261737_biotechnologie-adn-ia.jpg",
-      "date": "2026-12-07T10:30:00+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
-      "title": "Des gouttes nasales ont rendu à de vieilles souris une mémoire de jeunesse, une nouvelle piste contre Alzheimer selon les experts",
-      "desc": "Et si soigner Alzheimer passait par quelques gouttes dans le nez ? Des chercheurs australiens ont obtenu des résultats surprenants sur des souris, en utilisant la même technologie que les vaccins ARN contre la Covid-19. La mémoire restaurée, sans toucher aux fameuses plaques amyloïdes… De quoi...",
-      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-gouttes-nasales-ont-rendu-vieilles-souris-memoire-jeunesse-nouvelle-piste-alzheimer-selon-experts-k8p9-139904/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/b/c/9/bc93a36e75_50264324_spray-nasal-alzheimer.jpg",
-      "date": "2026-12-07T10:00:00+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Futura Santé",
       "type": "science"
     },
     {
@@ -519,26 +489,6 @@
       "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6aff08195f2ca-ar-1790897-tf-70236071-1-notext-jpg.jpg",
       "date": "2026-11-28T09:00:00+00:00",
       "date_formatted": "28 November 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Cancer : le tournant des nouveaux traitements",
-      "desc": "La lutte contre le cancer connaît une formidable accélération. Des progrès dans les traitements, que l'on n'osait pas encore imaginer il y a quelques années, ouvrent désormais de nouvelles perspectives face à certains des cancers les plus redoutés.",
-      "url": "https://www.sciencesetavenir.fr/sante/cancer-les-lignes-bougent_196538?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/27/cover-r4x3w1200-6b09758a9b49b-shutterstock-490263979.jpg",
-      "date": "2026-11-27T12:20:27+00:00",
-      "date_formatted": "27 November 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "En Pennsylvanie, la bataille contre la rougeole se joue dans les communautés religieuses rurales",
-      "desc": "Pour tenter d'endiguer l'épidémie de rougeole qui frappe la Pennsylvanie (est des États-Unis), les autorités sanitaires du comté de Chester vont à la rencontre des habitants des communautés religieuses rurales amish, parmi les plus touchées, offrant la vaccination jusque dans leurs foyers.",
-      "url": "https://www.sciencesetavenir.fr/sante/en-pennsylvanie-la-bataille-contre-la-rougeole-se-joue-dans-les-communautes-religieuses-rurales_196540?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/26/cover-r4x3w1200-6b076b441b291-24b3891a8c39cfacf7232956bd48c697f743e9ef-jpg.jpg",
-      "date": "2026-11-26T16:49:30+00:00",
-      "date_formatted": "26 November 2026",
       "source": "Sciences & Avenir",
       "type": "science"
     },
