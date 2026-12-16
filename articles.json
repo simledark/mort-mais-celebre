@@ -1,13 +1,133 @@
 {
-  "generated_at": "2026-12-16T08:12:04.070432+00:00",
-  "count": 61,
+  "generated_at": "2026-12-16T20:29:59.031694+00:00",
+  "count": 64,
   "articles": [
     {
+      "title": "Le vaccin contre le papillomavirus bientôt obligatoire pour les 11-14 ans ?",
+      "desc": "En France, les papillomavirus sont à l’origine de plus de 7 000 nouveaux cas de cancer chaque année. Pour mieux les prévenir, l’Académie nationale de médecine veut rendre le vaccin obligatoire pour les filles et les garçons de 11 à 14 ans, alors qu'aujourd'hui, il est simplement recommandé et propos",
+      "url": "https://www.franceinfo.fr/sante/cancer/vaccin-gardasil/le-vaccin-contre-le-papillomavirus-bientot-obligatoire-pour-les-11-14-ans_8332431.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/_UmFDxo6OSrNselHbsRLNiEFwT4/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/16/6b22d083447d0889030962.jpg",
+      "date": "2026-12-16T20:00:03+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Après la mort de son fils malgré un appel aux urgences de Metz, une mère de famille porte plainte",
+      "desc": "En écho avec le décès de Morgane à Grenoble après un appel du Samu, Guy Vanhersecke, 23 ans, est mort en avril 2025 à Metz d'une réaction allergique, deux heures après avoir contacté les urgences médicales, selon sa mère.",
+      "url": "https://www.franceinfo.fr/sante/apres-la-mort-de-son-fils-malgre-un-appel-aux-urgences-de-metz-une-mere-de-famille-porte-plainte_8332476.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/7hF-Hp3qb8aUijRAJ6781QOQQsM/0x253:4300x2672/432x243/filters:format(jpg)/2026/12/16/6b22ddf6697ce898792471.jpg",
+      "date": "2026-12-16T19:52:50+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Avec l’épidémie de grippe, de Covid ou de bronchiolite durant les fêtes, l’hôpital se prépare à tous les scénarios",
+      "desc": "L’épidémie de grippe touche désormais la quasi-totalité du territoire. Les acteurs de la santé espèrent éviter la « concomitance » de la circulation des virus entraînant une saturation des structures hospitalières.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/16/avec-l-epidemie-de-grippe-de-covid-ou-de-bronchiolite-durant-les-fetes-l-hopital-se-prepare-a-tous-les-scenarios_6822263_3224.html",
+      "image": "https://img.lemde.fr/2026/12/15/554/0/6000/3000/644/322/60/0/a37c9ea_ftp-1-emxbtihclvlm-afp-e2l927g.jpg",
+      "date": "2026-12-16T19:30:02+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "L'épidémie de grippe sévit dans tout l'Hexagone, le Covid-19 progresse chez les personnes âgées",
+      "desc": "Cette intensification de la circulation des virus grippaux dans la population laisse présager une augmentation du recours aux soins en ville et à l'hôpital dans \"les deux à trois semaines à venir\", prévient Santé publique France.",
+      "url": "https://www.franceinfo.fr/sante/maladie/grippe/l-epidemie-de-grippe-sevit-dans-tout-l-hexagone-le-covid-19-progresse-chez-les-personnes-agees_8332389.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/nPgbSNLqyc88Hb_VGDvp2kOWcNE/0x307:5917x3636/432x243/filters:format(jpg)/2026/12/16/6b22d42b16864552807475.jpg",
+      "date": "2026-12-16T19:12:26+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Grippe : le pic de l’épidémie attendu pour Noël",
+      "desc": "L’Ile-de-France, les Hauts-de-France, le Grand Est et la Bourgogne-Franche-Comté sont les principales régions concernées avec une forte progression du virus, selon les projections de l’Institut Pasteur et de Santé publique France.",
+      "url": "https://www.liberation.fr/societe/sante/grippe-le-pic-de-lepidemie-attendu-pour-noel-20261216_R7SZI4WEJZBG7IONJWV5COFISM/",
+      "image": null,
+      "date": "2026-12-16T18:37:51+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Maladie des langes bleus : le mystère de la couche qui vire à l’indigo, résolu après six décennies",
+      "desc": "Depuis plus de soixante ans, une maladie familiale intrigue les médecins. Chez les nourrissons atteints, les couches prennent une teinte bleutée, tandis que des dépôts de calcium s’accumulent dans leurs reins. Des chercheurs viennent d’en identifier la cause génétique.",
+      "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/16/maladie-des-langes-bleus-le-mystere-de-la-couche-qui-vire-a-l-indigo-resolu-apres-six-decennies_6822245_6579630.html",
+      "image": "https://img.lemde.fr/2026/12/16/69/0/847/423/644/322/60/0/4315b8a_upload-1-egjsgihljpld-maladie-des-langes-bleus.png",
+      "date": "2026-12-16T18:05:18+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Ebola en RDC : des manifestants dénoncent la gestion de l’épidémie dans l’Est",
+      "desc": "Mercredi, quelques dizaines de protestataires se sont réunis sur des ronds-points à Beni, grande ville du nord de la province du Nord-Kivu, où des organisations de la société civile avaient appelé à une journée ville morte.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/16/ebola-en-rdc-des-manifestants-denoncent-la-gestion-de-l-epidemie-dans-l-est_6822242_3212.html",
+      "image": "https://img.lemde.fr/2026/11/17/629/0/5648/2824/644/322/60/0/d8c28d1_upload-1-nphy07unmr4e-24-pb-lemonde-ebola-enfants-bunia-beni-rdc.jpg",
+      "date": "2026-12-16T17:53:04+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Les parents de Morgane, morte après un appel au Samu, lancent une pétition pour \"réformer le 15\"",
+      "desc": "Morgane, étudiante grenobloise de 28 ans, est décédée d'une embolie pulmonaire en avril après un appel avec le Samu qui n'a pas abouti à une prise en charge médicale.",
+      "url": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/mort-de-morgane-a-grenoble/les-parents-de-morgane-morte-apres-un-appel-au-samu-lancent-une-petition-pour-reformer-le-15_8332242.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/_ZHImzn7_RBHB5kW5xjDz7KTsMA/144x0:1822x944/432x243/filters:format(jpg)/2026/12/16/6b22be4b0977e821451657.png",
+      "date": "2026-12-16T17:40:18+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Comment les virus tropicaux prennent pied en Suisse",
+      "desc": "Les premiers cas de chikungunya acquis localement en Suisse sont un signe de ce qui nous attend, préviennent les chercheurs. Quatre infections au Tessin, au sud du pays, en novembre, ont souligné l'influence du changement climatique dans l'augmentation du risque de virus tropicaux, analyse le média ",
+      "url": "https://www.franceinfo.fr/sante/maladie/chikungunya/comment-les-virus-tropicaux-prennent-pied-en-suisse_8332032.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/UBhvFlzABikaojuK9TRN1-STt1c/0x96:1840x1131/432x243/filters:format(jpg)/2026/12/16/6b22a97195a64248216470.jpg",
+      "date": "2026-12-16T16:42:47+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "L'Australie est en passe d'éradiquer le cancer de l'utérus grâce à sa campagne de vaccination massive contre le papillomavirus",
+      "desc": "La campagne, entièrement financée par le gouvernement, vaccine depuis 20 ans les adolescents filles et garçons contre cette infection sexuellement transmissible pouvant évoluer en cancer de l'utérus. Depuis, le pays a même connu une année sans nouveau cas.",
+      "url": "https://www.franceinfo.fr/sante/cancer/l-australie-est-en-passe-d-eradiquer-le-cancer-de-l-uterus-grace-a-sa-campagne-de-vaccination-massive-contre-le-papillomavirus_8331906.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/Im1QUH7WYaytp845k2Izw1xk4LE/0x110:2121x1303/432x243/filters:format(jpg)/2026/12/16/6b229e97ae0ec894746634.jpg",
+      "date": "2026-12-16T16:17:59+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Une épidémie d’anthrax liée à la consommation de viande d’hippopotame au Kenya, au moins 5 personnes tuées",
+      "desc": "Plusieurs localités situées le long du fleuve Sabaki, où la dépouille d’un animal contaminé avait été retrouvée, connaissent depuis une épidémie d’anthrax, 1 456 personnes exposées à la bactérie ayant été recensées, selon les autorités locales.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/16/au-kenya-une-epidemie-d-anthrax-liee-a-la-consommation-de-viande-d-hippopotame-a-fait-cinq-morts_6822189_3212.html",
+      "image": "https://img.lemde.fr/2026/12/16/284/0/3500/1750/644/322/60/0/3d0568b_upload-1-do4kxdcn43qd-2014-10-08t120000z-1324730406-gm1eaa81u2401-rtrmadp-3-kenya-environment.JPG",
+      "date": "2026-12-16T12:58:58+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Cancer du pancréas : Une Varoise lance une pétition pour qu’un médicament prometteur soit autorisé en France",
+      "desc": "Une habitante du Var, qui se bat contre le cancer du pancréas, a lancé une pétition pour qu’un traitement prometteur, autorisé par l’UE, soit rapidement disponible pour les patients français",
+      "url": "https://www.20minutes.fr/sante/4270396-20261216-cancer-pancreas-varoise-lance-petition-medicament-prometteur-autorise-france?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/n3rGpAASQpOvhJisek3y3Ck/1200x768_le-dr-denis-agret-peut-de-nouveau-exercer-son-activite-de-medecin-a-la-suite-d-une-decision-de-la-formation-restreinte-du-conseil-national-de-l-ordre-des-medecins",
+      "date": "2026-12-16T10:32:37+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
       "title": "L’alimentation bio au cours de la période de diversification du nourrisson réduirait le risque d’obésité infantile",
-      "desc": "Une étude menée sur une large cohorte d’enfants français montre un lien entre la part d’alimentation bio consommée par les bébés entre 3 et 10 mois et la réduction de l’indice de masse corporelle jusqu’à l’âge de 10 ans.",
+      "desc": "Une étude menée sur une large cohorte d’enfants français montre un lien entre la part d’alimentation bio consommée par les bébés entre 3 mois et 10 mois et la réduction de l’indice de masse corporelle jusqu’à l’âge de 10 ans.",
       "url": "https://www.lemonde.fr/sciences/article/2026/12/16/l-alimentation-bio-au-cours-de-la-periode-de-diversification-du-nourrisson-reduirait-le-risque-d-obesite-infantile_6822157_1650684.html",
       "image": "https://img.lemde.fr/2026/12/15/500/0/6000/3000/644/322/60/0/31caddc_upload-1-9jnesdysdfpt-afp-20230708-33n84pz-v1-highres-franceagriculturefoodorganicconsumption.jpg",
-      "date": "2026-12-16T08:30:03+00:00",
+      "date": "2026-12-16T08:30:00+00:00",
       "date_formatted": "16 December 2026",
       "source": "Le Monde Science",
       "type": "science"
@@ -23,16 +143,6 @@
       "type": "presse"
     },
     {
-      "title": "Guerre en Ukraine : sept morts à Kyiv, les émissaires de Trump au Bélarus pour un échange de prisonniers",
-      "desc": "Des frappes russes ont également fait 12 blessés dans la capitale ukrainienne mardi 15 décembre au soir. Steve Witkoff et Jared Kushner se rendent dans la région ce mercredi pour soutenir la libération de 3 400 détenus des deux camps.",
-      "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-sept-morts-a-kyiv-les-emissaires-de-trump-au-belarus-pour-un-echange-de-prisonniers-20261216_HL2QKISSCZAFHF6J5KC3H7CZDY/",
-      "image": null,
-      "date": "2026-12-16T07:06:27+00:00",
-      "date_formatted": "16 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
       "title": "\"Trempe tes lèvres dans le champagne !\" : avant les fêtes, une étude alerte de nouveau sur les risques de laisser les enfants goûter de l'alcool",
       "desc": "Laisser son enfant goûter de l'alcool pendant les fêtes n'est pas sans risque. Selon une étude américaine, cette pratique favoriserait une consommation d'alcool non autorisée par les parents au cours des années suivantes. Un spécialiste appelle à davantage de prévention dès le plus jeune âge.",
       "url": "https://www.franceinfo.fr/sante/drogue-addictions/trempe-tes-levres-dans-le-champagne-avant-les-fetes-une-etude-alerte-de-nouveau-sur-les-risques-de-laisser-les-enfants-gouter-de-l-alcool_8330064.html#xtor=RSS-3-%5Bsante%5D",
@@ -40,16 +150,6 @@
       "date": "2026-12-16T06:04:18+00:00",
       "date_formatted": "16 December 2026",
       "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Victoire de l’AfD de Siegmund et mort de Kolinka, un sordide chassé-croisé, par Michaël Fœssel",
-      "desc": "L’année zéro a commencé le jour de l’élection du premier politicien d’extrême droite en Allemagne depuis 1945. Un parti qui gouverne entre hommes blancs et qui veut réduire au silence les vieilles femmes juives qui réveillent les mémoires, pointe le philosophe chroniqueur de «Libération».",
-      "url": "https://www.liberation.fr/idees-et-debats/opinions/victoire-de-lafd-de-siegmund-et-mort-de-kolinka-un-sordide-chasse-croise-par-michael-foessel-20261216_5QVPWRE3EBGWDICWYVQSALERUE/",
-      "image": null,
-      "date": "2026-12-16T05:30:00+00:00",
-      "date_formatted": "16 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -63,8 +163,8 @@
       "type": "science"
     },
     {
-      "title": "Papillomavirus humains : l’Académie de médecine plaide pour la vaccination obligatoire chez les jeunes de 11 à 14 ans",
-      "desc": "L’institution estime que la seule recommandation du vaccin « revient à laisser la protection contre les cancers liés aux papillomavirus humains dépendre du lieu de vie et du milieu social ». Elle rappelle qu’à ce jour, « seulement 55 % des jeunes de 15 ans sont vaccinés », loin de l’objectif nationa",
+      "title": "Papillomavirus humains : l’Académie de médecine plaide pour la vaccination obligatoire des 11-14 ans",
+      "desc": "L’institution estime que la seule recommandation du vaccin « revient à laisser la protection contre les cancers liés aux papillomavirus humains dépendre du lieu de vie et du milieu social ». Elle rappelle qu’à ce jour « seulement 55 % des jeunes de 15 ans sont vaccinés », loin de l’objectif national",
       "url": "https://www.lemonde.fr/sante/article/2026/12/16/papillomavirus-humains-l-academie-de-medecine-plaide-pour-la-vaccination-obligatoire-chez-les-jeunes-de-11-a-14-ans_6821995_1651302.html",
       "image": "https://img.lemde.fr/2026/12/16/0/0/8256/4128/644/322/60/0/a8abc02_upload-1-yfrl37ekr5dj-afp-20231009-33xn334-v1-highres-francehealthvaccinationhpvpapillomaviruseducati.jpg",
       "date": "2026-12-16T02:22:37+00:00",
@@ -163,16 +263,6 @@
       "type": "presse"
     },
     {
-      "title": "\"J'ai construit mon quotidien autour du Zoladex\" : un médicament contre les cancers du sein et de la prostate déremboursé à partir de mardi",
-      "desc": "La ministre de la Santé affirme que des alternatives \"aussi efficaces\" que le Zoladex, commercialisé par AstraZeneca, existent. Mais la nouvelle inquiète les patients.",
-      "url": "https://www.franceinfo.fr/sante/cancer/j-ai-construit-mon-quotidien-autour-du-zoladex-un-medicament-contre-les-cancers-du-sein-et-de-la-prostate-derembourse-a-partir-de-mardi_8328777.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/PpuVfMuSJlL8UA5PNWWxnBapHnw/0x314:3697x2394/432x243/filters:format(jpg)/2026/12/14/6b1ff48267425171035083.jpg",
-      "date": "2026-12-14T17:48:53+00:00",
-      "date_formatted": "14 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Attention au mélange potentiellement mortel d'eau de Javel et de vinaigre blanc, alerte l'ANSES",
       "desc": "Présenté comme une alternative écologique aux produits ménagers classiques, le vinaigre blanc peut devenir dangereux lorsqu'il est mélangé à de l'eau de Javel. Cette réaction chimique libère du chlore gazeux, un gaz toxique à l'origine de deux décès en France en 2023, alerte l'Anses.",
       "url": "https://www.sciencesetavenir.fr/sante/produits-menagers-l-anses-alerte-sur-les-risques-d-intoxication-au-chlore-gazeux_196847?xtor=RSS-16",
@@ -181,26 +271,6 @@
       "date_formatted": "14 December 2026",
       "source": "Sciences & Avenir",
       "type": "science"
-    },
-    {
-      "title": "Le Japon réfléchit à redéfinir l'âge de la vieillesse pour faire des économies",
-      "desc": "Il n’existe pas de définition universelle, mais au Japon, il y a une définition presque administrative : on devient senior à 65 ans, et cela ouvre des droits nouveaux. Mais ce système coûte très cher, et le gouvernement réfléchit à repousser ce cap de la vieillesse de plusieurs années.",
-      "url": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-reflechit-a-redefinir-l-age-de-la-vieillesse-pour-faire-des-economies_8306265.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/VHdy9N6JodkZrcP82h38Nll0SFA/0x65:1559x941/432x243/filters:format(jpg)/2026/12/14/6b1fe030cc144038980471.jpg",
-      "date": "2026-12-14T13:26:42+00:00",
-      "date_formatted": "14 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Mort de Punch : pourquoi pleure-t-on autant les animaux stars d'internet ?",
-      "desc": "Le petit macaque japonais qui avait ému la planète en s'accrochant à une peluche Ikea est mort vendredi au zoo d'Ichikawa. Une vague de chagrin mondiale a suivi. Elle porte un nom : la relation parasociale.",
-      "url": "https://www.franceinfo.fr/replay-radio/l-il-de-constance/mort-de-punch-pourquoi-pleure-t-on-autant-les-animaux-stars-d-internet_8306274.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/orw3VspkyP_7CqOYeSv6xmDqyvg/0x2:1024x577/432x243/filters:format(jpg)/2026/02/23/punch-699c2786eee0b400844105.jpg",
-      "date": "2026-12-14T11:24:14+00:00",
-      "date_formatted": "14 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "Attention au mélange entre eau de javel et vinaigre pour le ménage, il a causé deux décès",
@@ -273,16 +343,6 @@
       "type": "presse"
     },
     {
-      "title": "Ces 10 plantes toxiques d’appartement à éviter si vous avez un chien",
-      "desc": "L’intérieur de la maison n’est pas sans danger pour le chien, notamment si vous y installez beaucoup de plantes. Certaines sont à éviter, car elles représentent un risque parfois mortel",
-      "url": "https://www.20minutes.fr/animaux/4269401-20261212-10-plantes-toxiques-appartement-eviter-si-chien?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/bibLx9iqTeSqdzjyJYvuGyk/1200x768_petit-chien-couche-dans-un-appartement-a-cote-de-plantes-d-interieur",
-      "date": "2026-12-12T06:02:36+00:00",
-      "date_formatted": "12 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Le vapotage bientôt taxé dans toute l’Europe",
       "desc": "Un accord pour harmoniser la fiscalité européenne a été trouvé, vendredi 11 décembre. La Commission européenne et les 27 Etats membres estiment qu’il faut utiliser l’arme fiscale pour réduire la consommation à presque zéro d’ici à 2040, dans le cadre d’un plan de lutte contre le cancer.",
       "url": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
@@ -299,8 +359,8 @@
       "image": "https://img.lemde.fr/2023/03/29/359/0/4253/2126/644/322/60/0/2d85c17_1680106845701-le-monde-tribune-def-01.jpg",
       "date": "2026-12-11T11:30:28+00:00",
       "date_formatted": "11 December 2026",
-      "source": "Le Monde Science",
-      "type": "science"
+      "source": "Le Monde Santé",
+      "type": "presse"
     },
     {
       "title": "Dordogne : Face à la circulation des virus respiratoires, l’hôpital de Périgueux rétablit le port obligatoire du masque",
@@ -381,16 +441,6 @@
       "date_formatted": "10 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Chez Sanofi, la directrice générale, Belén Garijo, veut « reconstruire la capacité à innover » du groupe",
-      "desc": "Présentée mercredi, la nouvelle feuille de route du groupe pharmaceutique français vise à renforcer les investissements en recherche et développement dans trois domaines-clés : l’immunologie, les maladies rares et les vaccins.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/10/sanofi-la-nouvelle-directrice-generale-belen-garijo-veut-reconstruire-la-capacite-a-innover-du-groupe_6820286_3234.html",
-      "image": "https://img.lemde.fr/2025/12/15/383/0/4436/2218/644/322/60/0/377c32a_ftp-1-jugab86nwrje-5686011-01-06.jpg",
-      "date": "2026-12-10T08:26:49+00:00",
-      "date_formatted": "10 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
     },
     {
       "title": "Alzheimer : ce que nos muscles libèrent dans le sang quand nous faisons du sport ouvre une nouvelle piste thérapeutique",
@@ -519,26 +569,6 @@
       "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/27/cover-r4x3w1200-6b09bc3c5f06b-8cd4523b6084e3a0e1f8ab4a2ddcf18554ebc17f-jpg.jpg",
       "date": "2026-11-30T08:41:43+00:00",
       "date_formatted": "30 November 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Alzheimer : un médicament intranasal à base d’ARN pour réparer la mémoire",
-      "desc": "Administrer de l’ARN messager par le nez pour lutter contre la maladie d’Alzheimer : des chercheurs australiens ont expérimenté cette approche chez la souris, avec des résultats prometteurs sur la mémoire et l’apprentissage. Ils espèrent lancer des essais cliniques chez l’humain dans les deux procha",
-      "url": "https://www.sciencesetavenir.fr/sante/alzheimer-un-medicament-intranasal-a-base-d-arn-pour-reparer-la-memoire_196599?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/27/cover-r4x3w1200-6b09b84545089-afp-20251001-f0459304-v1-highres-senseofsmellconceptualillustration.jpg",
-      "date": "2026-11-30T07:00:00+00:00",
-      "date_formatted": "30 November 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Avec le recul de la vaccination, des maladies oubliées font un inquiétant retour",
-      "desc": "La pandémie de Covid-19 a porté un coup aux programmes de vaccination. Depuis, les retards s'accumulent et les financements diminuent. De la rougeole à la poliomyélite en passant par la diphtérie, plusieurs maladies infectieuses profitent de ces failles pour regagner du terrain. Les scientifiques s'",
-      "url": "https://www.sciencesetavenir.fr/sante/vaccination-l-inquietant-retour-des-maladies-oubliees_196281?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6aff08195f2ca-ar-1790897-tf-70236071-1-notext-jpg.jpg",
-      "date": "2026-11-28T09:00:00+00:00",
-      "date_formatted": "28 November 2026",
       "source": "Sciences & Avenir",
       "type": "science"
     },
