@@ -1,25 +1,95 @@
 {
-  "generated_at": "2026-12-15T17:19:48.724311+00:00",
-  "count": 56,
+  "generated_at": "2026-12-16T08:12:04.070432+00:00",
+  "count": 61,
   "articles": [
     {
-      "title": "Vieillissement de la population française : «Le solde migratoire est devenu le seul moteur de la croissance démographique»",
-      "desc": "La coordinatrice du rapport annuel de l’Ined sur la démographie française entre 1945 et 2025, Magali Barbieri, décrypte ses grandes tendances.",
-      "url": "https://www.liberation.fr/societe/vieillissement-de-la-population-francaise-le-solde-migratoire-est-devenu-le-seul-moteur-de-la-croissance-demographique-20261215_CGVUYEMPVNHGPI6QST2PS4L3HU/",
+      "title": "L’alimentation bio au cours de la période de diversification du nourrisson réduirait le risque d’obésité infantile",
+      "desc": "Une étude menée sur une large cohorte d’enfants français montre un lien entre la part d’alimentation bio consommée par les bébés entre 3 et 10 mois et la réduction de l’indice de masse corporelle jusqu’à l’âge de 10 ans.",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/16/l-alimentation-bio-au-cours-de-la-periode-de-diversification-du-nourrisson-reduirait-le-risque-d-obesite-infantile_6822157_1650684.html",
+      "image": "https://img.lemde.fr/2026/12/15/500/0/6000/3000/644/322/60/0/31caddc_upload-1-9jnesdysdfpt-afp-20230708-33n84pz-v1-highres-franceagriculturefoodorganicconsumption.jpg",
+      "date": "2026-12-16T08:30:03+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Papillomavirus : \"On est un très mauvais élève dans le pays de Pasteur\", regrette le président d'Unicancer, qui plaide pour une vaccination obligatoire",
+      "desc": "Selon Jean-Yves Blay, invité de franceinfo mercredi, la vaccination ne progresse pas assez en France, alors qu'environ 7 000 nouveaux cas de cancers liés au papillomavirus sont recensés chaque année.",
+      "url": "https://www.franceinfo.fr/sante/papillomavirus-on-est-un-tres-mauvais-eleve-dans-le-pays-de-pasteur-regrette-le-president-d-unicancer-qui-plaide-pour-une-vaccination-obligatoire_8331453.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/E4w939k0HIW2Hae1mRrBvvaW6aQ/0x592:6000x3967/432x243/filters:format(jpg)/2026/12/16/6b2239ee3cfa0553241744.jpg",
+      "date": "2026-12-16T08:17:32+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Guerre en Ukraine : sept morts à Kyiv, les émissaires de Trump au Bélarus pour un échange de prisonniers",
+      "desc": "Des frappes russes ont également fait 12 blessés dans la capitale ukrainienne mardi 15 décembre au soir. Steve Witkoff et Jared Kushner se rendent dans la région ce mercredi pour soutenir la libération de 3 400 détenus des deux camps.",
+      "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-sept-morts-a-kyiv-les-emissaires-de-trump-au-belarus-pour-un-echange-de-prisonniers-20261216_HL2QKISSCZAFHF6J5KC3H7CZDY/",
       "image": null,
-      "date": "2026-12-15T16:14:43+00:00",
-      "date_formatted": "15 December 2026",
+      "date": "2026-12-16T07:06:27+00:00",
+      "date_formatted": "16 December 2026",
       "source": "Libération",
       "type": "presse"
     },
     {
-      "title": "Haïti : près de 300 morts en neuf jours dans une opération des autorités contre les gangs, rapporte l’ONU",
-      "desc": "La police locale et des soldats salvadoriens ont mené une offensive à Carrefour, ville contrôlée par les groupes armés. Les Nations unies demandent ce mardi 15 décembre l’ouverture d’une enquête sur de possibles violations des droits de l’homme.",
-      "url": "https://www.liberation.fr/international/amerique/haiti-pres-de-300-morts-en-neuf-jours-dans-une-operation-des-autorites-contre-les-gangs-rapporte-lonu-20261215_OWO7S5CJOZFSVJW7UI7YCCZW4I/",
+      "title": "\"Trempe tes lèvres dans le champagne !\" : avant les fêtes, une étude alerte de nouveau sur les risques de laisser les enfants goûter de l'alcool",
+      "desc": "Laisser son enfant goûter de l'alcool pendant les fêtes n'est pas sans risque. Selon une étude américaine, cette pratique favoriserait une consommation d'alcool non autorisée par les parents au cours des années suivantes. Un spécialiste appelle à davantage de prévention dès le plus jeune âge.",
+      "url": "https://www.franceinfo.fr/sante/drogue-addictions/trempe-tes-levres-dans-le-champagne-avant-les-fetes-une-etude-alerte-de-nouveau-sur-les-risques-de-laisser-les-enfants-gouter-de-l-alcool_8330064.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/p87rx99qYPBqGeWS-qhiHWGoo0w/0x242:4647x2855/432x243/filters:format(jpg)/2026/12/15/6b2140b572a24135645087.jpg",
+      "date": "2026-12-16T06:04:18+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Victoire de l’AfD de Siegmund et mort de Kolinka, un sordide chassé-croisé, par Michaël Fœssel",
+      "desc": "L’année zéro a commencé le jour de l’élection du premier politicien d’extrême droite en Allemagne depuis 1945. Un parti qui gouverne entre hommes blancs et qui veut réduire au silence les vieilles femmes juives qui réveillent les mémoires, pointe le philosophe chroniqueur de «Libération».",
+      "url": "https://www.liberation.fr/idees-et-debats/opinions/victoire-de-lafd-de-siegmund-et-mort-de-kolinka-un-sordide-chasse-croise-par-michael-foessel-20261216_5QVPWRE3EBGWDICWYVQSALERUE/",
       "image": null,
-      "date": "2026-12-15T14:55:46+00:00",
-      "date_formatted": "15 December 2026",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_formatted": "16 December 2026",
       "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Parkinson : cette découverte dans le cerveau pourrait expliquer certains symptômes méconnus et invalidants de la maladie",
+      "desc": "Les tremblements et la rigidité musculaire ne sont que la partie visible de la maladie de Parkinson. Anxiété, dépression, troubles de la mémoire… peuvent aussi apparaître, parfois des années avant que la maladie se déclare. Des chercheurs ont mis en évidence, dans le cerveau, des anomalies...",
+      "url": "https://www.futura-sciences.com/sante/actualites/parkinson-parkinson-cette-decouverte-cerveau-pourrait-expliquer-certains-symptomes-meconnus-invalidants-maladie-140196/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/2/f/d/2fd9c1d17b_50264843_symptome-parkinson.jpg",
+      "date": "2026-12-16T05:28:37+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Papillomavirus humains : l’Académie de médecine plaide pour la vaccination obligatoire chez les jeunes de 11 à 14 ans",
+      "desc": "L’institution estime que la seule recommandation du vaccin « revient à laisser la protection contre les cancers liés aux papillomavirus humains dépendre du lieu de vie et du milieu social ». Elle rappelle qu’à ce jour, « seulement 55 % des jeunes de 15 ans sont vaccinés », loin de l’objectif nationa",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/16/papillomavirus-humains-l-academie-de-medecine-plaide-pour-la-vaccination-obligatoire-chez-les-jeunes-de-11-a-14-ans_6821995_1651302.html",
+      "image": "https://img.lemde.fr/2026/12/16/0/0/8256/4128/644/322/60/0/a8abc02_upload-1-yfrl37ekr5dj-afp-20231009-33xn334-v1-highres-francehealthvaccinationhpvpapillomaviruseducati.jpg",
+      "date": "2026-12-16T02:22:37+00:00",
+      "date_formatted": "16 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "\"C'est un traitement qu'on peut qualifier de vital\" : des patients désemparés face au déremboursement d'un médicament contre le cancer du sein",
+      "desc": "Le Zoladex, un médicament utilisé pour traiter certains cancers du sein et de la prostate, n'est plus remboursé par l'Assurance maladie depuis mardi 15 décembre. Une pétition contre son déremboursement a déjà récolté 28 000 signatures.",
+      "url": "https://www.franceinfo.fr/sante/c-est-un-traitement-qu-on-peut-qualifier-de-vital-des-patients-desempares-face-au-deremboursement-d-un-medicament-contre-le-cancer-du-sein_8330907.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/s4sAv0Ukvjy1flQRbu1vIUkYdd8/0x0:1475x830/432x243/filters:format(jpg)/2026/12/15/6b21ad888eff1705643182.jpg",
+      "date": "2026-12-15T22:18:39+00:00",
+      "date_formatted": "15 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Papillomavirus : L’Académie de médecine réclame de rendre la vaccination obligatoire",
+      "desc": "L’Académie nationale de médecine réclame ce mardi la vaccination obligatoire contre les papillomavirus pour les filles et les garçons de 11 à 14 ans. En France, seuls 55 % des jeunes de 15 ans sont vaccinés",
+      "url": "https://www.20minutes.fr/sante/4270326-20261215-papillomavirus-academie-medecine-reclame-rendre-vaccination-obligatoire?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/o856TsscQ_6-jGcoLLUtgyk/1200x768_consultation-d-un-enfant-de-14-ans-chez-le-medecin-generaliste-vaccination",
+      "date": "2026-12-15T20:38:14+00:00",
+      "date_formatted": "15 December 2026",
+      "source": "20 Minutes Santé",
       "type": "presse"
     },
     {
@@ -181,16 +251,6 @@
       "date_formatted": "14 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Guérir la drépanocytose avant la naissance, le pari ambitieux d'une équipe de chercheurs",
-      "desc": "Un projet scientifique vise à traiter la drépanocytose, la maladie génétique la plus fréquente en France, grâce à une thérapie génique administrée directement au fœtus, dans le ventre de sa mère.",
-      "url": "https://www.franceinfo.fr/sante/guerir-la-drepanocytose-avant-la-naissance-le-pari-ambitieux-d-une-equipe-de-chercheurs_8326686.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/arf9rAN42Z9wGnAv3eP0pijJLxw/0x0:4624x2601/432x243/filters:format(jpg)/2026/12/12/6b1d5f418bb1d268773633.jpg",
-      "date": "2026-12-13T14:30:01+00:00",
-      "date_formatted": "13 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "Pendant près de 20 ans, elle a été soignée pour une sclérose en plaques… une maladie qu'elle n'a jamais eue",
@@ -370,16 +430,6 @@
       "date": "2026-12-08T13:27:00+00:00",
       "date_formatted": "8 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Alzheimer : un risque accru de 53 % chez les diabétiques de type 2, ce que révèle l’analyse de 40 études",
-      "desc": "Une revue d’études menées dans le monde entier nous en dit plus sur le lien entre la maladie d’Alzheimer et le diabète de type 2. Elle est la première à établir la fréquence d’apparition de nouveaux cas de ce type démence chez les personnes atteintes de diabète de type 2, chaque année.",
-      "url": "https://www.futura-sciences.com/sante/actualites/diabete-type-2-alzheimer-risque-accru-53-chez-diabetiques-type-2-ce-revele-analyse-40-etudes-139958/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/6/d/9/6d9ced1635_50264401_controle-glycemie-doigt.jpg",
-      "date": "2026-12-08T05:27:20+00:00",
-      "date_formatted": "8 December 2026",
-      "source": "Futura Santé",
       "type": "science"
     },
     {
