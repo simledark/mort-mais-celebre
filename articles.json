@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-17T11:59:38.570247+00:00",
-  "count": 50,
+  "generated_at": "2026-12-17T17:41:38.434528+00:00",
+  "count": 67,
   "articles": [
+    {
+      "title": "L’iboga, la drogue gabonaise qui intéresse la recherche mondiale",
+      "desc": "Les racines de ce petit arbuste d’Afrique centrale, hallucinogènes à forte dose, sont consommées depuis des siècles au Gabon. La molécule intéresse la recherche dans la lutte contre la dépendance, au point que les Etats-Unis ont annoncé plusieurs financements en 2026, poussant le Gabon à interdire l",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/17/l-iboga-la-drogue-gabonaise-qui-interesse-la-recherche-mondiale_6822601_3212.html",
+      "image": "https://img.lemde.fr/2026/12/15/584/0/7008/3504/644/322/60/0/731fdf2_upload-1-opqr4cehvtsn-afp-20250505-37xw64v-v1-highres-gabonhealthpharmaceuticalritual.jpg",
+      "date": "2026-12-17T18:30:09+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Démence : un taux d'hémoglobine trop bas, mais aussi trop haut, associé à un risque accru chez 316 000 adultes",
+      "desc": "Un taux d'hémoglobine trop bas ou trop élevé dans le sang pourrait signaler un risque accru de démence. C'est ce que révèle une étude coréenne portant sur plus de 316 000 adultes, suivis pendant 15 ans. Un simple bilan sanguin pourrait donc en dire long sur la santé du cerveau.",
+      "url": "https://www.futura-sciences.com/sante/actualites/demence-demence-taux-hemoglobine-trop-bas-mais-aussi-trop-haut-associe-risque-accru-chez-316-000-adultes-k8p9-140212/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/2/4/5/245f6f6386_50264813_hemoglobine-sang-demence.jpg",
+      "date": "2026-12-17T18:00:00+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Hommage à Ginette Kolinka, mort de Serge Moati, échec de Trump au Congrès… L’actu de ce jeudi 17 décembre",
+      "desc": "La rédaction de «Libération» récapitule les principales actualités de la journée du jeudi 17 décembre re",
+      "url": "https://www.liberation.fr/international/europe/hommage-a-ginette-kolinka-mort-de-serge-moati-echec-de-trump-au-congres-lactu-de-ce-jeudi-17-decembre-20261217_32BZKCOIGFAJRE5O6VH4NI5GZU/",
+      "image": null,
+      "date": "2026-12-17T17:36:34+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "\"13h15 le samedi\". Une maison partagée",
+      "desc": "Dans le Vaucluse, \"13h15 le samedi\" a visité une colocation pas comme les autres, où la moyenne d'âge tourne autour de 90 ans. Un projet imaginé par Chloé Richard pour que vieillesse rime avec autonomie, amitié, activités et joie de vivre.",
+      "url": "https://www.franceinfo.fr/replay-magazine/france-2/13h15/13h15-le-samedi-une-maison-partagee_8322732.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/KPY9s1TPGhp2Sy4KpM1_ps8IJqk/0x0:1920x1080/432x243/filters:format(jpg)/2026/06/05/6a2291ab345e6572589060.png",
+      "date": "2026-12-17T17:32:06+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Serge Moati, documentariste et journaliste, est mort à 80 ans des suites d’un infarctus",
+      "desc": "Né à Tunis, l’homme de télévision et écrivain, un temps conseiller de François Mitterrand, était surtout connu pour son émission de débats «Ripostes» sur France 5 entre 1999 et 2009. Sa famille a annoncé sa disparition ce jeudi 17 décembre.",
+      "url": "https://www.liberation.fr/economie/medias/le-documentariste-et-journaliste-serge-moati-est-mort-a-80-ans-20261217_ESTYN46E2FEL5MHXPURQ23I6NE/",
+      "image": null,
+      "date": "2026-12-17T17:29:56+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Pérou : au moins 13 morts lors d’une coulée de boue dans les Andes",
+      "desc": "Le dernier bilan fait également état de 10 blessés et 4 disparus. En parallèle, 23 maisons ont été détruites et 54 autres endommagées.",
+      "url": "https://www.liberation.fr/international/amerique/perou-au-moins-13-morts-lors-dune-coulee-de-boue-dans-les-andes-20261217_HVRMGTYNJRH7ZADRKQE7D3KGUE/",
+      "image": null,
+      "date": "2026-12-17T17:01:25+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "«Ça paraît insensé» : après la découverte d’une femme dans une benne à ordures, ses proches réfutent la piste de l’accident",
+      "desc": "Sandra Rowies, originaire de Belgique, a été retrouvée à 1 000 kilomètres de son domicile, le 2 décembre, dans un camion-poubelle du Var. Si, selon l’autopsie, sa mort résulte «d’un mécanisme de compression», sa famille envisage l’intervention d’un tiers.",
+      "url": "https://www.liberation.fr/societe/police-justice/ca-parait-insense-apres-la-decouverte-dune-femme-dans-une-benne-a-ordures-ses-proches-refutent-la-piste-de-laccident-20261217_IEJ6BQ3GMVGMHDDHZXPVI57E5Q/",
+      "image": null,
+      "date": "2026-12-17T16:40:27+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Affaire Epstein : les députés américains votent pour contourner le veto de Trump, au tour du Sénat",
+      "desc": "Le président américain a mis son veto mercredi 16 décembre à un texte adopté par le Congrès début décembre qui appelait à rendre publics davantage de documents liés au scandale visant le pédocriminel mort en prison en 2019 et son réseau.",
+      "url": "https://www.liberation.fr/international/amerique/affaire-epstein-donald-trump-bloque-in-extremis-une-loi-pour-plus-de-transparence-20261217_VJN5XAKQMRAV3IWCD2XGUUPXWA/",
+      "image": null,
+      "date": "2026-12-17T16:32:21+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Mort du peintre et scénographe Roberto Platé : sa dernière échappée",
+      "desc": "Le discret mais prolifique artiste, exilé en France après avoir fui la dictature argentine, est mort mardi 16 décembre.",
+      "url": "https://www.liberation.fr/culture/arts/mort-du-peintre-et-scenographe-roberto-plate-sa-derniere-echappee-20261217_QJ2KJLFYRZBEPDG4VGI3LBQ3R4/",
+      "image": null,
+      "date": "2026-12-17T16:05:58+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "En Afrique, des chauves-souris sont prélevées pour des collections scientifiques : des années plus tard, une IA y débusque 16 coronavirus différents",
+      "desc": "En passant au crible des milliers d’échantillons de chauves-souris grâce à l’intelligence artificielle, des chercheurs ont découvert 16 coronavirus, dont un proche du SARS-CoV-2, prélevé en Afrique plusieurs mois avant l’émergence du Covid-19. Une découverte qui pourrait bien changer la manière...",
+      "url": "https://www.futura-sciences.com/sante/actualites/coronavirus-afrique-chauves-souris-sont-prelevees-collections-scientifiques-annees-plus-tard-ia-y-debusque-16-coronavirus-differents-140236/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/2/8/1/281c048aef_50264847_chauve-souris-coronavirus.jpg",
+      "date": "2026-12-17T13:33:39+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Les parents de Morgane, décédée malgré un appel au Samu, lancent une pétition pour réformer le 15",
+      "desc": "Les parents de Morgane, morte d’une embolie pulmonaire malgré un appel au Samu, ont lancé mercredi une pétition pour réformer le 15",
+      "url": "https://www.20minutes.fr/societe/4270698-20261217-parents-morgane-decedee-malgre-appel-samu-lancent-petition-reformer-15?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/73N3DxNESZ2qTEuF0tIXGyk/1200x768_illustration-ambulance-medicale-d-urgence-du-samu-le-1er-octobre-2024-paris-hubert-thomas-illustration-samu-1-credit-thomas-hubert-sipa-2410011958",
+      "date": "2026-12-17T12:22:36+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
     {
       "title": "REPORTAGE. \"On ne peut qu'être inquiet\" : les hôpitaux, déjà sous tension, s'apprêtent à faire face à une triple épidémie",
       "desc": "Grippe, Covid, bronchiolite… Ces virus circulent activement en France à l'approche des fêtes, une situation qui inquiète les professionnels de santé. Au CHU de Rangueil, à Toulouse, les syndicats alertent sur l'état de fatigue des soignants.",
@@ -63,7 +173,7 @@
       "type": "presse"
     },
     {
-      "title": "Avec l’épidémie de grippe, de Covid ou de bronchiolite durant les fêtes, l’hôpital se prépare à tous les scénarios",
+      "title": "Avec les épidémies de grippe, de Covid-19 ou de bronchiolite durant les fêtes, l’hôpital se prépare à tous les scénarios",
       "desc": "L’épidémie de grippe touche désormais la quasi-totalité du territoire. Les acteurs de la santé espèrent éviter la « concomitance » de la circulation des virus entraînant une saturation des structures hospitalières.",
       "url": "https://www.lemonde.fr/societe/article/2026/12/16/avec-l-epidemie-de-grippe-de-covid-ou-de-bronchiolite-durant-les-fetes-l-hopital-se-prepare-a-tous-les-scenarios_6822263_3224.html",
       "image": "https://img.lemde.fr/2026/12/15/554/0/6000/3000/644/322/60/0/a37c9ea_ftp-1-emxbtihclvlm-afp-e2l927g.jpg",
@@ -203,16 +313,6 @@
       "type": "presse"
     },
     {
-      "title": "\"C'est un traitement qu'on peut qualifier de vital\" : des patients désemparés face au déremboursement d'un médicament contre le cancer du sein",
-      "desc": "Le Zoladex, un médicament utilisé pour traiter certains cancers du sein et de la prostate, n'est plus remboursé par l'Assurance maladie depuis mardi 15 décembre. Une pétition contre son déremboursement a déjà récolté 28 000 signatures.",
-      "url": "https://www.franceinfo.fr/sante/c-est-un-traitement-qu-on-peut-qualifier-de-vital-des-patients-desempares-face-au-deremboursement-d-un-medicament-contre-le-cancer-du-sein_8330907.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/s4sAv0Ukvjy1flQRbu1vIUkYdd8/0x0:1475x830/432x243/filters:format(jpg)/2026/12/15/6b21ad888eff1705643182.jpg",
-      "date": "2026-12-15T22:18:39+00:00",
-      "date_formatted": "15 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Papillomavirus : L’Académie de médecine réclame de rendre la vaccination obligatoire",
       "desc": "L’Académie nationale de médecine réclame ce mardi la vaccination obligatoire contre les papillomavirus pour les filles et les garçons de 11 à 14 ans. En France, seuls 55 % des jeunes de 15 ans sont vaccinés",
       "url": "https://www.20minutes.fr/sante/4270326-20261215-papillomavirus-academie-medecine-reclame-rendre-vaccination-obligatoire?at_medium=display&at_campaign=149",
@@ -220,16 +320,6 @@
       "date": "2026-12-15T20:38:14+00:00",
       "date_formatted": "15 December 2026",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Le gouvernement prévoit cinq millions d'euros supplémentaires dans le budget 2027 pour la recherche sur les cancers les plus mortels",
-      "desc": "\"C'est une première pièce dans la machine\", se réjouit Pauline Crucis-Mouline, ambassadrice de l'Institut du cerveau, mardi auprès de France Inter.",
-      "url": "https://www.franceinfo.fr/sante/cancer/le-gouvernement-prevoit-cinq-millions-d-euros-supplementaires-dans-le-budget-2027-pour-la-recherche-sur-les-cancers-les-plus-mortels_8330313.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/DdXwjzGxY73bBpOpV8KQln1ENlk/0x369:3543x2362/432x243/filters:format(jpg)/2026/12/15/6b21424020345347048445.jpg",
-      "date": "2026-12-15T14:41:20+00:00",
-      "date_formatted": "15 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -363,14 +453,14 @@
       "type": "presse"
     },
     {
-      "title": "Dordogne : Face à la circulation des virus respiratoires, l’hôpital de Périgueux rétablit le port obligatoire du masque",
-      "desc": "La multiplication des infections respiratoires ces dernières semaines a conduit le centre hospitalier de Périgueux à renforcer ses mesures sanitaires. Selon « Ici.fr », le personnel, les visiteurs et les patients sont concernés par cette décision",
-      "url": "https://www.20minutes.fr/sante/4269416-20261211-dordogne-face-circulation-virus-respiratoires-hopital-perigueux-retablit-port-obligatoire-masque?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/xYrT7YptRTyK3FoYM4WN5Sk/1200x768_la-grippe-ici-le-masque-sereingue-et-stethoscope-le-mans-sarthe-france-10-janvier-2025-07gilemichel-gile-151-credit-gile-michel-sipa-2501101734",
-      "date": "2026-12-11T11:21:50+00:00",
+      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
+      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
+      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
+      "image": null,
+      "date": "2026-12-11T10:08:30+00:00",
       "date_formatted": "11 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
+      "source": "Inserm",
+      "type": "science"
     },
     {
       "title": "Leucémie : chez deux malades sur trois, la maladie avait commencé avant leur 20 ans, soit plus de 50 ans avant leur diagnostic",
@@ -433,16 +523,6 @@
       "type": "science"
     },
     {
-      "title": "Dans les années 1990, l’Inde utilise un médicament pour soigner son bétail : ses vautours disparaissent et la mortalité humaine augmente",
-      "desc": "Dans les années 1990, un simple antidouleur vétérinaire a décimé les vautours indiens. Selon deux économistes, l’effondrement de ces charognards aurait indirectement entraîné plus de 100 000 décès humains par an au début des années 2000.",
-      "url": "https://www.futura-sciences.com/sante/actualites/medicaments-annees-1990-inde-utilise-medicament-soigner-son-betail-vautours-disparaissent-mortalite-humaine-augmente-139951/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/7/a/3/7a3ccd7949_50264470_vautoursinde.jpg",
-      "date": "2026-12-09T05:23:55+00:00",
-      "date_formatted": "9 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
       "title": "RDC : l'escalade de la violence rend \"presque impossible\" la lutte contre Ebola",
       "desc": "Avec la recrudescence des affrontements en République démocratique du Congo, le contrôle de l'épidémie d'Ebola devient très difficile. A tel point que si le conflit ne cesse pas, contenir le virus deviendra vite \"impossible\" alerte l'OMS",
       "url": "https://www.sciencesetavenir.fr/sante/rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola_196706?xtor=RSS-16",
@@ -453,6 +533,16 @@
       "type": "science"
     },
     {
+      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
+      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
+      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
+      "image": null,
+      "date": "2026-12-07T23:30:13+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
       "title": "Vieillissement : la mémoire décline de moins en moins vite",
       "desc": "Les générations plus tardives atteignent le troisième âge avec une meilleure mémoire, et celle-ci se dégrade plus lentement par la suite, repoussant le risque de démence.",
       "url": "https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684?xtor=RSS-16",
@@ -460,6 +550,16 @@
       "date": "2026-12-04T16:12:15+00:00",
       "date_formatted": "4 December 2026",
       "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
+      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
+      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
+      "image": null,
+      "date": "2026-12-04T13:43:53+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Inserm",
       "type": "science"
     },
     {
@@ -493,13 +593,83 @@
       "type": "science"
     },
     {
-      "title": "Les adultes sont plus inventifs qu'ils ne le pensent",
-      "desc": "La créativité ne déclinerait pas avec l’âge : les adultes seraient même plus inventifs que les enfants. Mais l’anxiété, le manque de confiance en soi et une pratique moins régulière freineraient leur élan créatif.",
-      "url": "https://www.sciencesetavenir.fr/sante/cerveau-et-psy/la-creativite-ne-decline-pas-avec-l-age-contrairement-aux-idees-recues_196260?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6aff0806d89ca-ar-1790701-tf-70235965-1-notext-jpg.jpg",
-      "date": "2026-11-30T10:42:40+00:00",
-      "date_formatted": "30 November 2026",
-      "source": "Sciences & Avenir",
+      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
+      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
+      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
+      "image": null,
+      "date": "2026-12-01T16:00:41+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
+      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
+      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
+      "image": null,
+      "date": "2026-11-25T23:30:19+00:00",
+      "date_formatted": "25 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
+      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
+      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
+      "image": null,
+      "date": "2026-11-24T05:00:51+00:00",
+      "date_formatted": "24 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
+      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
+      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
+      "image": null,
+      "date": "2026-11-18T15:23:56+00:00",
+      "date_formatted": "18 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
+      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
+      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
+      "image": null,
+      "date": "2026-10-23T10:21:34+00:00",
+      "date_formatted": "23 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Virus Shamonda : une première détection chez l’être humain",
+      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
+      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
+      "image": null,
+      "date": "2026-10-22T09:51:55+00:00",
+      "date_formatted": "22 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
+      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
+      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
+      "image": null,
+      "date": "2026-10-20T04:00:54+00:00",
+      "date_formatted": "20 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Soupçon de cas de peste : mode de transmission, traitements… que sait-on de cette maladie ?",
+      "desc": "Alors que le cas d’une laborantine russe qui serait décédée de la peste en Russie fait la Une de nombreux médias, que l’intérêt pour le mot-clé « peste » sur Google a été multiplié par plus de 10 en une semaine et qu’une partie de la sphère complotiste s’est emparée du sujet, Canal détox fait le poi",
+      "url": "https://presse.inserm.fr/canal-detox/soupcon-de-cas-de-peste-mode-de-transmission-traitements-que-sait-on-de-cette-maladie/",
+      "image": null,
+      "date": "2026-10-12T14:40:34+00:00",
+      "date_formatted": "12 October 2026",
+      "source": "Inserm",
       "type": "science"
     }
   ]
