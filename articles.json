@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-17T03:43:42.584907+00:00",
-  "count": 64,
+  "generated_at": "2026-12-17T11:59:38.570247+00:00",
+  "count": 50,
   "articles": [
+    {
+      "title": "REPORTAGE. \"On ne peut qu'être inquiet\" : les hôpitaux, déjà sous tension, s'apprêtent à faire face à une triple épidémie",
+      "desc": "Grippe, Covid, bronchiolite… Ces virus circulent activement en France à l'approche des fêtes, une situation qui inquiète les professionnels de santé. Au CHU de Rangueil, à Toulouse, les syndicats alertent sur l'état de fatigue des soignants.",
+      "url": "https://www.franceinfo.fr/sante/hopital/crise/reportage-on-ne-peut-qu-etre-inquiet-les-hopitaux-deja-sous-tension-s-appretent-a-faire-face-a-une-triple-epidemie_8333205.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/_t0ougpnLwQKHb606YIdMQnmgdI/0x581:5652x3761/432x243/filters:format(jpg)/2026/12/17/6b23b06cafa90194056257.jpg",
+      "date": "2026-12-17T11:49:44+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "« Pour vacciner contre les papillomavirus, il faut des soignants au collège toute l’année ! »",
+      "desc": "Afin d’atteindre l’objectif de 80 % de couverture vaccinale fixé pour 2030 contre les HPV, responsables de plus de 7 000 cas de cancer en France chaque année, il est nécessaire de refonder la santé scolaire, appelle, dans une tribune au « Monde », l’hématologiste David Smadja.",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/17/pour-vacciner-contre-les-papillomavirus-il-faut-des-soignants-au-college-toute-l-annee_6822528_1650684.html",
+      "image": "https://img.lemde.fr/2023/03/29/359/0/4253/2126/644/322/60/0/2d85c17_1680106845701-le-monde-tribune-def-01.jpg",
+      "date": "2026-12-17T11:30:07+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Grippe : \"Pour les plus de 65 ans, on est à moins de 1 sur 2 vaccinés\", alerte la ministre de la Santé",
+      "desc": "Malgré une \"augmentation de 5% de la vaccination par rapport à l'année dernière, on reste dans des chiffres trop bas\", déplore Stéphanie Rist, invitée des \"4 Vérités\" ce jeudi 17 décembre. \"On risque d'avoir une tension dans les services d'urgence plus importante\", ajoute la ministre, en raison du c",
+      "url": "https://www.franceinfo.fr/politique/grippe-pour-les-plus-de-65-ans-on-est-a-moins-de-1-sur-2-vaccines-alerte-la-ministre-de-la-sante_8333097.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/faFy41FWoCBjjyGc2dEesTCMPBI/14x0:1267x705/432x243/filters:format(jpg)/2026/12/17/6b2396306a431640135689.jpg",
+      "date": "2026-12-17T08:58:57+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Lombalgie : les femmes confrontées à un fardeau d’invalidité plus important, les chiffres sont alarmants",
+      "desc": "Une équipe internationale de chercheurs a évalué la charge mondiale des lombalgies dans 204 pays et territoires entre 1990 et 2023. Leurs travaux montrent une différence importante entre les femmes et les hommes, tant au niveau du nombre de personnes vivant avec cette pathologie, que de...",
+      "url": "https://www.futura-sciences.com/sante/actualites/mal-dos-lombalgie-femmes-confrontees-fardeau-invalidite-plus-important-chiffres-sont-alarmants-140246/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/6/b/d/6bdcd3fa88_50264892_femme-mal-dos.jpg",
+      "date": "2026-12-17T05:28:30+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
     {
       "title": "Le vaccin contre le papillomavirus bientôt obligatoire pour les 11-14 ans ?",
       "desc": "En France, les papillomavirus sont à l’origine de plus de 7 000 nouveaux cas de cancer chaque année. Pour mieux les prévenir, l’Académie nationale de médecine veut rendre le vaccin obligatoire pour les filles et les garçons de 11 à 14 ans, alors qu'aujourd'hui, il est simplement recommandé et propos",
@@ -43,21 +83,11 @@
       "type": "presse"
     },
     {
-      "title": "Grippe : le pic de l’épidémie attendu pour Noël",
-      "desc": "L’Ile-de-France, les Hauts-de-France, le Grand Est et la Bourgogne-Franche-Comté sont les principales régions concernées avec une forte progression du virus, selon les projections de l’Institut Pasteur et de Santé publique France.",
-      "url": "https://www.liberation.fr/societe/sante/grippe-le-pic-de-lepidemie-attendu-pour-noel-20261216_R7SZI4WEJZBG7IONJWV5COFISM/",
-      "image": null,
-      "date": "2026-12-16T18:37:51+00:00",
-      "date_formatted": "16 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
       "title": "Maladie des langes bleus : le mystère de la couche qui vire à l’indigo, résolu après six décennies",
       "desc": "Depuis plus de soixante ans, une maladie familiale intrigue les médecins. Chez les nourrissons atteints, les couches prennent une teinte bleutée, tandis que des dépôts de calcium s’accumulent dans leurs reins. Des chercheurs viennent d’en identifier la cause génétique.",
       "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/16/maladie-des-langes-bleus-le-mystere-de-la-couche-qui-vire-a-l-indigo-resolu-apres-six-decennies_6822245_6579630.html",
       "image": "https://img.lemde.fr/2026/12/16/69/0/847/423/644/322/60/0/4315b8a_upload-1-egjsgihljpld-maladie-des-langes-bleus.png",
-      "date": "2026-12-16T18:05:18+00:00",
+      "date": "2026-12-16T18:05:15+00:00",
       "date_formatted": "16 December 2026",
       "source": "Le Monde Science",
       "type": "science"
@@ -233,16 +263,6 @@
       "type": "presse"
     },
     {
-      "title": "Bactéries, polluants chimiques : la face cachée des salles de sport",
-      "desc": "Vous fréquentez une salle de sport pour vous dépenser et prendre soin de votre santé. Mais qu'en est-il de l'air que vous y respirez ? Phtalates, retardateurs de flamme, virus, bactéries… Une étude financée par l'Ademe révèle la présence de nombreux polluants dans les salles de sport.",
-      "url": "https://www.franceinfo.fr/sante/bacteries-polluants-chimiques-la-face-cachee-des-salles-de-sport_8328873.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/EPuADSROFsPsx_-wxwYkhYikkkA/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/14/6b1ff8cf70ec2439305450.jpg",
-      "date": "2026-12-14T20:00:02+00:00",
-      "date_formatted": "14 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "L’espérance de vie sans incapacité progresse en France mais ne dépasse pas 77 ans",
       "desc": "Combien d’années peut-on espérer vivre en bonne santé après 65 ans ? Une étude de la Drees publiée ce lundi révèle les chiffres de l’espérance de vie sans incapacité des Français",
       "url": "https://www.20minutes.fr/sante/4270061-20261214-esperance-vie-incapacite-progresse-france-depasse-77-ans?at_medium=display&at_campaign=149",
@@ -250,16 +270,6 @@
       "date": "2026-12-14T18:09:20+00:00",
       "date_formatted": "14 December 2026",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Jacqueline, 82 ans, reine du tir dans GTA VI",
-      "desc": "Révélée par une vidéo d'ICI devenue virale, Jacqueline, 82 ans, joue à GTA VI dans sa résidence seniors de Seine-et-Marne. Elle raconte à franceinfo comment le jeu a transformé son quotidien et l'accompagne dans son deuil... et lance un appel à ce que sa résidence soit désormais dotée d'une console ",
-      "url": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/jacqueline-82-ans-reine-du-tir-dans-gta-vi_8329077.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/CNU_P9VjkV7aTD7p90yFlKyXJHU/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/14/6b201637cea93581698074.jpg",
-      "date": "2026-12-14T18:00:02+00:00",
-      "date_formatted": "14 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -353,16 +363,6 @@
       "type": "presse"
     },
     {
-      "title": "« L’égalité d’accès au dépistage du cancer du sein ne doit pas se confondre avec l’uniformité »",
-      "desc": "Dans une tribune au « Monde », les professeurs Emmanuel Barranger et Nicolas Sellier plaident pour l’expérimentation d’unités mobiles de dépistage sans radiologue à bord. Alors que la participation au programme diminue, cela permettrait d’atteindre les femmes vivant loin des centres d’imagerie.",
-      "url": "https://www.lemonde.fr/sciences/article/2026/12/11/l-egalite-d-acces-au-depistage-du-cancer-du-sein-ne-doit-pas-se-confondre-avec-l-uniformite_6820694_1650684.html",
-      "image": "https://img.lemde.fr/2023/03/29/359/0/4253/2126/644/322/60/0/2d85c17_1680106845701-le-monde-tribune-def-01.jpg",
-      "date": "2026-12-11T11:30:28+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
       "title": "Dordogne : Face à la circulation des virus respiratoires, l’hôpital de Périgueux rétablit le port obligatoire du masque",
       "desc": "La multiplication des infections respiratoires ces dernières semaines a conduit le centre hospitalier de Périgueux à renforcer ses mesures sanitaires. Selon « Ici.fr », le personnel, les visiteurs et les patients sont concernés par cette décision",
       "url": "https://www.20minutes.fr/sante/4269416-20261211-dordogne-face-circulation-virus-respiratoires-hopital-perigueux-retablit-port-obligatoire-masque?at_medium=display&at_campaign=149",
@@ -371,26 +371,6 @@
       "date_formatted": "11 December 2026",
       "source": "20 Minutes Santé",
       "type": "presse"
-    },
-    {
-      "title": "En RDC, l’épidémie de maladie à virus Ebola dépasse les 13 000 cas confirmés",
-      "desc": "Depuis le début de la flambée récente, 6 495 morts sur 13 037 cas confirmés ont été recensés, avec un taux de létalité de près de 50 %, selon les autorités de santé congolaises. Le bilan réel de l’épidémie pourrait être bien supérieur.",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/11/en-rdc-l-epidemie-de-maladie-a-virus-ebola-depasse-les-13-000-cas-confirmes_6820684_3212.html",
-      "image": "https://img.lemde.fr/2026/11/25/480/0/5760/2880/644/322/60/0/75d02b2_ftp-1-d0b1gh5tsmvp-588344f597904c8792678d08ba6927dd-0-5a6bfcdc21784ac7a153166118527abc.jpg",
-      "date": "2026-12-11T10:33:26+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
-      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
-      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
-      "image": null,
-      "date": "2026-12-11T10:08:30+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "Inserm",
-      "type": "science"
     },
     {
       "title": "Leucémie : chez deux malades sur trois, la maladie avait commencé avant leur 20 ans, soit plus de 50 ans avant leur diagnostic",
@@ -463,16 +443,6 @@
       "type": "science"
     },
     {
-      "title": "Hypertension, diabète, maladies cardiovasculaires : deux études françaises pointent des substances présentes dans nos aliments",
-      "desc": "Sel, sucre, matières grasses… mais aussi acrylamide, hydrocarbures aromatiques polycycliques, PFAS, retardateurs de flamme bromés, colorants… Ces substances sont aussi présentes présentes dans de nombreux produits transformés, sans que leurs effets sur la santé soient bien connus. Que sait-on de...",
-      "url": "https://www.futura-sciences.com/sante/actualites/additif-alimentaire-hypertension-diabete-maladies-cardiovasculaires-deux-etudes-francaises-pointent-substances-presentes-nos-aliments-139985/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/c/1/9/c19562c40d_50264434_colorants-alimentaires-diabete-hypertension.jpg",
-      "date": "2026-12-08T14:03:18+00:00",
-      "date_formatted": "8 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
       "title": "RDC : l'escalade de la violence rend \"presque impossible\" la lutte contre Ebola",
       "desc": "Avec la recrudescence des affrontements en République démocratique du Congo, le contrôle de l'épidémie d'Ebola devient très difficile. A tel point que si le conflit ne cesse pas, contenir le virus deviendra vite \"impossible\" alerte l'OMS",
       "url": "https://www.sciencesetavenir.fr/sante/rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola_196706?xtor=RSS-16",
@@ -483,16 +453,6 @@
       "type": "science"
     },
     {
-      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
-      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
-      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
-      "image": null,
-      "date": "2026-12-07T23:30:13+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
       "title": "Vieillissement : la mémoire décline de moins en moins vite",
       "desc": "Les générations plus tardives atteignent le troisième âge avec une meilleure mémoire, et celle-ci se dégrade plus lentement par la suite, repoussant le risque de démence.",
       "url": "https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684?xtor=RSS-16",
@@ -500,16 +460,6 @@
       "date": "2026-12-04T16:12:15+00:00",
       "date_formatted": "4 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
-      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
-      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
-      "image": null,
-      "date": "2026-12-04T13:43:53+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Inserm",
       "type": "science"
     },
     {
@@ -543,16 +493,6 @@
       "type": "science"
     },
     {
-      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
-      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
-      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
-      "image": null,
-      "date": "2026-12-01T16:00:41+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
       "title": "Les adultes sont plus inventifs qu'ils ne le pensent",
       "desc": "La créativité ne déclinerait pas avec l’âge : les adultes seraient même plus inventifs que les enfants. Mais l’anxiété, le manque de confiance en soi et une pratique moins régulière freineraient leur élan créatif.",
       "url": "https://www.sciencesetavenir.fr/sante/cerveau-et-psy/la-creativite-ne-decline-pas-avec-l-age-contrairement-aux-idees-recues_196260?xtor=RSS-16",
@@ -560,86 +500,6 @@
       "date": "2026-11-30T10:42:40+00:00",
       "date_formatted": "30 November 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Ebola en RDC : deux vaccins expérimentaux sont testés",
-      "desc": "Deux vaccins expérimentaux vont être testés dans l'est de la RDC où se trouve l'épicentre de l'épidémie d'Ebola qui sévit depuis le mois de mai. En priorité, ces essais cibleront les cas contacts et les personnes à haut risque d'infection.",
-      "url": "https://www.sciencesetavenir.fr/sante/ebola-en-rdc-l-ouganda-teste-un-vaccin-moderna-le-gavi-achete-1-5-million-de-doses_196601?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/27/cover-r4x3w1200-6b09bc3c5f06b-8cd4523b6084e3a0e1f8ab4a2ddcf18554ebc17f-jpg.jpg",
-      "date": "2026-11-30T08:41:43+00:00",
-      "date_formatted": "30 November 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
-      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
-      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
-      "image": null,
-      "date": "2026-11-25T23:30:19+00:00",
-      "date_formatted": "25 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
-      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
-      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
-      "image": null,
-      "date": "2026-11-24T05:00:51+00:00",
-      "date_formatted": "24 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
-      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
-      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
-      "image": null,
-      "date": "2026-11-18T15:23:56+00:00",
-      "date_formatted": "18 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
-      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
-      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
-      "image": null,
-      "date": "2026-10-23T10:21:34+00:00",
-      "date_formatted": "23 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Virus Shamonda : une première détection chez l’être humain",
-      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
-      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
-      "image": null,
-      "date": "2026-10-22T09:51:55+00:00",
-      "date_formatted": "22 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
-      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
-      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
-      "image": null,
-      "date": "2026-10-20T04:00:54+00:00",
-      "date_formatted": "20 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Soupçon de cas de peste : mode de transmission, traitements… que sait-on de cette maladie ?",
-      "desc": "Alors que le cas d’une laborantine russe qui serait décédée de la peste en Russie fait la Une de nombreux médias, que l’intérêt pour le mot-clé « peste » sur Google a été multiplié par plus de 10 en une semaine et qu’une partie de la sphère complotiste s’est emparée du sujet, Canal détox fait le poi",
-      "url": "https://presse.inserm.fr/canal-detox/soupcon-de-cas-de-peste-mode-de-transmission-traitements-que-sait-on-de-cette-maladie/",
-      "image": null,
-      "date": "2026-10-12T14:40:34+00:00",
-      "date_formatted": "12 October 2026",
-      "source": "Inserm",
       "type": "science"
     }
   ]
