@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-17T17:41:38.434528+00:00",
-  "count": 67,
+  "generated_at": "2026-12-17T21:34:27.994176+00:00",
+  "count": 64,
   "articles": [
+    {
+      "title": "Affaire Epstein : le Congrès américain contourne le veto de Trump et lui inflige un camouflet cinglant",
+      "desc": "Donald Trump avait mis son veto mercredi 16 décembre à un texte adopté par les députés en décembre qui appelait à rendre publics des documents liés au scandale visant le pédocriminel mort en 2019 et son réseau. Le Congrès en a décidé autrement.",
+      "url": "https://www.liberation.fr/international/amerique/affaire-epstein-donald-trump-bloque-in-extremis-une-loi-pour-plus-de-transparence-20261217_VJN5XAKQMRAV3IWCD2XGUUPXWA/",
+      "image": null,
+      "date": "2026-12-17T20:39:50+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Mort du journaliste Serge Moati, fini de riposter",
+      "desc": "Documentariste, écrivain, figure de la télévision, le natif de Tunis était un observateur passionné et avisé de la politique, qu’il décortiqua longtemps dans son émission de débats, «Ripostes» sur France 5. Il est mort jeudi 17 décembre, à 80 ans.",
+      "url": "https://www.liberation.fr/economie/medias/le-documentariste-et-journaliste-serge-moati-est-mort-a-80-ans-20261217_ESTYN46E2FEL5MHXPURQ23I6NE/",
+      "image": null,
+      "date": "2026-12-17T18:54:44+00:00",
+      "date_formatted": "17 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
     {
       "title": "L’iboga, la drogue gabonaise qui intéresse la recherche mondiale",
       "desc": "Les racines de ce petit arbuste d’Afrique centrale, hallucinogènes à forte dose, sont consommées depuis des siècles au Gabon. La molécule intéresse la recherche dans la lutte contre la dépendance, au point que les Etats-Unis ont annoncé plusieurs financements en 2026, poussant le Gabon à interdire l",
@@ -23,11 +43,11 @@
       "type": "science"
     },
     {
-      "title": "Hommage à Ginette Kolinka, mort de Serge Moati, échec de Trump au Congrès… L’actu de ce jeudi 17 décembre",
-      "desc": "La rédaction de «Libération» récapitule les principales actualités de la journée du jeudi 17 décembre re",
-      "url": "https://www.liberation.fr/international/europe/hommage-a-ginette-kolinka-mort-de-serge-moati-echec-de-trump-au-congres-lactu-de-ce-jeudi-17-decembre-20261217_32BZKCOIGFAJRE5O6VH4NI5GZU/",
+      "title": "Autoflagellation de Pierre Palmade : à quoi bon ce spectacle malaisant ?",
+      "desc": "L’interview expiatoire de l’humoriste condamné pour avoir causé un grave accident de voiture en 2023, alors qu’il conduisait sous l’empire de substances, relève de l’exhibition mortifère, et on doute de son intérêt préventif.",
+      "url": "https://www.liberation.fr/idees-et-debats/autoflagellation-de-pierre-palmade-a-quoi-bon-ce-spectacle-malaisant-20261217_QQZQY3L3GNAYLKD7PGXQPZ2CJY/",
       "image": null,
-      "date": "2026-12-17T17:36:34+00:00",
+      "date": "2026-12-17T17:48:06+00:00",
       "date_formatted": "17 December 2026",
       "source": "Libération",
       "type": "presse"
@@ -40,56 +60,6 @@
       "date": "2026-12-17T17:32:06+00:00",
       "date_formatted": "17 December 2026",
       "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Serge Moati, documentariste et journaliste, est mort à 80 ans des suites d’un infarctus",
-      "desc": "Né à Tunis, l’homme de télévision et écrivain, un temps conseiller de François Mitterrand, était surtout connu pour son émission de débats «Ripostes» sur France 5 entre 1999 et 2009. Sa famille a annoncé sa disparition ce jeudi 17 décembre.",
-      "url": "https://www.liberation.fr/economie/medias/le-documentariste-et-journaliste-serge-moati-est-mort-a-80-ans-20261217_ESTYN46E2FEL5MHXPURQ23I6NE/",
-      "image": null,
-      "date": "2026-12-17T17:29:56+00:00",
-      "date_formatted": "17 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Pérou : au moins 13 morts lors d’une coulée de boue dans les Andes",
-      "desc": "Le dernier bilan fait également état de 10 blessés et 4 disparus. En parallèle, 23 maisons ont été détruites et 54 autres endommagées.",
-      "url": "https://www.liberation.fr/international/amerique/perou-au-moins-13-morts-lors-dune-coulee-de-boue-dans-les-andes-20261217_HVRMGTYNJRH7ZADRKQE7D3KGUE/",
-      "image": null,
-      "date": "2026-12-17T17:01:25+00:00",
-      "date_formatted": "17 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "«Ça paraît insensé» : après la découverte d’une femme dans une benne à ordures, ses proches réfutent la piste de l’accident",
-      "desc": "Sandra Rowies, originaire de Belgique, a été retrouvée à 1 000 kilomètres de son domicile, le 2 décembre, dans un camion-poubelle du Var. Si, selon l’autopsie, sa mort résulte «d’un mécanisme de compression», sa famille envisage l’intervention d’un tiers.",
-      "url": "https://www.liberation.fr/societe/police-justice/ca-parait-insense-apres-la-decouverte-dune-femme-dans-une-benne-a-ordures-ses-proches-refutent-la-piste-de-laccident-20261217_IEJ6BQ3GMVGMHDDHZXPVI57E5Q/",
-      "image": null,
-      "date": "2026-12-17T16:40:27+00:00",
-      "date_formatted": "17 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Affaire Epstein : les députés américains votent pour contourner le veto de Trump, au tour du Sénat",
-      "desc": "Le président américain a mis son veto mercredi 16 décembre à un texte adopté par le Congrès début décembre qui appelait à rendre publics davantage de documents liés au scandale visant le pédocriminel mort en prison en 2019 et son réseau.",
-      "url": "https://www.liberation.fr/international/amerique/affaire-epstein-donald-trump-bloque-in-extremis-une-loi-pour-plus-de-transparence-20261217_VJN5XAKQMRAV3IWCD2XGUUPXWA/",
-      "image": null,
-      "date": "2026-12-17T16:32:21+00:00",
-      "date_formatted": "17 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Mort du peintre et scénographe Roberto Platé : sa dernière échappée",
-      "desc": "Le discret mais prolifique artiste, exilé en France après avoir fui la dictature argentine, est mort mardi 16 décembre.",
-      "url": "https://www.liberation.fr/culture/arts/mort-du-peintre-et-scenographe-roberto-plate-sa-derniere-echappee-20261217_QJ2KJLFYRZBEPDG4VGI3LBQ3R4/",
-      "image": null,
-      "date": "2026-12-17T16:05:58+00:00",
-      "date_formatted": "17 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
