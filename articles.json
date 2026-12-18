@@ -1,36 +1,76 @@
 {
-  "generated_at": "2026-12-18T02:57:16.633806+00:00",
-  "count": 65,
+  "generated_at": "2026-12-18T11:42:11.167354+00:00",
+  "count": 54,
   "articles": [
     {
-      "title": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et offre jusqu’à 100 millions de dollars pour des chercheurs prêts à les tester",
-      "desc": "La start-up californienne a présenté, jeudi, 270 « conjectures », et prévoit d’attribuer aux chercheurs qui souhaitent les tester à une bourse de 120 000 dollars en numéraire, assortie de 100 000 dollars en crédits d’utilisation de son intelligence artificielle.",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
-      "image": "https://img.lemde.fr/2026/12/11/157/0/1887/943/644/322/60/0/5d1e3e7_ftp-1-oglx3ltjl5ft-2026-12-11t010829z-2089768716-rc21roajolew-rtrmadp-3-anthropic-safety.JPG",
-      "date": "2026-12-18T03:14:16+00:00",
+      "title": "TEMOIGNAGES. \"Une trentaine de personnes ces derniers jours\" : à Gaza, le froid et la pluie favorisent le développement des maladies respiratoires",
+      "desc": "Alors que 1,4 million de Palestiniens vivent sous des tentes dans la bande de Gaza, les conditions météorologiques favorisent la propagation des maladies. À l'hôpital de campagne d'Al-Mawasi, les médecins constatent une hausse des infections respiratoires.",
+      "url": "https://www.franceinfo.fr/monde/palestine/gaza/temoignages-une-trentaine-de-personnes-ces-derniers-jours-a-gaza-le-froid-et-la-pluie-favorisent-le-developpement-des-maladies-respiratoires_8334693.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/0HbpAKbUu5PsDf1KxD84ZVa45TU/0x302:5152x3200/432x243/filters:format(jpg)/2026/12/18/6b24f21b284b7412964886.jpg",
+      "date": "2026-12-18T09:54:37+00:00",
       "date_formatted": "18 December 2026",
-      "source": "Le Monde Science",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Cancer du sein : Des soutiens-gorge adaptés bientôt remboursés",
+      "desc": "Ces remboursements découlent de la loi de février 2025 visant à améliorer la prise en charge de soins et de dispositifs liés au cancer du sein. Ceux des crèmes hydratantes et de la dermopigmentation sont également attendus",
+      "url": "https://www.20minutes.fr/sante/4270869-20261218-cancer-sein-soutiens-gorge-adaptes-bientot-rembourses?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/mEZQWz4BSAC8pDWU3apINik/1200x768_illustration-mammographie-pour-le-depistage-precoce-du-cancer-du-sein-nouvelle-a-dition-de-l-evenement-octobre-rose-cette-campagne-de-sensibilisation-est-menee-chaque-annee-par-l-institut-national-du-cancer-avec-autorisation-bordeaux-france-03-10-2013-pouzet-1745-14-credit-serge-pouzet-sipa-1310031756",
+      "date": "2026-12-18T08:45:27+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Mort de William Sheller, chanteur en solitaire",
+      "desc": "Compositeur brillant, aussi à l’aise dans la variété populaire que dans l’héritage classique le plus sophistiqué, le musicien farouche, en quête perpétuelle, a tracé un sillon original dans la chanson française, culminant avec le dépouillement d’«Un homme heureux». Il est mort jeudi à 80 ans.",
+      "url": "https://www.liberation.fr/culture/musique/mort-de-william-sheller-chanteur-en-solitaire-20261218_EKQ44VT6NZB7DIMQZSGGX37DEE/",
+      "image": null,
+      "date": "2026-12-18T08:38:47+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Budget 2027 : «En augmentant l’enveloppe de la recherche sur les cancers de mauvais pronostics, le gouvernement a entendu notre appel»",
+      "desc": "Ambassadrice de l’Institut du cerveau, Pauline Crucis-Mouline a perdu son mari, emporté par une tumeur cérébrale. Elle se réjouit du supplément de 5 millions d’euros accordés à la recherche sur ces cancers particulièrement graves dans le budget 2027, qui doit être définitivement adopté ce vendredi 1",
+      "url": "https://www.liberation.fr/societe/sante/budget-2027-en-donnant-des-moyens-a-la-recherche-sur-les-cancers-de-mauvais-pronostics-le-gouvernement-a-entendu-notre-appel-20261218_J7AFQ7XJFVBXFCFTKFBQE43DMA/",
+      "image": null,
+      "date": "2026-12-18T08:27:57+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "« J’ai un peu lâché, mais pas complètement » : dans le Limousin, une ferme offre aux paysans épuisés une journée de répit",
+      "desc": "Au sud-est de Limoges, une agricultrice propose une journée de soins pour ses consœurs et confrères… Dans sa « ferme bien-être », des agriculteurs réapprennent à écouter ce corps, première victime d’un métier en souffrance, particulièrement touché par les suicides.",
+      "url": "https://www.lemonde.fr/m-perso/article/2026/12/18/j-ai-un-peu-lache-mais-pas-completement-dans-le-limousin-une-ferme-offre-aux-paysans-epuises-une-journee-de-repit_6822765_4497916.html",
+      "image": "https://img.lemde.fr/2026/12/07/1957/0/3857/1928/644/322/60/0/08c9e08_upload-1-ogjgzrgpyzf5-paulinegauer-lemonde-re-pitagriculteurs-49.jpg",
+      "date": "2026-12-18T06:00:10+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Le microbiote accélère-t-il le vieillissement cérébral ? Deux molécules intestinales seraient potentiellement impliquées dans Parkinson et Alzheimer",
+      "desc": "Des chercheurs de l’université Stanford ont identifié deux molécules produites par le microbiote intestinal dont le taux sanguin augmente avec l’âge. Elles pourraient affecter le fonctionnement de notre cerveau.",
+      "url": "https://www.futura-sciences.com/sante/actualites/microbiotes-microbiote-accelere-t-il-vieillissement-cerebral-deux-molecules-intestinales-seraient-potentiellement-impliquees-parkinson-alzheimer-140264/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/2/4/2/242e6365f0_50264958_lien-cerveaumicrobiote.jpg",
+      "date": "2026-12-18T05:28:45+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "Futura Santé",
       "type": "science"
     },
     {
-      "title": "Affaire Epstein : le Congrès américain contourne le veto de Trump et lui inflige un camouflet cinglant",
-      "desc": "Donald Trump avait mis son veto mercredi 16 décembre à un texte adopté par les députés en décembre qui appelait à rendre publics des documents liés au scandale visant le pédocriminel mort en 2019 et son réseau. Le Congrès en a décidé autrement.",
-      "url": "https://www.liberation.fr/international/amerique/affaire-epstein-donald-trump-bloque-in-extremis-une-loi-pour-plus-de-transparence-20261217_VJN5XAKQMRAV3IWCD2XGUUPXWA/",
-      "image": null,
-      "date": "2026-12-17T20:39:50+00:00",
-      "date_formatted": "17 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Mort du journaliste Serge Moati, fini de riposter",
-      "desc": "Documentariste, écrivain, figure de la télévision, le natif de Tunis était un observateur passionné et avisé de la politique, qu’il décortiqua longtemps dans son émission de débats, «Ripostes» sur France 5. Il est mort jeudi 17 décembre, à 80 ans.",
-      "url": "https://www.liberation.fr/economie/medias/le-documentariste-et-journaliste-serge-moati-est-mort-a-80-ans-20261217_ESTYN46E2FEL5MHXPURQ23I6NE/",
-      "image": null,
-      "date": "2026-12-17T18:54:44+00:00",
-      "date_formatted": "17 December 2026",
-      "source": "Libération",
-      "type": "presse"
+      "title": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des chercheurs à les tester",
+      "desc": "La start-up californienne a présenté, jeudi, 270 « conjectures », et prévoit d’attribuer aux chercheurs qui souhaitent les tester une bourse de 120 000 dollars en numéraire, assortie de 100 000 dollars en crédits d’utilisation de son intelligence artificielle.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
+      "image": "https://img.lemde.fr/2026/12/11/157/0/1887/943/644/322/60/0/5d1e3e7_ftp-1-oglx3ltjl5ft-2026-12-11t010829z-2089768716-rc21roajolew-rtrmadp-3-anthropic-safety.JPG",
+      "date": "2026-12-18T03:14:12+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
     },
     {
       "title": "L’iboga, la drogue gabonaise qui intéresse la recherche mondiale",
@@ -51,16 +91,6 @@
       "date_formatted": "17 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Autoflagellation de Pierre Palmade : à quoi bon ce spectacle malaisant ?",
-      "desc": "L’interview expiatoire de l’humoriste condamné pour avoir causé un grave accident de voiture en 2023, alors qu’il conduisait sous l’empire de substances, relève de l’exhibition mortifère, et on doute de son intérêt préventif.",
-      "url": "https://www.liberation.fr/idees-et-debats/autoflagellation-de-pierre-palmade-a-quoi-bon-ce-spectacle-malaisant-20261217_QQZQY3L3GNAYLKD7PGXQPZ2CJY/",
-      "image": null,
-      "date": "2026-12-17T17:48:06+00:00",
-      "date_formatted": "17 December 2026",
-      "source": "Libération",
-      "type": "presse"
     },
     {
       "title": "\"13h15 le samedi\". Une maison partagée",
@@ -263,16 +293,6 @@
       "type": "presse"
     },
     {
-      "title": "\"Trempe tes lèvres dans le champagne !\" : avant les fêtes, une étude alerte de nouveau sur les risques de laisser les enfants goûter de l'alcool",
-      "desc": "Laisser son enfant goûter de l'alcool pendant les fêtes n'est pas sans risque. Selon une étude américaine, cette pratique favoriserait une consommation d'alcool non autorisée par les parents au cours des années suivantes. Un spécialiste appelle à davantage de prévention dès le plus jeune âge.",
-      "url": "https://www.franceinfo.fr/sante/drogue-addictions/trempe-tes-levres-dans-le-champagne-avant-les-fetes-une-etude-alerte-de-nouveau-sur-les-risques-de-laisser-les-enfants-gouter-de-l-alcool_8330064.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/p87rx99qYPBqGeWS-qhiHWGoo0w/0x242:4647x2855/432x243/filters:format(jpg)/2026/12/15/6b2140b572a24135645087.jpg",
-      "date": "2026-12-16T06:04:18+00:00",
-      "date_formatted": "16 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Parkinson : cette découverte dans le cerveau pourrait expliquer certains symptômes méconnus et invalidants de la maladie",
       "desc": "Les tremblements et la rigidité musculaire ne sont que la partie visible de la maladie de Parkinson. Anxiété, dépression, troubles de la mémoire… peuvent aussi apparaître, parfois des années avant que la maladie se déclare. Des chercheurs ont mis en évidence, dans le cerveau, des anomalies...",
       "url": "https://www.futura-sciences.com/sante/actualites/parkinson-parkinson-cette-decouverte-cerveau-pourrait-expliquer-certains-symptomes-meconnus-invalidants-maladie-140196/#xtor%3DRSS-8",
@@ -423,26 +443,6 @@
       "type": "presse"
     },
     {
-      "title": "Le vapotage bientôt taxé dans toute l’Europe",
-      "desc": "Un accord pour harmoniser la fiscalité européenne a été trouvé, vendredi 11 décembre. La Commission européenne et les 27 Etats membres estiment qu’il faut utiliser l’arme fiscale pour réduire la consommation à presque zéro d’ici à 2040, dans le cadre d’un plan de lutte contre le cancer.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
-      "image": "https://img.lemde.fr/2026/12/11/788/0/9520/4760/644/322/60/0/3c87dcf_upload-1-5r3ao4fcgjqw-afp-20250302-36yx8mv-v1-highres-francelifestylecarnival.jpg",
-      "date": "2026-12-11T20:24:24+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
-      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
-      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
-      "image": null,
-      "date": "2026-12-11T10:08:30+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
       "title": "Leucémie : chez deux malades sur trois, la maladie avait commencé avant leur 20 ans, soit plus de 50 ans avant leur diagnostic",
       "desc": "Une première anomalie génétique dans le sang, des décennies avant tout symptôme. Dans deux tiers des cas, la leucémie myéloïde aiguë trouve son origine avant l'âge de 20 ans. Une étude publiée dans Nature en novembre 2026 rebat les cartes de ce que l'on croyait savoir sur ce cancer du sang...",
       "url": "https://www.futura-sciences.com/sante/actualites/cancer-sang-leucemie-chez-deux-malades-trois-maladie-avait-commence-avant-leur-20-ans-soit-plus-50-ans-avant-leur-diagnostic-k8p9-140032/#xtor%3DRSS-8",
@@ -493,16 +493,6 @@
       "type": "science"
     },
     {
-      "title": "Alzheimer : ce que nos muscles libèrent dans le sang quand nous faisons du sport ouvre une nouvelle piste thérapeutique",
-      "desc": "Et si les effets protecteurs de l’activité physique sur le cerveau pouvaient voyager d'un organisme à un autre ? Une expérience chez la souris a permis aux chercheurs de suivre cette piste dans le cadre de la maladie d’Alzheimer.",
-      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-alzheimer-ce-nos-muscles-liberent-sang-nous-faisons-sport-ouvre-nouvelle-piste-therapeutique-140020/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/b/a/d/bad84ad92e_50264530_entrainement-me-moire.jpg",
-      "date": "2026-12-10T05:28:55+00:00",
-      "date_formatted": "10 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
       "title": "RDC : l'escalade de la violence rend \"presque impossible\" la lutte contre Ebola",
       "desc": "Avec la recrudescence des affrontements en République démocratique du Congo, le contrôle de l'épidémie d'Ebola devient très difficile. A tel point que si le conflit ne cesse pas, contenir le virus deviendra vite \"impossible\" alerte l'OMS",
       "url": "https://www.sciencesetavenir.fr/sante/rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola_196706?xtor=RSS-16",
@@ -513,16 +503,6 @@
       "type": "science"
     },
     {
-      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
-      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
-      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
-      "image": null,
-      "date": "2026-12-07T23:30:13+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
       "title": "Vieillissement : la mémoire décline de moins en moins vite",
       "desc": "Les générations plus tardives atteignent le troisième âge avec une meilleure mémoire, et celle-ci se dégrade plus lentement par la suite, repoussant le risque de démence.",
       "url": "https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684?xtor=RSS-16",
@@ -530,16 +510,6 @@
       "date": "2026-12-04T16:12:15+00:00",
       "date_formatted": "4 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
-      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
-      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
-      "image": null,
-      "date": "2026-12-04T13:43:53+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Inserm",
       "type": "science"
     },
     {
@@ -570,86 +540,6 @@
       "date": "2026-12-03T11:20:54+00:00",
       "date_formatted": "3 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
-      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
-      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
-      "image": null,
-      "date": "2026-12-01T16:00:41+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
-      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
-      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
-      "image": null,
-      "date": "2026-11-25T23:30:19+00:00",
-      "date_formatted": "25 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
-      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
-      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
-      "image": null,
-      "date": "2026-11-24T05:00:51+00:00",
-      "date_formatted": "24 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
-      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
-      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
-      "image": null,
-      "date": "2026-11-18T15:23:56+00:00",
-      "date_formatted": "18 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
-      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
-      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
-      "image": null,
-      "date": "2026-10-23T10:21:34+00:00",
-      "date_formatted": "23 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Virus Shamonda : une première détection chez l’être humain",
-      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
-      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
-      "image": null,
-      "date": "2026-10-22T09:51:55+00:00",
-      "date_formatted": "22 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
-      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
-      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
-      "image": null,
-      "date": "2026-10-20T04:00:54+00:00",
-      "date_formatted": "20 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Soupçon de cas de peste : mode de transmission, traitements… que sait-on de cette maladie ?",
-      "desc": "Alors que le cas d’une laborantine russe qui serait décédée de la peste en Russie fait la Une de nombreux médias, que l’intérêt pour le mot-clé « peste » sur Google a été multiplié par plus de 10 en une semaine et qu’une partie de la sphère complotiste s’est emparée du sujet, Canal détox fait le poi",
-      "url": "https://presse.inserm.fr/canal-detox/soupcon-de-cas-de-peste-mode-de-transmission-traitements-que-sait-on-de-cette-maladie/",
-      "image": null,
-      "date": "2026-10-12T14:40:34+00:00",
-      "date_formatted": "12 October 2026",
-      "source": "Inserm",
       "type": "science"
     }
   ]
