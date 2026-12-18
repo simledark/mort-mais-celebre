@@ -1,7 +1,87 @@
 {
-  "generated_at": "2026-12-18T11:42:11.167354+00:00",
-  "count": 54,
+  "generated_at": "2026-12-18T16:59:46.083207+00:00",
+  "count": 65,
   "articles": [
+    {
+      "title": "Anaclet Wamba : une force tranquille de la boxe s’en va",
+      "desc": "L’ex-champion du monde des poids lourds-légers dans les années 90, Breton d’adoption né au Congo, n’a sans doute jamais eu la reconnaissance qu’il méritait. Il a été retrouvé mort jeudi 18 décembre à Saint-Brieuc où il vivait, selon «Ouest-France».",
+      "url": "https://www.liberation.fr/sports/anaclet-wamba-une-force-tranquille-de-la-boxe-sen-va-20261218_USJXYTNSFZBOHCUBZB2U4BP3B4/",
+      "image": null,
+      "date": "2026-12-18T16:49:25+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "«On en a marre de compter nos mortes» : au bois de Boulogne, un dernier hommage à Glinda, travailleuse du sexe transgenre tuée fin novembre",
+      "desc": "Jeudi 17 décembre, assos et professionnelles ont marché en mémoire de la prostituée retrouvée morte au bois de Boulogne. Elles dénoncent les conséquences de la loi de pénalisation des clients, derrière les augmentations des agressions mortelles.",
+      "url": "https://www.liberation.fr/societe/droits-des-femmes/on-en-a-marre-de-compter-nos-mortes-au-bois-de-boulogne-un-dernier-hommage-a-glinda-travailleuse-du-sexe-transgenre-tuee-fin-novembre-20261218_QXYYVXDW2VDCPLUZ5AOWR3CNPA/",
+      "image": null,
+      "date": "2026-12-18T16:46:48+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "L’artiste pop Malik Djoudi sur William Sheller : «Il fabriquait chaque chanson en orfèvre minutieux»",
+      "desc": "L’auteur-compositeur-interprète, qui avait participé à un disque hommage au chanteur, mort jeudi 17 décembre à 80 ans, revient sur son admiration pour les chansons de cet «artiste à part».",
+      "url": "https://www.liberation.fr/culture/musique/lartiste-pop-malik-djoudi-sur-william-sheller-il-fabriquait-chaque-chanson-en-orfevre-minutieux-20261218_76K7Y6EUWZFFZPXAYBM3W3DO74/",
+      "image": null,
+      "date": "2026-12-18T16:06:10+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Ces molécules du microbiote pourraient affecter notre vieillissement",
+      "desc": "Les microbes qui vivent dans nos intestins produisent des molécules qui ont un impact direct sur notre santé. Certaines pourraient même favoriser l’apparition de maladies liées à l’âge.",
+      "url": "https://www.sciencesetavenir.fr/sante/ces-molecules-du-microbiote-pourraient-affecter-notre-vieillissement_197015?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/18/cover-r4x3w1200-6b250e56b0cb3-afp-20240306-f0420970-v1-highres-gutmicrobiotaillustration.jpg",
+      "date": "2026-12-18T15:26:12+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Mounjaro : l’ANSM renforce les précautions pour les femmes en âge de procréer",
+      "desc": "L’Agence nationale de sécurité du médicament appelle à renforcer les précautions contraceptives chez les femmes prenant un traitement à base de tirzépatide, indiqué contre le diabète de type 2 et l’obésité.",
+      "url": "https://www.sciencesetavenir.fr/sante/obesite-diabete-des-grossesses-inattendues-signalees-chez-des-femmes-sous-traitement_197005?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/17/cover-r4x3w1200-6b24514fd6195-7cff76d46ac7e468151a12f00e2bae01e6d09486-jpg.jpg",
+      "date": "2026-12-18T15:09:36+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Justin Timberlake révèle avoir été agressé sexuellement à l’âge de 3 ans",
+      "desc": "Dans le troisième épisode de sa série documentaire diffusé le 17 décembre, le chanteur américain raconte avoir été abusé par un pasteur dans une garderie baptiste de Memphis.",
+      "url": "https://www.liberation.fr/international/amerique/justin-timberlake-revele-avoir-ete-agresse-sexuellement-a-lage-de-trois-ans-20261218_GSEMWT7JY5FHFGX5JSP7ZWYTOQ/",
+      "image": null,
+      "date": "2026-12-18T14:51:36+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Les soutiens-gorge adaptés après un cancer du sein bientôt remboursés par la Sécurité sociale",
+      "desc": "L'un des quatre derniers arrêtés améliorant la prise en charge de soins et de dispositifs liés au cancer du sein, précisant quels soutiens-gorge ou brassières adaptés vont être remboursés par l'Assurance maladie, est paru vendredi au Journal officiel.",
+      "url": "https://www.franceinfo.fr/sante/cancer/les-soutiens-gorge-adaptes-apres-un-cancer-du-sein-bientot-rembourses-par-la-securite-sociale_8335014.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/EkgLT8lyPNE44tGvkkH5N5u1Mjk/0x187:1800x1200/432x243/filters:format(jpg)/2026/12/18/6b251ef099956064167127.jpg",
+      "date": "2026-12-18T13:04:10+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Présidentielle 2027 : On vous explique le système de soins aux Pays-Bas dont veut s’inspirer David Lisnard",
+      "desc": "L’idée est de laisser les assurés choisir leur compagnie d’assurances, laquelle doit proposer un panier de soin minimum encadré et mettre en concurrence la Sécurité sociale, ou du moins l’assurance maladie",
+      "url": "https://www.20minutes.fr/politique/4270936-20261218-presidentielle-2027-explique-systeme-soins-pays-bas-dont-veut-inspirer-lisnard?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/qHgIrCpSRQ6y6AKlnEj3tyk/1200x768_le-maire-de-cannes-et-president-de-l-association-des-maires-de-france-amf-david-lisnard-organise-son-premier-grand-rassemblement-pour-la-campagne-presidentielle-2027-ce-dimanche-13-decembre-2026-a-eurexpo-lyon-sous-la-banniere-de-son-mouvement-nouvelle-energie-le-candidat-s-adresse-a-une-foule-attendue-de-plus-de-12-000-a-15-000-partisans-dans-le-but-de-creer-une-dynamique-avant-les-elections-de-2027-neirdaprod-2h5a8726-credit-adrien-pictore-sipa-2612131701",
+      "date": "2026-12-18T12:32:22+00:00",
+      "date_formatted": "18 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
     {
       "title": "TEMOIGNAGES. \"Une trentaine de personnes ces derniers jours\" : à Gaza, le froid et la pluie favorisent le développement des maladies respiratoires",
       "desc": "Alors que 1,4 million de Palestiniens vivent sous des tentes dans la bande de Gaza, les conditions météorologiques favorisent la propagation des maladies. À l'hôpital de campagne d'Al-Mawasi, les médecins constatent une hausse des infections respiratoires.",
@@ -20,26 +100,6 @@
       "date": "2026-12-18T08:45:27+00:00",
       "date_formatted": "18 December 2026",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Mort de William Sheller, chanteur en solitaire",
-      "desc": "Compositeur brillant, aussi à l’aise dans la variété populaire que dans l’héritage classique le plus sophistiqué, le musicien farouche, en quête perpétuelle, a tracé un sillon original dans la chanson française, culminant avec le dépouillement d’«Un homme heureux». Il est mort jeudi à 80 ans.",
-      "url": "https://www.liberation.fr/culture/musique/mort-de-william-sheller-chanteur-en-solitaire-20261218_EKQ44VT6NZB7DIMQZSGGX37DEE/",
-      "image": null,
-      "date": "2026-12-18T08:38:47+00:00",
-      "date_formatted": "18 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Budget 2027 : «En augmentant l’enveloppe de la recherche sur les cancers de mauvais pronostics, le gouvernement a entendu notre appel»",
-      "desc": "Ambassadrice de l’Institut du cerveau, Pauline Crucis-Mouline a perdu son mari, emporté par une tumeur cérébrale. Elle se réjouit du supplément de 5 millions d’euros accordés à la recherche sur ces cancers particulièrement graves dans le budget 2027, qui doit être définitivement adopté ce vendredi 1",
-      "url": "https://www.liberation.fr/societe/sante/budget-2027-en-donnant-des-moyens-a-la-recherche-sur-les-cancers-de-mauvais-pronostics-le-gouvernement-a-entendu-notre-appel-20261218_J7AFQ7XJFVBXFCFTKFBQE43DMA/",
-      "image": null,
-      "date": "2026-12-18T08:27:57+00:00",
-      "date_formatted": "18 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -233,26 +293,6 @@
       "type": "presse"
     },
     {
-      "title": "Comment les virus tropicaux prennent pied en Suisse",
-      "desc": "Les premiers cas de chikungunya acquis localement en Suisse sont un signe de ce qui nous attend, préviennent les chercheurs. Quatre infections au Tessin, au sud du pays, en novembre, ont souligné l'influence du changement climatique dans l'augmentation du risque de virus tropicaux, analyse le média ",
-      "url": "https://www.franceinfo.fr/sante/maladie/chikungunya/comment-les-virus-tropicaux-prennent-pied-en-suisse_8332032.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/UBhvFlzABikaojuK9TRN1-STt1c/0x96:1840x1131/432x243/filters:format(jpg)/2026/12/16/6b22a97195a64248216470.jpg",
-      "date": "2026-12-16T16:42:47+00:00",
-      "date_formatted": "16 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "L'Australie est en passe d'éradiquer le cancer de l'utérus grâce à sa campagne de vaccination massive contre le papillomavirus",
-      "desc": "La campagne, entièrement financée par le gouvernement, vaccine depuis 20 ans les adolescents filles et garçons contre cette infection sexuellement transmissible pouvant évoluer en cancer de l'utérus. Depuis, le pays a même connu une année sans nouveau cas.",
-      "url": "https://www.franceinfo.fr/sante/cancer/l-australie-est-en-passe-d-eradiquer-le-cancer-de-l-uterus-grace-a-sa-campagne-de-vaccination-massive-contre-le-papillomavirus_8331906.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/Im1QUH7WYaytp845k2Izw1xk4LE/0x110:2121x1303/432x243/filters:format(jpg)/2026/12/16/6b229e97ae0ec894746634.jpg",
-      "date": "2026-12-16T16:17:59+00:00",
-      "date_formatted": "16 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Une épidémie d’anthrax liée à la consommation de viande d’hippopotame au Kenya, au moins 5 personnes tuées",
       "desc": "Plusieurs localités situées le long du fleuve Sabaki, où la dépouille d’un animal contaminé avait été retrouvée, connaissent depuis une épidémie d’anthrax, 1 456 personnes exposées à la bactérie ayant été recensées, selon les autorités locales.",
       "url": "https://www.lemonde.fr/afrique/article/2026/12/16/au-kenya-une-epidemie-d-anthrax-liee-a-la-consommation-de-viande-d-hippopotame-a-fait-cinq-morts_6822189_3212.html",
@@ -281,16 +321,6 @@
       "date_formatted": "16 December 2026",
       "source": "Le Monde Science",
       "type": "science"
-    },
-    {
-      "title": "Papillomavirus : \"On est un très mauvais élève dans le pays de Pasteur\", regrette le président d'Unicancer, qui plaide pour une vaccination obligatoire",
-      "desc": "Selon Jean-Yves Blay, invité de franceinfo mercredi, la vaccination ne progresse pas assez en France, alors qu'environ 7 000 nouveaux cas de cancers liés au papillomavirus sont recensés chaque année.",
-      "url": "https://www.franceinfo.fr/sante/papillomavirus-on-est-un-tres-mauvais-eleve-dans-le-pays-de-pasteur-regrette-le-president-d-unicancer-qui-plaide-pour-une-vaccination-obligatoire_8331453.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/E4w939k0HIW2Hae1mRrBvvaW6aQ/0x592:6000x3967/432x243/filters:format(jpg)/2026/12/16/6b2239ee3cfa0553241744.jpg",
-      "date": "2026-12-16T08:17:32+00:00",
-      "date_formatted": "16 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "Parkinson : cette découverte dans le cerveau pourrait expliquer certains symptômes méconnus et invalidants de la maladie",
@@ -373,26 +403,6 @@
       "type": "science"
     },
     {
-      "title": "Attention au mélange entre eau de javel et vinaigre pour le ménage, il a causé deux décès",
-      "desc": "Un mélange de produits ménagers en apparence anodins peut provoquer une intoxication grave. L’association d’eau de Javel et de vinaigre libère du chlore gazeux, toxique pour les voies respiratoires",
-      "url": "https://www.20minutes.fr/sante/4269917-20261214-attention-melange-entre-eau-javel-vinaigre-menage-cause-deux-deces?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/yTygNPSsQte25IA5vO07sCk/1200x768_illustration-d-une-femme-entrain-de-faire-du-nettoyage-dans-sa-maison-en-algerie-benayacheadil-sipa-1621-credit-adil-benayache-sipa-2504081435",
-      "date": "2026-12-14T10:03:23+00:00",
-      "date_formatted": "14 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Cancer : Le déremboursement d’un traitement d’AstraZeneca inquiète les patients",
-      "desc": "Le déremboursement du Zoladex, traitement utilisé contre certains cancers du sein et de la prostate, doit entrer en vigueur le 15 décembre",
-      "url": "https://www.20minutes.fr/sante/4269908-20261214-cancer-deremboursement-traitement-astrazeneca-inquiete-patients?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/ojOy8eR-T0mJ1vTJsuDdUSk/1200x768_credit-obligatoire-photo-de-stephen-keable-shutterstock-15694603a-signalisation-astra-zeneca-plc-campus-biomedical-de-cambridge-cambridge-cambridgeshire-royaume-uni-5-novembre-2025-signalisation-plc-astra-zeneca-batiments-et-signalisation-campus-biomedical-de-cambridge-cambridge-cambridgeshire-royaume-uni-05-novembre-2025-shutterstock-editorial-astrazeneca-plc-signage-buildi-15694603a-2511051355",
-      "date": "2026-12-14T08:56:17+00:00",
-      "date_formatted": "14 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Pasqual Maragall, ancien président de la Catalogne et maire de Barcelone lors des JO de 1992, est mort",
       "desc": "Cette figure du socialisme, grand artisan de la transformation urbaine de Barcelone, avait attiré les projecteurs du monde entier lors des Jeux olympiques d’été de 1992. Il souffrait de la maladie d’Alzheimer depuis près de deux décennies.",
       "url": "https://www.lemonde.fr/international/article/2026/12/14/pasqual-maragall-ancien-president-de-la-catalogne-et-maire-de-barcelone-lors-des-jo-de-1992-est-mort_6821524_3210.html",
@@ -400,16 +410,6 @@
       "date": "2026-12-14T07:37:26+00:00",
       "date_formatted": "14 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "« Plus de cancer pour moi »… Opérée à l’œil, Lindsey Vonn adresse un message de prévention pour voir « un dermatologue »",
-      "desc": "La skieuse américaine, qui se remet de sa grosse chute aux JO, a été opérée à la paupière après la découverte de souci sur l’un de ses grains de beauté",
-      "url": "https://www.20minutes.fr/sport/ski/4269897-20261214-plus-cancer-operee-oeil-lindsey-vonn-adresse-message-prevention-voir-dermatologue?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/o-Ia9DVkSKWpSvdIY_yy8ik/1200x768_l-americain-lindsey-vonn-regarde-le-francais-matthieu-bailet-devaler-le-parcours-a-toute-vitesse-lors-d-une-course-de-ski-alpin-et-de-descente-masculine-de-la-coupe-du-monde-le-vendredi-4-decembre-a-beaver-creek-au-colorado-ap-photo-robert-f-bukaty-fp195-26338717082969-2612042056",
-      "date": "2026-12-14T07:24:53+00:00",
-      "date_formatted": "14 December 2026",
-      "source": "20 Minutes Santé",
       "type": "presse"
     },
     {
@@ -441,6 +441,16 @@
       "date_formatted": "12 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
+    },
+    {
+      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
+      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
+      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
+      "image": null,
+      "date": "2026-12-11T10:08:30+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Inserm",
+      "type": "science"
     },
     {
       "title": "Leucémie : chez deux malades sur trois, la maladie avait commencé avant leur 20 ans, soit plus de 50 ans avant leur diagnostic",
@@ -503,6 +513,16 @@
       "type": "science"
     },
     {
+      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
+      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
+      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
+      "image": null,
+      "date": "2026-12-07T23:30:13+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
       "title": "Vieillissement : la mémoire décline de moins en moins vite",
       "desc": "Les générations plus tardives atteignent le troisième âge avec une meilleure mémoire, et celle-ci se dégrade plus lentement par la suite, repoussant le risque de démence.",
       "url": "https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684?xtor=RSS-16",
@@ -510,6 +530,16 @@
       "date": "2026-12-04T16:12:15+00:00",
       "date_formatted": "4 December 2026",
       "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
+      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
+      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
+      "image": null,
+      "date": "2026-12-04T13:43:53+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Inserm",
       "type": "science"
     },
     {
@@ -540,6 +570,86 @@
       "date": "2026-12-03T11:20:54+00:00",
       "date_formatted": "3 December 2026",
       "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
+      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
+      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
+      "image": null,
+      "date": "2026-12-01T16:00:41+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
+      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
+      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
+      "image": null,
+      "date": "2026-11-25T23:30:19+00:00",
+      "date_formatted": "25 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
+      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
+      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
+      "image": null,
+      "date": "2026-11-24T05:00:51+00:00",
+      "date_formatted": "24 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
+      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
+      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
+      "image": null,
+      "date": "2026-11-18T15:23:56+00:00",
+      "date_formatted": "18 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
+      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
+      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
+      "image": null,
+      "date": "2026-10-23T10:21:34+00:00",
+      "date_formatted": "23 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Virus Shamonda : une première détection chez l’être humain",
+      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
+      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
+      "image": null,
+      "date": "2026-10-22T09:51:55+00:00",
+      "date_formatted": "22 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
+      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
+      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
+      "image": null,
+      "date": "2026-10-20T04:00:54+00:00",
+      "date_formatted": "20 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Soupçon de cas de peste : mode de transmission, traitements… que sait-on de cette maladie ?",
+      "desc": "Alors que le cas d’une laborantine russe qui serait décédée de la peste en Russie fait la Une de nombreux médias, que l’intérêt pour le mot-clé « peste » sur Google a été multiplié par plus de 10 en une semaine et qu’une partie de la sphère complotiste s’est emparée du sujet, Canal détox fait le poi",
+      "url": "https://presse.inserm.fr/canal-detox/soupcon-de-cas-de-peste-mode-de-transmission-traitements-que-sait-on-de-cette-maladie/",
+      "image": null,
+      "date": "2026-10-12T14:40:34+00:00",
+      "date_formatted": "12 October 2026",
+      "source": "Inserm",
       "type": "science"
     }
   ]
