@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-19T11:09:15.577877+00:00",
-  "count": 64,
+  "generated_at": "2026-12-19T16:09:41.216565+00:00",
+  "count": 51,
   "articles": [
+    {
+      "title": "Prison de Mons : une nouvelle évasion spectaculaire de deux détenus, dont un Français, en Belgique",
+      "desc": "Deux hommes se sont «fait la belle» en sciant les barreaux de leur cellule, a indiqué l’administration pénitentiaire vendredi, après une récente affaire d’évasion qui avait déjà fait les gros titres.",
+      "url": "https://www.liberation.fr/international/europe/prison-de-mons-une-nouvelle-evasion-spectaculaire-de-deux-detenus-dont-un-francais-en-belgique-20261219_6IJ4UY6LK5A5DK5DKROVJVQMG4/",
+      "image": null,
+      "date": "2026-12-19T15:13:46+00:00",
+      "date_formatted": "19 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
+      "desc": "Ces restrictions visent à lutter contre un véritable problème de santé publique dans le pays, qui enregistre 56 000 décès liés à l’alcool chaque année.",
+      "url": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/kPng4wwgtpbzzSq2Y7v5PtVPIhY/0x53:1024x629/432x243/filters:format(jpg)/2026/12/19/6b264e65bfdc4802847072.jpg",
+      "date": "2026-12-19T15:03:22+00:00",
+      "date_formatted": "19 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Dans «les Amours fées», le retour d’esprits de Pauline Mari",
+      "desc": "Dans un conte d’une mélancolie noire, l’écrivaine noue un dialogue à travers la mort avec Andersen, Lewis Caroll, James Matthew Barrie et les enfants qui les ont inspirés.",
+      "url": "https://www.liberation.fr/culture/livres/dans-les-amours-fees-le-retour-desprits-de-pauline-mari-20261219_V7ZN4KFMO5FPPNKCN4RS342QOU/",
+      "image": null,
+      "date": "2026-12-19T11:12:00+00:00",
+      "date_formatted": "19 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
     {
       "title": "Meurtre d’Angela Rostas, femme rom enceinte de sept mois (3/3) : des confidences des chasseurs à leur arrestation, trois mois d’omerta ravageuse",
       "desc": "Les trois hommes mis en cause dans la mort de la mère de famille se sont confiés à leurs proches dans les heures et les jours qui ont suivi l’acte. Mais personne n’a osé les dénoncer.",
@@ -40,36 +70,6 @@
       "date": "2026-12-19T09:51:44+00:00",
       "date_formatted": "19 December 2026",
       "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Au «Canard enchaîné», une société des journalistes créée après des années de guerre intestine",
-      "desc": "Dans le vénérable journal satirique, les journalistes et dessinateurs ont annoncé fin novembre la création d’une SDJ. Un nouveau contre-pouvoir inédit pour la rédaction centenaire.",
-      "url": "https://www.liberation.fr/economie/medias/au-canard-enchaine-une-societe-des-journalistes-creee-apres-des-annees-de-guerre-intestine-20261219_UGB6GWWR7BBSPA3JM2GRX6MMLM/",
-      "image": null,
-      "date": "2026-12-19T09:28:00+00:00",
-      "date_formatted": "19 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "«Aucune vie ne devrait jamais être arrachée» : le groupe de K-pop BTS rend hommage au cuisinier chinois tué dans le métro de New York",
-      "desc": "«Jacky» Liang Jiecai a été battu à mort le 25 novembre par des adolescents de 13 à 17 ans dont deux sont poursuivis pour meurtre. La victime, originaire du sud de la Chine, avait émigré aux Etats-Unis en 2022.",
-      "url": "https://www.liberation.fr/international/amerique/aucune-vie-ne-devrait-jamais-etre-arrachee-le-groupe-de-k-pop-bts-rend-hommage-au-cuisinier-chinois-tue-dans-le-metro-de-new-york-20261219_5IFLWFEYQRD3RCRUTDYSRYR3NM/",
-      "image": null,
-      "date": "2026-12-19T09:10:50+00:00",
-      "date_formatted": "19 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "«L’Escalier du Strudlhof», l’ascension forte d’Heimito von Doderer",
-      "desc": "Ironique, incongrue et brillante, l’intelligence est l’héroïne principale du roman inédit en France de l’Autrichien mort en 1966.",
-      "url": "https://www.liberation.fr/culture/livres/lescalier-du-strudlhof-lascension-forte-dheimito-von-doderer-20261219_IKIPFV4EDJABTGSDDLCNDVZKAA/",
-      "image": null,
-      "date": "2026-12-19T08:12:00+00:00",
-      "date_formatted": "19 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -273,16 +273,6 @@
       "type": "science"
     },
     {
-      "title": "Le vaccin contre le papillomavirus bientôt obligatoire pour les 11-14 ans ?",
-      "desc": "En France, les papillomavirus sont à l’origine de plus de 7 000 nouveaux cas de cancer chaque année. Pour mieux les prévenir, l’Académie nationale de médecine veut rendre le vaccin obligatoire pour les filles et les garçons de 11 à 14 ans, alors qu'aujourd'hui, il est simplement recommandé et propos",
-      "url": "https://www.franceinfo.fr/sante/cancer/vaccin-gardasil/le-vaccin-contre-le-papillomavirus-bientot-obligatoire-pour-les-11-14-ans_8332431.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/_UmFDxo6OSrNselHbsRLNiEFwT4/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/16/6b22d083447d0889030962.jpg",
-      "date": "2026-12-16T20:00:03+00:00",
-      "date_formatted": "16 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Avec les épidémies de grippe, de Covid-19 ou de bronchiolite durant les fêtes, l’hôpital se prépare à tous les scénarios",
       "desc": "L’épidémie de grippe touche désormais la quasi-totalité du territoire. Les acteurs de la santé espèrent éviter la « concomitance » de la circulation des virus entraînant une saturation des structures hospitalières.",
       "url": "https://www.lemonde.fr/societe/article/2026/12/16/avec-l-epidemie-de-grippe-de-covid-ou-de-bronchiolite-durant-les-fetes-l-hopital-se-prepare-a-tous-les-scenarios_6822263_3224.html",
@@ -453,16 +443,6 @@
       "type": "science"
     },
     {
-      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
-      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
-      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
-      "image": null,
-      "date": "2026-12-11T10:08:30+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
       "title": "Afghanistan : les femmes désormais interdites de vacciner contre la polio",
       "desc": "Alors qu'une nouvelle campagne de vaccination contre la poliomyélite débute en Afghanistan, le régime taliban interdit désormais aux femmes de vacciner la population. Une décision qui aura des conséquences graves pour le programme de protection des enfants contre la maladie",
       "url": "https://www.sciencesetavenir.fr/sante/en-afghanistan-une-nouvelle-interdiction-pour-les-femmes-fragilise-la-campagne-contre-la-polio_196819?xtor=RSS-16",
@@ -503,16 +483,6 @@
       "type": "science"
     },
     {
-      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
-      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
-      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
-      "image": null,
-      "date": "2026-12-07T23:30:13+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
       "title": "Vieillissement : la mémoire décline de moins en moins vite",
       "desc": "Les générations plus tardives atteignent le troisième âge avec une meilleure mémoire, et celle-ci se dégrade plus lentement par la suite, repoussant le risque de démence.",
       "url": "https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684?xtor=RSS-16",
@@ -520,16 +490,6 @@
       "date": "2026-12-04T16:12:15+00:00",
       "date_formatted": "4 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
-      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
-      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
-      "image": null,
-      "date": "2026-12-04T13:43:53+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Inserm",
       "type": "science"
     },
     {
@@ -550,96 +510,6 @@
       "date": "2026-12-04T07:00:00+00:00",
       "date_formatted": "4 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Cancer du sein : l'Assemblée appelée à reconnaître le rôle des expositions professionnelles",
-      "desc": "L’Assemblée nationale examine ce jeudi 3 décembre, une proposition de résolution visant à faire reconnaître le cancer du sein comme maladie professionnelle, notamment en cas d’exposition à certains facteurs comme le travail de nuit.",
-      "url": "https://www.sciencesetavenir.fr/sante/cancer-du-sein-l-assemblee-s-apprete-a-examiner-une-resolution-pour-reconnaitre-l-origine-professionnelle_196666?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/03/cover-r4x3w1200-6b11367b834e6-institut-curie.jpg",
-      "date": "2026-12-03T11:20:54+00:00",
-      "date_formatted": "3 December 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
-      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
-      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
-      "image": null,
-      "date": "2026-12-01T16:00:41+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
-      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
-      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
-      "image": null,
-      "date": "2026-11-25T23:30:19+00:00",
-      "date_formatted": "25 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
-      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
-      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
-      "image": null,
-      "date": "2026-11-24T05:00:51+00:00",
-      "date_formatted": "24 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
-      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
-      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
-      "image": null,
-      "date": "2026-11-18T15:23:56+00:00",
-      "date_formatted": "18 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
-      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
-      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
-      "image": null,
-      "date": "2026-10-23T10:21:34+00:00",
-      "date_formatted": "23 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Virus Shamonda : une première détection chez l’être humain",
-      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
-      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
-      "image": null,
-      "date": "2026-10-22T09:51:55+00:00",
-      "date_formatted": "22 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
-      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
-      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
-      "image": null,
-      "date": "2026-10-20T04:00:54+00:00",
-      "date_formatted": "20 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Soupçon de cas de peste : mode de transmission, traitements… que sait-on de cette maladie ?",
-      "desc": "Alors que le cas d’une laborantine russe qui serait décédée de la peste en Russie fait la Une de nombreux médias, que l’intérêt pour le mot-clé « peste » sur Google a été multiplié par plus de 10 en une semaine et qu’une partie de la sphère complotiste s’est emparée du sujet, Canal détox fait le poi",
-      "url": "https://presse.inserm.fr/canal-detox/soupcon-de-cas-de-peste-mode-de-transmission-traitements-que-sait-on-de-cette-maladie/",
-      "image": null,
-      "date": "2026-10-12T14:40:34+00:00",
-      "date_formatted": "12 October 2026",
-      "source": "Inserm",
       "type": "science"
     }
   ]
