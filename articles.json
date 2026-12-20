@@ -1,33 +1,43 @@
 {
-  "generated_at": "2026-12-20T16:26:16.663609+00:00",
-  "count": 60,
+  "generated_at": "2026-12-20T20:50:28.948760+00:00",
+  "count": 61,
   "articles": [
+    {
+      "title": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS",
+      "desc": "Selon Pékin, aucune des trois personnes infectées n'a voyagé en dehors de la ville d'Urumqi, dans le nord-est du pays, au cours des 14 jours ayant précédé l'apparition des symptômes.",
+      "url": "https://www.franceinfo.fr/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms_8337885.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/5Dk3IfF2vdXcm0wRN_eKa6zC4nc/0x374:5954x3723/432x243/filters:format(jpg)/2026/12/20/6b28349358efe853552542.jpg",
+      "date": "2026-12-20T21:05:13+00:00",
+      "date_formatted": "20 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine, selon l’OMS",
+      "desc": "Apparu en 2012 en Arabie saoudite, ce virus est considéré comme un cousin, plus mortel mais moins contagieux, du virus responsable du Syndrome respiratoire aigu sévère (SRAS). La transmission du MERS-CoV chez l’humain peut survenir par contact direct ou indirect avec des dromadaires infectés.",
+      "url": "https://www.liberation.fr/societe/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-loms-20261220_4ATT7POMJBDSNBEYYTKERFNGEQ/",
+      "image": null,
+      "date": "2026-12-20T19:04:25+00:00",
+      "date_formatted": "20 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Cancer du pancréas : des intérêts divergents entre les patients français et le laboratoire américain du daraxonrasib",
+      "desc": "La Haute autorité de santé (HAS) a appelé vendredi Revolution Medicines à solliciter un accès accéléré pour son traitement afin que les malades puissent y accéder rapidement en France. Mais à ce jour, malgré les appels de la HAS, le laboratoire s’y refuse.",
+      "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-des-interets-divergents-entre-les-patients-francais-et-le-laboratoire-americain-du-daraxonrasib-20261220_HZYEIWMHIBHXPEVLSIWDQFMBOA/",
+      "image": null,
+      "date": "2026-12-20T18:26:02+00:00",
+      "date_formatted": "20 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
     {
       "title": "Lille sous le «choc» après la mort de deux jeunes hommes, abattus sur un point de deal",
       "desc": "Deux individus de 20 et 24 ans ont été tués par balles tandis qu’un troisième a été blessé lors d’une fusillade samedi 19 décembre à proximité d’une école du quartier Lille-Sud.",
       "url": "https://www.liberation.fr/societe/police-justice/lille-sous-le-choc-apres-la-mort-de-deux-jeunes-hommes-abattus-sur-un-point-de-deal-20261220_DTI4JXUNF5CGLCIEOEJBNJSJ4M/",
       "image": null,
       "date": "2026-12-20T14:56:38+00:00",
-      "date_formatted": "20 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Mort de l’ancien maire de Nice Jacques Peyrat, à l’âge de 95 ans",
-      "desc": "Cet ex-légionnaire et avocat de formation, d’abord formé au Front national, était ensuite passé au RPR avant de diriger Nice entre 1995 et 2008.",
-      "url": "https://www.liberation.fr/politique/mort-de-lancien-maire-de-nice-jacques-peyrat-a-lage-de-95-ans-20261220_GGH4ZRM5L5BNLDKZO36Q4CT7WA/",
-      "image": null,
-      "date": "2026-12-20T13:40:54+00:00",
-      "date_formatted": "20 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Quatre morts à Zaporijia, bombardement du pont de Crimée, frappe contre l’Alliance française… L’actu de la guerre en Ukraine ce dimanche 20 décembre",
-      "desc": "L’essentiel des informations du jour sur la guerre entre l’Ukraine et la Russie.",
-      "url": "https://www.liberation.fr/international/europe/quatre-morts-a-zaporijia-bombardement-du-pont-de-crimee-frappe-contre-lalliance-francaise-lactu-de-la-guerre-en-ukraine-ce-dimanche-20-decembre-20261220_4LBXHJHGJ5FFNFPXVHNDWCRNQI/",
-      "image": null,
-      "date": "2026-12-20T11:07:18+00:00",
       "date_formatted": "20 December 2026",
       "source": "Libération",
       "type": "presse"
