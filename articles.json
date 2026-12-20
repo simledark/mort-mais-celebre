@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-20T02:38:29.368813+00:00",
-  "count": 51,
+  "generated_at": "2026-12-20T11:17:43.009439+00:00",
+  "count": 61,
   "articles": [
+    {
+      "title": "Quatre morts à Zaporijia, bombardement du pont de Crimée, frappe contre l’Alliance française… L’actu de la guerre en Ukraine ce dimanche 20 décembre",
+      "desc": "L’essentiel des informations du jour sur la guerre entre l’Ukraine et la Russie.",
+      "url": "https://www.liberation.fr/international/europe/quatre-morts-a-zaporijia-bombardement-du-pont-de-crimee-frappe-contre-lalliance-francaise-lactu-de-la-guerre-en-ukraine-ce-dimanche-20-decembre-20261220_4LBXHJHGJ5FFNFPXVHNDWCRNQI/",
+      "image": null,
+      "date": "2026-12-20T11:07:18+00:00",
+      "date_formatted": "20 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Une boisson consommée par des millions de Français associée à des lésions du cerveau liées à la démence",
+      "desc": "Le mythe du petit verre quotidien protecteur vient de voler en éclats. Une vaste étude brésilienne établit un lien direct entre la consommation d'alcool, même modérée, et le risque de démence et d'Alzheimer. Plus troublant encore : les lésions persistent longtemps après l'arrêt.",
+      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-boisson-consommee-millions-francais-associee-lesions-cerveau-liees-demence-g6r7-140340/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/2/7/8/278474adb3_50257344_consommation-alcool-demence.jpg",
+      "date": "2026-12-20T08:00:00+00:00",
+      "date_formatted": "20 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Maladies intestinales : « C’est très encourageant »… Ce que l’on sait sur ce nouveau médicament prometteur",
+      "desc": "Une nouvelle molécule - nommée obefazimod - a obtenu de très bons résultats contre la rectocolite hémorragique chronique (RCH) lors d’essais cliniques ; elle devrait bientôt être mise sur le marché",
+      "url": "https://www.20minutes.fr/sante/4270879-20261220-maladies-intestinales-tres-encourageant-sait-nouveau-medicament-prometteur?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/gRI-ifHgRQOxC1gO4sCxyyk/1200x768_le-medicament-obefazimod-devrait-etre-mis-sur-le-marche-francais-d-ici-deux-ans",
+      "date": "2026-12-20T07:47:36+00:00",
+      "date_formatted": "20 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Explosion d’une usine de munitions en Serbie : la Russie pointée du doigt par le renseignement américain, selon «le New York Times»",
+      "desc": "Selon le quotidien américain, les agences américaines considèrent que l’agence de renseignement militaire russe est à l’origine de l’explosion samedi 12 décembre d’une usine près de Belgrade qui a fait 16 morts.",
+      "url": "https://www.liberation.fr/international/europe/explosion-en-serbie-le-renseignement-americain-pointe-du-doigt-la-russie-selon-le-new-york-times-20261220_3BPVPGYJCFG2VJAJFHCVVKSVCM/",
+      "image": null,
+      "date": "2026-12-20T07:11:29+00:00",
+      "date_formatted": "20 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
     {
       "title": "Une femme de 31 ans arrive aux urgences, une odeur suspecte se dégage de son corps et les soignants s’effondrent tour à tour. Les urgences évacuées",
       "desc": "Surnommée « Toxic Lady » (femme toxique), le cas Gloria Ramirez est un des mystères médicaux les plus célèbres des années 1990. Cette Californienne a provoqué des malaises chez une vingtaine de soignants, avant de mourir.",
@@ -13,16 +53,6 @@
       "type": "science"
     },
     {
-      "title": "Prison de Mons : une nouvelle évasion spectaculaire de deux détenus, dont un Français, en Belgique",
-      "desc": "Deux hommes se sont «fait la belle» en sciant les barreaux de leur cellule, a indiqué l’administration pénitentiaire vendredi, après une récente affaire d’évasion qui avait déjà fait les gros titres.",
-      "url": "https://www.liberation.fr/international/europe/prison-de-mons-une-nouvelle-evasion-spectaculaire-de-deux-detenus-dont-un-francais-en-belgique-20261219_6IJ4UY6LK5A5DK5DKROVJVQMG4/",
-      "image": null,
-      "date": "2026-12-19T15:13:46+00:00",
-      "date_formatted": "19 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
       "title": "En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion",
       "desc": "Ces restrictions visent à lutter contre un véritable problème de santé publique dans le pays, qui enregistre 56 000 décès liés à l’alcool chaque année.",
       "url": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html#xtor=RSS-3-%5Bsante%5D",
@@ -30,26 +60,6 @@
       "date": "2026-12-19T15:03:22+00:00",
       "date_formatted": "19 December 2026",
       "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Dans «les Amours fées», le retour d’esprits de Pauline Mari",
-      "desc": "Dans un conte d’une mélancolie noire, l’écrivaine noue un dialogue à travers la mort avec Andersen, Lewis Caroll, James Matthew Barrie et les enfants qui les ont inspirés.",
-      "url": "https://www.liberation.fr/culture/livres/dans-les-amours-fees-le-retour-desprits-de-pauline-mari-20261219_V7ZN4KFMO5FPPNKCN4RS342QOU/",
-      "image": null,
-      "date": "2026-12-19T11:12:00+00:00",
-      "date_formatted": "19 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Meurtre d’Angela Rostas, femme rom enceinte de sept mois (3/3) : des confidences des chasseurs à leur arrestation, trois mois d’omerta ravageuse",
-      "desc": "Les trois hommes mis en cause dans la mort de la mère de famille se sont confiés à leurs proches dans les heures et les jours qui ont suivi l’acte. Mais personne n’a osé les dénoncer.",
-      "url": "https://www.liberation.fr/societe/police-justice/meurtre-dangela-rostas-femme-rom-enceinte-de-sept-mois-33-des-confidences-des-chasseurs-a-leur-arrestation-trois-mois-domerta-ravageuse-20261219_AUAJ5TSBFVDGVJ6RDZUNBTHZIU/",
-      "image": null,
-      "date": "2026-12-19T11:04:00+00:00",
-      "date_formatted": "19 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -263,16 +273,6 @@
       "type": "science"
     },
     {
-      "title": "Grippe : \"Pour les plus de 65 ans, on est à moins de 1 sur 2 vaccinés\", alerte la ministre de la Santé",
-      "desc": "Malgré une \"augmentation de 5% de la vaccination par rapport à l'année dernière, on reste dans des chiffres trop bas\", déplore Stéphanie Rist, invitée des \"4 Vérités\" ce jeudi 17 décembre. \"On risque d'avoir une tension dans les services d'urgence plus importante\", ajoute la ministre, en raison du c",
-      "url": "https://www.franceinfo.fr/politique/grippe-pour-les-plus-de-65-ans-on-est-a-moins-de-1-sur-2-vaccines-alerte-la-ministre-de-la-sante_8333097.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/faFy41FWoCBjjyGc2dEesTCMPBI/14x0:1267x705/432x243/filters:format(jpg)/2026/12/17/6b2396306a431640135689.jpg",
-      "date": "2026-12-17T08:58:57+00:00",
-      "date_formatted": "17 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Lombalgie : les femmes confrontées à un fardeau d’invalidité plus important, les chiffres sont alarmants",
       "desc": "Une équipe internationale de chercheurs a évalué la charge mondiale des lombalgies dans 204 pays et territoires entre 1990 et 2023. Leurs travaux montrent une différence importante entre les femmes et les hommes, tant au niveau du nombre de personnes vivant avec cette pathologie, que de...",
       "url": "https://www.futura-sciences.com/sante/actualites/mal-dos-lombalgie-femmes-confrontees-fardeau-invalidite-plus-important-chiffres-sont-alarmants-140246/#xtor%3DRSS-8",
@@ -403,16 +403,6 @@
       "type": "presse"
     },
     {
-      "title": "L’espérance de vie sans incapacité progresse en France mais ne dépasse pas 77 ans",
-      "desc": "Combien d’années peut-on espérer vivre en bonne santé après 65 ans ? Une étude de la Drees publiée ce lundi révèle les chiffres de l’espérance de vie sans incapacité des Français",
-      "url": "https://www.20minutes.fr/sante/4270061-20261214-esperance-vie-incapacite-progresse-france-depasse-77-ans?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/8C6eJXxgQbGBKdRYj6V6PSk/1200x768_une-femme-agee-parle-a-son-chien-a-les-moutiers-en-retz-dans-l-ouest-de-la-france-le-3-fevrier-2019-salom-gomis-mo029-1902041546-credit-sebastien-salom-gomis-sipa-1902041547",
-      "date": "2026-12-14T18:09:20+00:00",
-      "date_formatted": "14 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Attention au mélange potentiellement mortel d'eau de Javel et de vinaigre blanc, alerte l'ANSES",
       "desc": "Présenté comme une alternative écologique aux produits ménagers classiques, le vinaigre blanc peut devenir dangereux lorsqu'il est mélangé à de l'eau de Javel. Cette réaction chimique libère du chlore gazeux, un gaz toxique à l'origine de deux décès en France en 2023, alerte l'Anses.",
       "url": "https://www.sciencesetavenir.fr/sante/produits-menagers-l-anses-alerte-sur-les-risques-d-intoxication-au-chlore-gazeux_196847?xtor=RSS-16",
@@ -440,6 +430,16 @@
       "date": "2026-12-14T05:28:35+00:00",
       "date_formatted": "14 December 2026",
       "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
+      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
+      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
+      "image": null,
+      "date": "2026-12-11T10:08:30+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Inserm",
       "type": "science"
     },
     {
@@ -483,6 +483,16 @@
       "type": "science"
     },
     {
+      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
+      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
+      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
+      "image": null,
+      "date": "2026-12-07T23:30:13+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
       "title": "Vieillissement : la mémoire décline de moins en moins vite",
       "desc": "Les générations plus tardives atteignent le troisième âge avec une meilleure mémoire, et celle-ci se dégrade plus lentement par la suite, repoussant le risque de démence.",
       "url": "https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684?xtor=RSS-16",
@@ -490,6 +500,16 @@
       "date": "2026-12-04T16:12:15+00:00",
       "date_formatted": "4 December 2026",
       "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
+      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
+      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
+      "image": null,
+      "date": "2026-12-04T13:43:53+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Inserm",
       "type": "science"
     },
     {
@@ -510,6 +530,86 @@
       "date": "2026-12-04T07:00:00+00:00",
       "date_formatted": "4 December 2026",
       "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
+      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
+      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
+      "image": null,
+      "date": "2026-12-01T16:00:41+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
+      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
+      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
+      "image": null,
+      "date": "2026-11-25T23:30:19+00:00",
+      "date_formatted": "25 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
+      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
+      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
+      "image": null,
+      "date": "2026-11-24T05:00:51+00:00",
+      "date_formatted": "24 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
+      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
+      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
+      "image": null,
+      "date": "2026-11-18T15:23:56+00:00",
+      "date_formatted": "18 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
+      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
+      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
+      "image": null,
+      "date": "2026-10-23T10:21:34+00:00",
+      "date_formatted": "23 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Virus Shamonda : une première détection chez l’être humain",
+      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
+      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
+      "image": null,
+      "date": "2026-10-22T09:51:55+00:00",
+      "date_formatted": "22 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
+      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
+      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
+      "image": null,
+      "date": "2026-10-20T04:00:54+00:00",
+      "date_formatted": "20 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Soupçon de cas de peste : mode de transmission, traitements… que sait-on de cette maladie ?",
+      "desc": "Alors que le cas d’une laborantine russe qui serait décédée de la peste en Russie fait la Une de nombreux médias, que l’intérêt pour le mot-clé « peste » sur Google a été multiplié par plus de 10 en une semaine et qu’une partie de la sphère complotiste s’est emparée du sujet, Canal détox fait le poi",
+      "url": "https://presse.inserm.fr/canal-detox/soupcon-de-cas-de-peste-mode-de-transmission-traitements-que-sait-on-de-cette-maladie/",
+      "image": null,
+      "date": "2026-10-12T14:40:34+00:00",
+      "date_formatted": "12 October 2026",
+      "source": "Inserm",
       "type": "science"
     }
   ]
