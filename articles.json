@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-20T11:17:43.009439+00:00",
-  "count": 61,
+  "generated_at": "2026-12-20T16:26:16.663609+00:00",
+  "count": 60,
   "articles": [
+    {
+      "title": "Lille sous le «choc» après la mort de deux jeunes hommes, abattus sur un point de deal",
+      "desc": "Deux individus de 20 et 24 ans ont été tués par balles tandis qu’un troisième a été blessé lors d’une fusillade samedi 19 décembre à proximité d’une école du quartier Lille-Sud.",
+      "url": "https://www.liberation.fr/societe/police-justice/lille-sous-le-choc-apres-la-mort-de-deux-jeunes-hommes-abattus-sur-un-point-de-deal-20261220_DTI4JXUNF5CGLCIEOEJBNJSJ4M/",
+      "image": null,
+      "date": "2026-12-20T14:56:38+00:00",
+      "date_formatted": "20 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Mort de l’ancien maire de Nice Jacques Peyrat, à l’âge de 95 ans",
+      "desc": "Cet ex-légionnaire et avocat de formation, d’abord formé au Front national, était ensuite passé au RPR avant de diriger Nice entre 1995 et 2008.",
+      "url": "https://www.liberation.fr/politique/mort-de-lancien-maire-de-nice-jacques-peyrat-a-lage-de-95-ans-20261220_GGH4ZRM5L5BNLDKZO36Q4CT7WA/",
+      "image": null,
+      "date": "2026-12-20T13:40:54+00:00",
+      "date_formatted": "20 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
     {
       "title": "Quatre morts à Zaporijia, bombardement du pont de Crimée, frappe contre l’Alliance française… L’actu de la guerre en Ukraine ce dimanche 20 décembre",
       "desc": "L’essentiel des informations du jour sur la guerre entre l’Ukraine et la Russie.",
@@ -30,16 +50,6 @@
       "date": "2026-12-20T07:47:36+00:00",
       "date_formatted": "20 December 2026",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Explosion d’une usine de munitions en Serbie : la Russie pointée du doigt par le renseignement américain, selon «le New York Times»",
-      "desc": "Selon le quotidien américain, les agences américaines considèrent que l’agence de renseignement militaire russe est à l’origine de l’explosion samedi 12 décembre d’une usine près de Belgrade qui a fait 16 morts.",
-      "url": "https://www.liberation.fr/international/europe/explosion-en-serbie-le-renseignement-americain-pointe-du-doigt-la-russie-selon-le-new-york-times-20261220_3BPVPGYJCFG2VJAJFHCVVKSVCM/",
-      "image": null,
-      "date": "2026-12-20T07:11:29+00:00",
-      "date_formatted": "20 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -253,16 +263,6 @@
       "type": "presse"
     },
     {
-      "title": "REPORTAGE. \"On ne peut qu'être inquiet\" : les hôpitaux, déjà sous tension, s'apprêtent à faire face à une triple épidémie",
-      "desc": "Grippe, Covid, bronchiolite… Ces virus circulent activement en France à l'approche des fêtes, une situation qui inquiète les professionnels de santé. Au CHU de Rangueil, à Toulouse, les syndicats alertent sur l'état de fatigue des soignants.",
-      "url": "https://www.franceinfo.fr/sante/hopital/crise/reportage-on-ne-peut-qu-etre-inquiet-les-hopitaux-deja-sous-tension-s-appretent-a-faire-face-a-une-triple-epidemie_8333205.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/_t0ougpnLwQKHb606YIdMQnmgdI/0x581:5652x3761/432x243/filters:format(jpg)/2026/12/17/6b23b06cafa90194056257.jpg",
-      "date": "2026-12-17T11:49:44+00:00",
-      "date_formatted": "17 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "« Pour vacciner contre les papillomavirus, il faut des soignants au collège toute l’année ! »",
       "desc": "Afin d’atteindre l’objectif de 80 % de couverture vaccinale fixé pour 2030 contre les HPV, responsables de plus de 7 000 cas de cancer en France chaque année, il est nécessaire de refonder la santé scolaire, appelle, dans une tribune au « Monde », l’hématologiste David Smadja.",
       "url": "https://www.lemonde.fr/sciences/article/2026/12/17/pour-vacciner-contre-les-papillomavirus-il-faut-des-soignants-au-college-toute-l-annee_6822528_1650684.html",
@@ -421,16 +421,6 @@
       "date_formatted": "14 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
-    },
-    {
-      "title": "Sucralose, stévia : ces édulcorants pourraient modifier le microbiote et l’activité des gènes… jusqu’à deux générations après !",
-      "desc": "Et si les édulcorants avaient des effets bien plus durables qu'on ne le pensait ? Une étude chez la souris révèle que le sucralose et la stévia pourraient modifier le microbiote intestinal et l'activité de certains gènes, avec des perturbations encore observables deux générations après...",
-      "url": "https://www.futura-sciences.com/sante/actualites/additif-alimentaire-sucralose-stevia-ces-edulcorants-pourraient-modifier-microbiote-activite-genes-jusqua-deux-generations-apres-140084/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/7/d/f/7dfe041784_50264588_soda-light.jpg",
-      "date": "2026-12-14T05:28:35+00:00",
-      "date_formatted": "14 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
     },
     {
       "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
