@@ -1,25 +1,125 @@
 {
-  "generated_at": "2026-12-22T13:04:27.768437+00:00",
-  "count": 63,
+  "generated_at": "2026-12-22T22:34:39.988157+00:00",
+  "count": 47,
   "articles": [
     {
-      "title": "A Limoges, enquête ouverte après la mort d’un jeune de 19 ans dans une chute de dix étages lors d’une d’interpellation",
-      "desc": "La victime est tombée dans la cage d’escalier d’un immeuble où les policiers étaient venus l’interpeller pour des soupçons de vol et d’escroquerie samedi 19 décembre. La piste accidentelle est privilégiée.",
+      "title": "Mort de Dominique Belpomme, cancérologue qui avait alerté sur le chlordécone",
+      "desc": "Le cancérologue Dominique Belpomme, lanceur d’alerte sur le chlordécone, est mort à 83 ans. Son rapport de 2007 sur la Martinique avait fait grand bruit, malgré les critiques de rapports parlementaires",
+      "url": "https://www.20minutes.fr/sante/4271750-20261222-mort-dominique-belpomme-cancerologue-alerte-chlordecone?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/ciytPKc-TgyCA4UlGrWYqyk/1200x768_dominique-belpomme-cancerologue-president-de-l-artac-pose-lors-de-l-enregistrement-de-l-emission-on-en-parle-a-paris-sur-france-3-paris-france-09-06-2010-credit-capman-sipa-1006101755",
+      "date": "2026-12-22T19:56:58+00:00",
+      "date_formatted": "22 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "A Limoges, enquête ouverte après la chute mortelle d’un jeune homme de 19 ans lors d’une interpellation",
+      "desc": "Samedi 19 décembre, la victime est tombée de dix étages dans la cage d’escalier d’un immeuble où les policiers étaient venus l’interpeller pour des soupçons de vols ou d’escroqueries à la carte bancaire. La piste accidentelle est privilégiée.",
       "url": "https://www.liberation.fr/societe/police-justice/a-limoges-enquete-ouverte-apres-la-mort-dun-jeune-algerien-dans-une-chute-de-dix-etages-lors-dune-dinterpellation-20261222_LMNVHDIJ4BARDGUMZPEQIYBFTE/",
       "image": null,
-      "date": "2026-12-22T12:29:57+00:00",
+      "date": "2026-12-22T19:07:48+00:00",
       "date_formatted": "22 December 2026",
       "source": "Libération",
       "type": "presse"
     },
     {
-      "title": "Incendie de Crans-Montana : près d’un an après, le parquet promet d’agir avec «célérité»",
-      "desc": "A quelques jours de l’anniversaire de l’incendie qui a vu mourir 41 personnes dans les flammes qui ont dévoré le bar «le Constellation» dans la station suisse le soir du Nouvel an 2026, le ministère public valaisan a fait un point sur l’enquête, mardi 22 décembre.",
-      "url": "https://www.liberation.fr/societe/police-justice/incendie-de-crans-montana-pres-dun-an-apres-le-parquet-promet-dagir-avec-celerite-20261222_4JMQ4CX6IJG47A5BFSBMGV5YHA/",
+      "title": "Le 15, à peine réformé, déjà saturé",
+      "desc": "Avant même l’arrivée des virus hivernaux, le nombre d’appels au numéro d’orientation médicale explose. Alors qu’une réforme censée soulager les urgences vient à peine d’être généralisée, il en faudrait une nouvelle. Le signe que le système de santé va vraiment mal.",
+      "url": "https://www.liberation.fr/idees-et-debats/editorial/le-15-a-peine-reforme-deja-sature-20261222_XWOSRLJFRZHP5KWJJ66YK3PKJE/",
       "image": null,
-      "date": "2026-12-22T12:11:13+00:00",
+      "date": "2026-12-22T19:07:06+00:00",
       "date_formatted": "22 December 2026",
       "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
+      "desc": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévère (SRAS).",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
+      "image": "https://img.lemde.fr/2026/12/22/546/0/6553/3276/644/322/60/0/1ab39cc_upload-1-x0keo069g0ge-2022-09-05t000000z-707687625-rc20bw9qvtv3-rtrmadp-3-health-coronavirus-china.JPG",
+      "date": "2026-12-22T18:37:00+00:00",
+      "date_formatted": "22 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Vieillissement : en ciblant une seule enzyme, ces souris âgées ont vécu 4 mois de plus et en meilleure forme",
+      "desc": "Une enzyme hyperactive qui accélère notre vieillissement. Des souris qui vivent 17 % plus longtemps grâce à son blocage. Une question qui s'impose : et si on tenait une vraie piste contre le vieillissement humain ?",
+      "url": "https://www.futura-sciences.com/sante/actualites/vieillissement-vieillissement-ciblant-seule-enzyme-ces-souris-agees-ont-vecu-4-mois-plus-meilleure-forme-k8p9-140411/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/c/3/b/c3b5649366_50265112_anti-vieillissement-cellule.jpg",
+      "date": "2026-12-22T18:00:00+00:00",
+      "date_formatted": "22 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Dominique Belpomme, cancérologue qui avait alerté sur les dangers du chlordécone aux Antilles, est mort",
+      "desc": "Le cancérologue avait été l’un des premiers à alerter sur le caractère nocif et les conséquences sanitaires de l’insecticide à la Martinique et à la Guadeloupe.",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/22/mort-de-dominique-belpomme-cancerologue-qui-avait-alerte-sur-les-dangers-du-chlordecone-aux-antilles_6824541_3244.html",
+      "image": "https://img.lemde.fr/2026/12/22/299/0/2072/1036/644/322/60/0/9945c79_upload-1-nkdz4hp1spmi-afp-20070918-par1519232-v1002-highres-outremerantillesenvironnementpesticidesag.jpg",
+      "date": "2026-12-22T17:57:52+00:00",
+      "date_formatted": "22 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Cancer du pancréas : une patiente française annonce saisir la Cour de justice de la République pour accélérer l’accès à un traitement innovant, déjà autorisé par l’UE",
+      "desc": "La Commission européenne avait approuvé, en novembre, la mise sur le marché du traitement daraxonrasib, faisant passer la médiane de survie des patients de six à treize mois. Le prix du médicament fait l’objet de discussions entre le laboratoire à son origine et la France.",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/22/cancer-du-pancreas-une-patiente-francaise-annonce-saisir-la-cour-de-justice-de-la-republique-pour-accelerer-l-acces-a-un-traitement-innovant-deja-autorise-par-l-ue_6824539_1651302.html",
+      "image": "https://img.lemde.fr/2026/12/22/459/0/5512/2756/644/322/60/0/f468c71_upload-1-rhalkv33mr1w-2026-05-31t132934z-1016476251-rc2cjlamlvv4-rtrmadp-3-revolution-cancer-pancreatic.JPG",
+      "date": "2026-12-22T17:40:30+00:00",
+      "date_formatted": "22 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Epidémie de rougeole : 73 personnes en quarantaine en Suisse, des cas contacts en France et Allemagne",
+      "desc": "Après le recensement de trois cas de cette maladie très contagieuse à Bâle, 17 cas contacts ont été répertoriés en France. Aucun nouveau porteur de la rougeole n’a été signalé depuis le 15 décembre, mais la période d’incubation peut atteindre 21 jours.",
+      "url": "https://www.liberation.fr/societe/sante/epidemie-de-rougeole-73-personnes-en-quarantaine-en-suisse-des-cas-contacts-en-france-et-allemagne-20261222_7ONS3RUX4RDHVGO4QXBWFFZ3DQ/",
+      "image": null,
+      "date": "2026-12-22T17:36:36+00:00",
+      "date_formatted": "22 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Escroquerie à la Sécurité sociale : le cofondateur d’Alliance Vision, Yahir Haddad, remis à la France par Israël",
+      "desc": "L’homme d’affaires est soupçonné d’une vaste fraude à l’Assurance Maladie de plus de 20 millions d’euros entre 2018 et 2024. Le groupe est soupçonné d’avoir facturé des actes médicaux jamais réalisés ou alors par des personnes qui n’étaient pas qualifiées pour le faire.",
+      "url": "https://www.liberation.fr/economie/social/escroquerie-a-la-securite-sociale-le-cofondateur-dalliance-vision-yahir-haddad-remis-a-la-france-par-israel-20261222_ZAYI3OZB2NCNLMIXABMEYT7QVA/",
+      "image": null,
+      "date": "2026-12-22T17:28:51+00:00",
+      "date_formatted": "22 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "«Ces types sont la bête noire de tout un pays» : les supporteurs de Maradona exultent après l’annonce des condamnations dans l’affaire de sa mort",
+      "desc": "A l’issue d’un procès marathon, les trois principaux accusés dans l’affaire du décès de la légende du foot ont écopé mardi 22 décembre de dix, neuf et huit ans de prison. Les négligences médicales ayant entraîné la mort de l’argentin révoltent toujours le pays.",
+      "url": "https://www.liberation.fr/societe/police-justice/proces-maradona-la-justice-rend-son-verdict-sur-les-responsabilites-dans-la-mort-de-dieu-20261222_FCGH5IQ72NEJDPZLITZHFGEFKY/",
+      "image": null,
+      "date": "2026-12-22T17:24:39+00:00",
+      "date_formatted": "22 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Amine Kessaci rallie Glucksmann, mort de Maradona, dernière version de ChatGPT… L’actu de ce mardi 22 décembre",
+      "desc": "La rédaction de «Libération» récapitule les principales actualités de la journée du mardi 22 décembre.",
+      "url": "https://www.liberation.fr/international/europe/amine-kessaci-rallie-glucksmann-mort-de-maradona-derniere-version-de-chatgpt-lactu-de-ce-mardi-22-decembre-20261222_2PKFBTNV3VAD3EN6PP2L5WMD5Y/",
+      "image": null,
+      "date": "2026-12-22T17:17:44+00:00",
+      "date_formatted": "22 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Cancer du pancréas : Une patiente saisit la justice pour accéder à un traitement qui prolongerait sa vie",
+      "desc": "Une femme de 65 ans atteinte d’un cancer du pancréas métastasé a déposé plainte devant la cour de justice de la République faute de pouvoir obtenir un traitement qui lui ferait gagner des mois d’espérance de vie",
+      "url": "https://www.20minutes.fr/societe/4271688-20261222-cancer-pancreas-patiente-saisit-justice-acceder-traitement-prolongerait-vie?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/ywD-NFVoQZCH_zioJZ6pjyk/1200x768_macro-de-pilules-medicales-selectif-et-soft-focus-4240r-3074",
+      "date": "2026-12-22T16:24:40+00:00",
+      "date_formatted": "22 December 2026",
+      "source": "20 Minutes Santé",
       "type": "presse"
     },
     {
@@ -30,16 +130,6 @@
       "date": "2026-12-22T11:17:55+00:00",
       "date_formatted": "22 December 2026",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Procès Maradona : la justice rend son verdict sur les responsabilités dans la mort de «Dieu»",
-      "desc": "L’équipe médicale qui a assisté le joueur de foot dans ses derniers jours se voit reprocher une «organisation chaotique» ayant conduit à sa disparition. Sa défense plaide une dégradation de son état «impossible à prévoir».",
-      "url": "https://www.liberation.fr/societe/police-justice/proces-maradona-la-justice-rend-son-verdict-sur-les-responsabilites-dans-la-mort-de-dieu-20261222_FCGH5IQ72NEJDPZLITZHFGEFKY/",
-      "image": null,
-      "date": "2026-12-22T10:27:46+00:00",
-      "date_formatted": "22 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -83,76 +173,6 @@
       "type": "presse"
     },
     {
-      "title": "\"Ne me le donnez pas dans six mois\" : des patients réclament l'accès au nouveau traitement contre le cancer du pancréas",
-      "desc": "Les malades du cancer du pancréas sont en colère et dans l'incompréhension. Pourquoi n'ont-ils pas encore accès au nouveau traitement révolutionnaire, pourtant disponible chez certains de nos voisins européens et aux États-Unis ? L'une de ces malades témoigne de son combat pour vivre quelques mois d",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/ne-me-le-donnez-pas-dans-six-mois-des-patients-reclament-l-acces-au-nouveau-traitement-contre-le-cancer-du-pancreas_8339078.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/cAriP6vAxF60yP8C6WPIMwnXSBU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b2980d56c130832122958.jpg",
-      "date": "2026-12-21T20:46:26+00:00",
-      "date_formatted": "21 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "\"Ils l'ont laissé mourir\" : après le décès de Swann, 15 ans, aux urgences, sa mère dénonce une prise en charge défaillante",
-      "desc": "Après trois passages aux urgences en quatre jours, Swann, 15 ans, est décédé des suites d'une hémorragie provoquée par une rupture de la rate, une complication rare de la mononucléose. Sa mère dénonce des défaillances médicales. Une enquête a été ouverte à Mont-de-Marsan (Landes).",
-      "url": "https://www.franceinfo.fr/faits-divers/ils-l-ont-laisse-mourir-apres-le-deces-de-swann-15-ans-aux-urgences-sa-mere-denonce-une-prise-en-charge-defaillante_8339069.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/m-XA1E6obyVKDoKmROhsGY5uP9Q/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b297b2905c37273436597.jpg",
-      "date": "2026-12-21T20:28:53+00:00",
-      "date_formatted": "21 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "INFO RADIO FRANCE. Une patiente souffrant d'un cancer du pancréas annonce avoir déposé plainte à la CJR contre la ministre de la Santé Stéphanie Rist pour \"non-assistance à personne en péril\"",
-      "desc": "Valérie Paecht entend saisir la Cour de Justice de la République dans l'espoir d'avoir accès au Daraxonrasib, un médicament déjà développé en Allemagne, en Italie ou encore aux Etats-Unis qui rallonge l'espérance de vie des patients de six mois à plus d'un an.",
-      "url": "https://www.franceinfo.fr/societe/justice/info-radio-france-une-patiente-souffrant-d-un-cancer-du-pancreas-veut-saisir-la-cjr-contre-la-ministre-de-la-sante-stephanie-rist-pour-non-assistance-a-personne-en-peril_8339018.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/lW_6gH5LCDf8TD2dY4WP-3HEyWc/0x498:4214x2869/432x243/filters:format(jpg)/2026/01/22/maxnewsworldsix932405-6971d391c2906216470517.jpg",
-      "date": "2026-12-21T19:15:27+00:00",
-      "date_formatted": "21 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "La ministre de la Santé entend \"renforcer\" l'offre de soins en amont des urgences pour lutter contre les épidémies de grippe, Covid et bronchiolite",
-      "desc": "Face aux infections respiratoires hivernales, Stéphanie Rist a aussi insisté sur la vaccination et les gestes barrières, appelant \"chacun à la vigilance et à la responsabilité\".",
-      "url": "https://www.franceinfo.fr/sante/maladie/grippe/la-ministre-de-la-sante-entend-renforcer-l-offre-de-soins-en-amont-des-urgences-pour-lutter-contre-les-epidemies-de-grippe-covid-et-bronchiolite_8338952.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/bnwWbMnrwLN0k5vzn9t-nP66PFU/0x384:5326x3379/432x243/filters:format(jpg)/2026/12/21/6b295827871b6515360779.jpg",
-      "date": "2026-12-21T18:42:23+00:00",
-      "date_formatted": "21 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "\"Je veux la vérité pour mon fils\" : ce que l'on sait de la mort de Swann, 15 ans, aux urgences de Mont-de-Marsan",
-      "desc": "L'adolescent est mort après s'être rendu à trois reprises à l'hôpital. Selon sa mère, les équipes médicales ont diagnostiqué une angine, puis une mononucléose, avant que le garçon décède à la suite de plusieurs arrêts cardiaques.",
-      "url": "https://www.franceinfo.fr/faits-divers/je-veux-la-verite-pour-mon-fils-ce-que-l-on-sait-de-la-mort-de-swann-15-ans-aux-urgences-de-mont-de-marsan_8338374.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/J9T8Z3spz30A_7Zi4d2VfKhljYs/0x0:4182x2352/432x243/filters:format(jpg)/2026/12/21/6b2946914641c524945540.jpg",
-      "date": "2026-12-21T17:39:10+00:00",
-      "date_formatted": "21 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Plus de cas de maladie de Charcot à cause des vaccins contre la Covid-19, vraiment ?",
-      "desc": "Le nombre de cas de maladie de Charcot aurait augmenté de 30 % dans le monde depuis 2021. Avancé par un invité de l’émission C dans l’air du 11 décembre 2026, ce chiffre a depuis été repris sur les réseaux sociaux, où certains internautes mettent en cause les vaccins contre la Covid‑19. Que disent l",
-      "url": "https://presse.inserm.fr/canal-detox/plus-de-cas-de-maladie-de-charcot-a-cause-des-vaccins-contre-la-covid-19-vraiment/",
-      "image": null,
-      "date": "2026-12-21T15:31:26+00:00",
-      "date_formatted": "21 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Grippe, Covid, bronchiolite : les médecins débordés face à la multiplication des épidémies avant les fêtes de fin d'année",
-      "desc": "Alors que plusieurs maladies contagieuses circulent activement en France avant Noël et le jour de l'an, les cabinets médicaux et les services d'urgence sont sous pression. En Île-de-France, le SAMU a enregistré 34% d'appels supplémentaires le week-end des 19 et 20 décembre.",
-      "url": "https://www.franceinfo.fr/sante/maladie/grippe-covid-bronchiolite-les-medecins-debordes-face-a-la-multiplication-des-epidemies-avant-les-fetes-de-fin-d-annee_8338676.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/PF7bxMj6dNRzwSS8PjREhwvE7mQ/0x36:1347x794/432x243/filters:format(jpg)/2026/12/21/6b292e5d78f98588956827.png",
-      "date": "2026-12-21T14:50:58+00:00",
-      "date_formatted": "21 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Mortalité, symptômes, cas en Chine… Ce que l’on sait sur le coronavirus MERS",
       "desc": "Trois cas de coronavirus du syndrome respiratoire du Moyen-Orient (MERS-CoV), dont un mortel, ont été identifiés en Chine, a annoncé dimanche l’Organisation mondiale de la santé (OMS)",
       "url": "https://www.20minutes.fr/sante/4271405-20261221-mortalite-symptomes-cas-chine-sait-coronavirus-mers?at_medium=display&at_campaign=149",
@@ -160,16 +180,6 @@
       "date": "2026-12-21T13:06:16+00:00",
       "date_formatted": "21 December 2026",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "\"Je suis en colère, ils l'ont laissé mourir\" : la mère du jeune Swann, décédé à 15 ans à l'hôpital de Mont-de-Marsan, porte plainte",
-      "desc": "La mère du jeune Swann, décédé à 15 ans aux urgences de l'hôpital de Mont-de-Marsan (Landes), livre un témoignage poignant. L'adolescent avait été admis pour un simple mal de gorge. Une enquête a été ouverte.",
-      "url": "https://www.franceinfo.fr/societe/justice/je-suis-en-colere-ils-l-ont-laisse-mourir-la-mere-du-jeune-swann-decede-a-15-ans-a-l-hopital-de-mont-de-marsan-porte-plainte_8338389.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/WTBrYcEba9cE3-7ozNcv8XnH4A4/0x48:1238x745/432x243/filters:format(jpg)/2026/12/21/6b28f692bcb85767992980.jpg",
-      "date": "2026-12-21T10:51:46+00:00",
-      "date_formatted": "21 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -233,16 +243,6 @@
       "type": "science"
     },
     {
-      "title": "Maladies intestinales : « C’est très encourageant »… Ce que l’on sait sur ce nouveau médicament prometteur",
-      "desc": "Une nouvelle molécule - nommée obefazimod - a obtenu de très bons résultats contre la rectocolite hémorragique chronique (RCH) lors d’essais cliniques ; elle devrait bientôt être mise sur le marché",
-      "url": "https://www.20minutes.fr/sante/4270879-20261220-maladies-intestinales-tres-encourageant-sait-nouveau-medicament-prometteur?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/gRI-ifHgRQOxC1gO4sCxyyk/1200x768_le-medicament-obefazimod-devrait-etre-mis-sur-le-marche-francais-d-ici-deux-ans",
-      "date": "2026-12-20T07:47:36+00:00",
-      "date_formatted": "20 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Une femme de 31 ans arrive aux urgences, une odeur suspecte se dégage de son corps et les soignants s’effondrent tour à tour. Les urgences évacuées",
       "desc": "Surnommée « Toxic Lady » (femme toxique), le cas Gloria Ramirez est un des mystères médicaux les plus célèbres des années 1990. Cette Californienne a provoqué des malaises chez une vingtaine de soignants, avant de mourir.",
       "url": "https://www.futura-sciences.com/sante/actualites/corps-humain-femme-31-ans-arrive-urgences-odeur-suspecte-degage-son-corps-soignants-effondrent-tour-tour-urgences-evacuees-140333/#xtor%3DRSS-8",
@@ -298,16 +298,6 @@
       "url": "https://www.20minutes.fr/politique/4270936-20261218-presidentielle-2027-explique-systeme-soins-pays-bas-dont-veut-inspirer-lisnard?at_medium=display&at_campaign=149",
       "image": "https://img.20mn.fr/qHgIrCpSRQ6y6AKlnEj3tyk/1200x768_le-maire-de-cannes-et-president-de-l-association-des-maires-de-france-amf-david-lisnard-organise-son-premier-grand-rassemblement-pour-la-campagne-presidentielle-2027-ce-dimanche-13-decembre-2026-a-eurexpo-lyon-sous-la-banniere-de-son-mouvement-nouvelle-energie-le-candidat-s-adresse-a-une-foule-attendue-de-plus-de-12-000-a-15-000-partisans-dans-le-but-de-creer-une-dynamique-avant-les-elections-de-2027-neirdaprod-2h5a8726-credit-adrien-pictore-sipa-2612131701",
       "date": "2026-12-18T12:32:22+00:00",
-      "date_formatted": "18 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Cancer du sein : Des soutiens-gorge adaptés bientôt remboursés",
-      "desc": "Ces remboursements découlent de la loi de février 2025 visant à améliorer la prise en charge de soins et de dispositifs liés au cancer du sein. Ceux des crèmes hydratantes et de la dermopigmentation sont également attendus",
-      "url": "https://www.20minutes.fr/sante/4270869-20261218-cancer-sein-soutiens-gorge-adaptes-bientot-rembourses?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/mEZQWz4BSAC8pDWU3apINik/1200x768_illustration-mammographie-pour-le-depistage-precoce-du-cancer-du-sein-nouvelle-a-dition-de-l-evenement-octobre-rose-cette-campagne-de-sensibilisation-est-menee-chaque-annee-par-l-institut-national-du-cancer-avec-autorisation-bordeaux-france-03-10-2013-pouzet-1745-14-credit-serge-pouzet-sipa-1310031756",
-      "date": "2026-12-18T08:45:27+00:00",
       "date_formatted": "18 December 2026",
       "source": "20 Minutes Santé",
       "type": "presse"
@@ -373,16 +363,6 @@
       "type": "science"
     },
     {
-      "title": "Les parents de Morgane, décédée malgré un appel au Samu, lancent une pétition pour réformer le 15",
-      "desc": "Les parents de Morgane, morte d’une embolie pulmonaire malgré un appel au Samu, ont lancé mercredi une pétition pour réformer le 15",
-      "url": "https://www.20minutes.fr/societe/4270698-20261217-parents-morgane-decedee-malgre-appel-samu-lancent-petition-reformer-15?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/73N3DxNESZ2qTEuF0tIXGyk/1200x768_illustration-ambulance-medicale-d-urgence-du-samu-le-1er-octobre-2024-paris-hubert-thomas-illustration-samu-1-credit-thomas-hubert-sipa-2410011958",
-      "date": "2026-12-17T12:22:36+00:00",
-      "date_formatted": "17 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "« Pour vacciner contre les papillomavirus, il faut des soignants au collège toute l’année ! »",
       "desc": "Afin d’atteindre l’objectif de 80 % de couverture vaccinale fixé pour 2030 contre les HPV, responsables de plus de 7 000 cas de cancer en France chaque année, il est nécessaire de refonder la santé scolaire, appelle, dans une tribune au « Monde », l’hématologiste David Smadja.",
       "url": "https://www.lemonde.fr/sciences/article/2026/12/17/pour-vacciner-contre-les-papillomavirus-il-faut-des-soignants-au-college-toute-l-annee_6822528_1650684.html",
@@ -390,16 +370,6 @@
       "date": "2026-12-17T11:30:07+00:00",
       "date_formatted": "17 December 2026",
       "source": "Le Monde Science",
-      "type": "science"
-    },
-    {
-      "title": "Lombalgie : les femmes confrontées à un fardeau d’invalidité plus important, les chiffres sont alarmants",
-      "desc": "Une équipe internationale de chercheurs a évalué la charge mondiale des lombalgies dans 204 pays et territoires entre 1990 et 2023. Leurs travaux montrent une différence importante entre les femmes et les hommes, tant au niveau du nombre de personnes vivant avec cette pathologie, que de...",
-      "url": "https://www.futura-sciences.com/sante/actualites/mal-dos-lombalgie-femmes-confrontees-fardeau-invalidite-plus-important-chiffres-sont-alarmants-140246/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/6/b/d/6bdcd3fa88_50264892_femme-mal-dos.jpg",
-      "date": "2026-12-17T05:28:30+00:00",
-      "date_formatted": "17 December 2026",
-      "source": "Futura Santé",
       "type": "science"
     },
     {
@@ -411,16 +381,6 @@
       "date_formatted": "16 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
-    },
-    {
-      "title": "Maladie des langes bleus : le mystère de la couche qui vire à l’indigo, résolu après six décennies",
-      "desc": "Depuis plus de soixante ans, une maladie familiale intrigue les médecins. Chez les nourrissons atteints, les couches prennent une teinte bleutée, tandis que des dépôts de calcium s’accumulent dans leurs reins. Des chercheurs viennent d’en identifier la cause génétique.",
-      "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/16/maladie-des-langes-bleus-le-mystere-de-la-couche-qui-vire-a-l-indigo-resolu-apres-six-decennies_6822245_6579630.html",
-      "image": "https://img.lemde.fr/2026/12/16/69/0/847/423/644/322/60/0/4315b8a_upload-1-egjsgihljpld-maladie-des-langes-bleus.png",
-      "date": "2026-12-16T18:05:15+00:00",
-      "date_formatted": "16 December 2026",
-      "source": "Le Monde Science",
-      "type": "science"
     },
     {
       "title": "Ebola en RDC : des manifestants dénoncent la gestion de l’épidémie dans l’Est",
@@ -443,16 +403,6 @@
       "type": "presse"
     },
     {
-      "title": "Papillomavirus humains : l’Académie de médecine plaide pour la vaccination obligatoire des 11-14 ans",
-      "desc": "L’institution estime que la seule recommandation du vaccin « revient à laisser la protection contre les cancers liés aux papillomavirus humains dépendre du lieu de vie et du milieu social ». Elle rappelle qu’à ce jour « seulement 55 % des jeunes de 15 ans sont vaccinés », loin de l’objectif national",
-      "url": "https://www.lemonde.fr/sante/article/2026/12/16/papillomavirus-humains-l-academie-de-medecine-plaide-pour-la-vaccination-obligatoire-chez-les-jeunes-de-11-a-14-ans_6821995_1651302.html",
-      "image": "https://img.lemde.fr/2026/12/16/0/0/8256/4128/644/322/60/0/a8abc02_upload-1-yfrl37ekr5dj-afp-20231009-33xn334-v1-highres-francehealthvaccinationhpvpapillomaviruseducati.jpg",
-      "date": "2026-12-16T02:22:37+00:00",
-      "date_formatted": "16 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
       "title": "Une course pour rajeunir et repousser le vieillissement",
       "desc": "La start up états-unienne NeuroAge a lancé une compétition hors norme où le but est de faire baisser son âge biologique le plus possible en seulement six mois.",
       "url": "https://www.sciencesetavenir.fr/sante/une-course-pour-rajeunir-et-repousser-le-vieillissement_196855?xtor=RSS-16",
@@ -470,16 +420,6 @@
       "date": "2026-12-14T17:08:56+00:00",
       "date_formatted": "14 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
-      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
-      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
-      "image": null,
-      "date": "2026-12-11T10:08:30+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "Inserm",
       "type": "science"
     },
     {
@@ -523,16 +463,6 @@
       "type": "science"
     },
     {
-      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
-      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
-      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
-      "image": null,
-      "date": "2026-12-07T23:30:13+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
       "title": "Vieillissement : la mémoire décline de moins en moins vite",
       "desc": "Les générations plus tardives atteignent le troisième âge avec une meilleure mémoire, et celle-ci se dégrade plus lentement par la suite, repoussant le risque de démence.",
       "url": "https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684?xtor=RSS-16",
@@ -540,96 +470,6 @@
       "date": "2026-12-04T16:12:15+00:00",
       "date_formatted": "4 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
-      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
-      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
-      "image": null,
-      "date": "2026-12-04T13:43:53+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
-      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
-      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
-      "image": null,
-      "date": "2026-12-01T16:00:41+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
-      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
-      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
-      "image": null,
-      "date": "2026-11-25T23:30:19+00:00",
-      "date_formatted": "25 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
-      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
-      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
-      "image": null,
-      "date": "2026-11-24T05:00:51+00:00",
-      "date_formatted": "24 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
-      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
-      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
-      "image": null,
-      "date": "2026-11-18T15:23:56+00:00",
-      "date_formatted": "18 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
-      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
-      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
-      "image": null,
-      "date": "2026-10-23T10:21:34+00:00",
-      "date_formatted": "23 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Virus Shamonda : une première détection chez l’être humain",
-      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
-      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
-      "image": null,
-      "date": "2026-10-22T09:51:55+00:00",
-      "date_formatted": "22 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
-      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
-      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
-      "image": null,
-      "date": "2026-10-20T04:00:54+00:00",
-      "date_formatted": "20 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Soupçon de cas de peste : mode de transmission, traitements… que sait-on de cette maladie ?",
-      "desc": "Alors que le cas d’une laborantine russe qui serait décédée de la peste en Russie fait la Une de nombreux médias, que l’intérêt pour le mot-clé « peste » sur Google a été multiplié par plus de 10 en une semaine et qu’une partie de la sphère complotiste s’est emparée du sujet, Canal détox fait le poi",
-      "url": "https://presse.inserm.fr/canal-detox/soupcon-de-cas-de-peste-mode-de-transmission-traitements-que-sait-on-de-cette-maladie/",
-      "image": null,
-      "date": "2026-10-12T14:40:34+00:00",
-      "date_formatted": "12 October 2026",
-      "source": "Inserm",
       "type": "science"
     }
   ]
