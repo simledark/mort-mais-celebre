@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T22:21:24.885157+00:00",
-  "count": 53,
+  "generated_at": "2026-12-24T03:54:35.013819+00:00",
+  "count": 65,
   "articles": [
     {
       "title": "Cancer du pancréas : un traitement novateur bloqué en France",
@@ -34,7 +34,7 @@
     },
     {
       "title": "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
-      "desc": "Alors que les épidémies de grippe, de Covid et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique pour la grippe. Des « records d’appels » au 15 sont rapportés par des médecins qui y e",
+      "desc": "Alors que les épidémies de grippe, de Covid-19 et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique pour la grippe. Des « records d’appels » au 15 sont rapportés par des médecins qui ",
       "url": "https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html",
       "image": "https://img.lemde.fr/2026/12/16/170/0/5624/2812/644/322/60/0/4f28bd7_ftp-1-ehdsjhdhegyw-afp-e2qa4nr.jpg",
       "date": "2026-12-23T20:27:10+00:00",
@@ -303,6 +303,16 @@
       "type": "presse"
     },
     {
+      "title": "Plus de cas de maladie de Charcot à cause des vaccins contre la Covid-19, vraiment ?",
+      "desc": "Le nombre de cas de maladie de Charcot aurait augmenté de 30 % dans le monde depuis 2021. Avancé par un invité de l’émission C dans l’air du 11 décembre 2026, ce chiffre a depuis été repris sur les réseaux sociaux, où certains internautes mettent en cause les vaccins contre la Covid‑19. Que disent l",
+      "url": "https://presse.inserm.fr/canal-detox/plus-de-cas-de-maladie-de-charcot-a-cause-des-vaccins-contre-la-covid-19-vraiment/",
+      "image": null,
+      "date": "2026-12-21T15:31:26+00:00",
+      "date_formatted": "21 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
       "title": "Mortalité, symptômes, cas en Chine… Ce que l’on sait sur le coronavirus MERS",
       "desc": "Trois cas de coronavirus du syndrome respiratoire du Moyen-Orient (MERS-CoV), dont un mortel, ont été identifiés en Chine, a annoncé dimanche l’Organisation mondiale de la santé (OMS)",
       "url": "https://www.20minutes.fr/sante/4271405-20261221-mortalite-symptomes-cas-chine-sait-coronavirus-mers?at_medium=display&at_campaign=149",
@@ -493,6 +503,16 @@
       "type": "science"
     },
     {
+      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
+      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
+      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
+      "image": null,
+      "date": "2026-12-11T10:08:30+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
       "title": "Afghanistan : les femmes désormais interdites de vacciner contre la polio",
       "desc": "Alors qu'une nouvelle campagne de vaccination contre la poliomyélite débute en Afghanistan, le régime taliban interdit désormais aux femmes de vacciner la population. Une décision qui aura des conséquences graves pour le programme de protection des enfants contre la maladie",
       "url": "https://www.sciencesetavenir.fr/sante/en-afghanistan-une-nouvelle-interdiction-pour-les-femmes-fragilise-la-campagne-contre-la-polio_196819?xtor=RSS-16",
@@ -530,6 +550,106 @@
       "date": "2026-12-08T13:27:00+00:00",
       "date_formatted": "8 December 2026",
       "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
+      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
+      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
+      "image": null,
+      "date": "2026-12-07T23:30:13+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
+      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
+      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
+      "image": null,
+      "date": "2026-12-04T13:43:53+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
+      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
+      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
+      "image": null,
+      "date": "2026-12-01T16:00:41+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
+      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
+      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
+      "image": null,
+      "date": "2026-11-25T23:30:19+00:00",
+      "date_formatted": "25 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
+      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
+      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
+      "image": null,
+      "date": "2026-11-24T05:00:51+00:00",
+      "date_formatted": "24 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
+      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
+      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
+      "image": null,
+      "date": "2026-11-18T15:23:56+00:00",
+      "date_formatted": "18 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
+      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
+      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
+      "image": null,
+      "date": "2026-10-23T10:21:34+00:00",
+      "date_formatted": "23 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Virus Shamonda : une première détection chez l’être humain",
+      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
+      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
+      "image": null,
+      "date": "2026-10-22T09:51:55+00:00",
+      "date_formatted": "22 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
+      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
+      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
+      "image": null,
+      "date": "2026-10-20T04:00:54+00:00",
+      "date_formatted": "20 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Soupçon de cas de peste : mode de transmission, traitements… que sait-on de cette maladie ?",
+      "desc": "Alors que le cas d’une laborantine russe qui serait décédée de la peste en Russie fait la Une de nombreux médias, que l’intérêt pour le mot-clé « peste » sur Google a été multiplié par plus de 10 en une semaine et qu’une partie de la sphère complotiste s’est emparée du sujet, Canal détox fait le poi",
+      "url": "https://presse.inserm.fr/canal-detox/soupcon-de-cas-de-peste-mode-de-transmission-traitements-que-sait-on-de-cette-maladie/",
+      "image": null,
+      "date": "2026-10-12T14:40:34+00:00",
+      "date_formatted": "12 October 2026",
+      "source": "Inserm",
       "type": "science"
     }
   ]
