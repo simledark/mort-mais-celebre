@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-24T03:54:35.013819+00:00",
-  "count": 65,
+  "generated_at": "2026-12-24T12:53:37.267825+00:00",
+  "count": 47,
   "articles": [
+    {
+      "title": "\"La France de nouveau indemne\" à la grippe aviaire \"hautement pathogène\", salue Annie Genevard",
+      "desc": "La ministre de l'Agriculture annonce jeudi sur X que la France est indemne d'influenza aviaire. Un statut qui permet au pays de rouvrir certains marchés à l'international, alors qu'aucun foyer n'a été détecté depuis fin novembre.",
+      "url": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/la-france-de-nouveau-indemne-a-la-grippe-aviaire-hautement-pathogene-salue-annie-genevard_8342690.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/ErWyom0EfO5I8Wv6RzI74RBmn-c/0x23:4368x2480/432x243/filters:format(jpg)/2026/12/24/6b2cf121a9261057606885.jpg",
+      "date": "2026-12-24T11:28:46+00:00",
+      "date_formatted": "24 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "15 ans avant le diagnostic, une prise de sang portait déjà la trace de ce cancer masculin, révèle une étude",
+      "desc": "Et si une simple prise de sang pouvait révéler un risque de cancer de la prostate 15 ans avant le diagnostic ? C'est la piste sérieuse qu'ouvre une étude publiée dans la revue European Urology. Douze protéines sanguines identifiées. Une fenêtre d'anticipation inédite.",
+      "url": "https://www.futura-sciences.com/sante/actualites/cancer-prostate-15-ans-avant-diagnostic-prise-sang-portait-deja-trace-ce-cancer-masculin-revele-etude-k8p9-140423/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/4/7/1/4714bae255_50265126_cancer-prostate-prise-sang.jpg",
+      "date": "2026-12-24T10:00:00+00:00",
+      "date_formatted": "24 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Infanticide à Pantin : l’une des jumelles défenestrée est morte, l’ex-compagnon de leur mère placé en garde à vue",
+      "desc": "L’une des deux petites, jetées du troisième étage d’un immeuble dans la commune de Seine-Saint-Denis, est morte, a annoncé le parquet de Bobigny jeudi matin. L’auteur, tabassé par des témoins après son geste, a été hospitalisé, grièvement blessé.",
+      "url": "https://www.liberation.fr/societe/police-justice/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-20261223_KBM4HJKLHZHAFIR6WWRDSYMPIY/",
+      "image": null,
+      "date": "2026-12-24T08:31:14+00:00",
+      "date_formatted": "24 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Papillomavirus : tabou sexuel, défiance vaccinale, frilosité politique... Comment la France est devenue «la risée de l’Europe»",
+      "desc": "La France accuse un retard majeur dans sa lutte contre le HPV. Chaque année, pourtant, il induit 7 130 cancers et 130 000 autres affections, allant des verrues anogénitales aux lésions précancéreuses.",
+      "url": "https://www.liberation.fr/societe/sante/papillomavirus-faible-vaccination-tabou-sexuel-frilosite-politique-pourquoi-la-france-est-devenue-la-risee-de-leurope-20261224_QWVUAKLTLFD43A4D465TSN4EOE/",
+      "image": null,
+      "date": "2026-12-24T06:38:00+00:00",
+      "date_formatted": "24 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Virus hivernaux, diagnostic IA, panique après repas… Pourquoi les urgences risquent d’être saturées à Noël ?",
+      "desc": "À l’heure où les tables s’habillent d’huîtres, de bûches et de bouteilles, les services d’urgence retiennent leur souffle. Entre épidémies de grippe et de Covid, excès festif et conseils IA, le risque de saturation est bien réel",
+      "url": "https://www.20minutes.fr/sante/4271581-20261224-virus-hivernaux-diagnostic-ia-panique-apres-repas-pourquoi-urgences-risquent-etre-saturees-noel?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/zdiUwZqzTmGNmnSKwL4JGCk/1200x768_service-des-urgences-de-l-hopital-saint-antoine-de-l-aphp-service-des-urgences-de-l-hopital-saint-antoine-de-l-aphp-paris-le-08-01-2026-sebaphoto-seba0532-credit-seba-sipa-2601090831",
+      "date": "2026-12-24T06:02:36+00:00",
+      "date_formatted": "24 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "La solitude augmente le risque de maladies cardiovasculaires, alerte une étude canadienne",
+      "desc": "Selon cette étude scientifique publiée dans le \"Canadian journal of cardiology\", l'isolement social augmente le risque d'accident vasculaire cérébral de 32% et ainsi que de 50% celui de décès toutes causes confondues.",
+      "url": "https://www.franceinfo.fr/sante/la-solitude-augmente-le-risque-de-maladies-cardiovasculaires-alerte-une-etude-canadienne_8342087.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/1-HrZvmqmd8c7dyzEKoud3Q3yBo/0x142:2446x1521/432x243/filters:format(jpg)/2021/05/26/phpJ7JdJ4.jpg",
+      "date": "2026-12-24T06:00:04+00:00",
+      "date_formatted": "24 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
     {
       "title": "Cancer du pancréas : un traitement novateur bloqué en France",
       "desc": "Disponible en Allemagne, en Italie, en Autriche, mais pas en France ! Pourquoi le Rasonque, un médicament novateur pour lutter contre le cancer du pancréas, n’est toujours accessible pour les patients français ? Il permettrait de multiplier l’espérance de vie des malades par deux. Pour eux, chaque m",
@@ -13,26 +73,6 @@
       "type": "presse"
     },
     {
-      "title": "Mort de Clint Eastwood : «Il occupait une place tout à fait unique dans l’histoire du cinéma», salue Martin Scorsese",
-      "desc": "L’acteur et cinéaste aux plus de cent films est mort mardi 22 décembre. Il avait 96 ans.",
-      "url": "https://www.liberation.fr/culture/cinema/en-direct-mort-de-clint-eastwood-un-geant-dhollywood-sen-est-alle-20261223_K5K53S3XBZEZVEZGH7GX55KPPQ/",
-      "image": null,
-      "date": "2026-12-23T20:57:39+00:00",
-      "date_formatted": "23 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Clint Eastwood, Marie Colmant et moi : la photo souvenir cannoise de Gérard Lefort",
-      "desc": "L’ancien critique de «Libération», qui a rencontré en 1990 la star venue défendre «Chasseur blanc, cœur noir» sur la Croisette, revient sur un entretien mémorable avec sa collègue et complice, immortalisé par un tirage de portrait à trois.",
-      "url": "https://www.liberation.fr/culture/cinema/clint-eastwood-marie-colmant-et-moi-la-photo-souvenir-cannoise-de-gerard-lefort-20261223_ZCDQLH56NJAQ5E5E5PIZHNLSA4/",
-      "image": null,
-      "date": "2026-12-23T20:39:00+00:00",
-      "date_formatted": "23 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
       "title": "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
       "desc": "Alors que les épidémies de grippe, de Covid-19 et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique pour la grippe. Des « records d’appels » au 15 sont rapportés par des médecins qui ",
       "url": "https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html",
@@ -40,66 +80,6 @@
       "date": "2026-12-23T20:27:10+00:00",
       "date_formatted": "23 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "El Niño au Pérou : 54 morts dans une nouvelle coulée de boue dans les Andes",
-      "desc": "Le dernier bilan de ce mercredi 23 décembre fait également état de 60 disparus. La semaine dernière, une coulée de boue dans une autre province andine a fait au moins 19 morts.",
-      "url": "https://www.liberation.fr/international/amerique/el-nino-au-perou-54-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-20261223_DDQ3MABEV5D4PBO3CCRQKBNBLM/",
-      "image": null,
-      "date": "2026-12-23T20:11:26+00:00",
-      "date_formatted": "23 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Clint Eastwood, le masque et l’aplomb",
-      "desc": "Au-delà de son rictus mythique, le cinéaste, mort mardi 22 décembre à 96 ans, en imposait par la complexité de ses interrogations morales.",
-      "url": "https://www.liberation.fr/culture/cinema/clint-eastwood-le-masque-et-laplomb-20261223_UFU5ZJHUU5G5NBCDIBHV2OVCTA/",
-      "image": null,
-      "date": "2026-12-23T19:09:20+00:00",
-      "date_formatted": "23 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Vieillesse, mort et éternel retour : Clint Eastwood, une étoile aînée",
-      "desc": "Le cinéaste a construit au fil des décennies une œuvre hantée par le temps qui passe, où le rêve américain se fissure à mesure que son corps s’efface.",
-      "url": "https://www.liberation.fr/culture/cinema/vieillesse-mort-et-eternel-retour-clint-eastwood-une-etoile-ainee-20261223_H3D7HGTU3VDSLNHX2IWZO4CM5A/",
-      "image": null,
-      "date": "2026-12-23T19:03:05+00:00",
-      "date_formatted": "23 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Mort de Clint Eastwood : un farouche conservateur de la nature",
-      "desc": "Sensible au bien-être animal et à la beauté des paysages, le «cow-boy végétarien» a racheté des terres en Californie pour les préserver de projets immobiliers.",
-      "url": "https://www.liberation.fr/environnement/biodiversite/mort-de-clint-eastwood-un-farouche-conservateur-de-la-nature-20261223_32BQYLEF5BGN5FWVTH7Y5REB3M/",
-      "image": null,
-      "date": "2026-12-23T18:39:03+00:00",
-      "date_formatted": "23 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Mort de Clint Eastwood : de «Bronco Billy» à «Juré n°2», cinq grands films à la marge",
-      "desc": "Parce qu’il n’y a pas qu’«Impitoyable» ou «Sur la route de Madison» dans la vie, «Libé» met en avant une poignée de trésors plus discrets.",
-      "url": "https://www.liberation.fr/culture/cinema/mort-de-clint-eastwood-de-bronco-billy-a-jure-n2-cinq-grands-films-a-la-marge-20261223_3NON2BSPMVDFZK7GIZSIBZBRRM/",
-      "image": null,
-      "date": "2026-12-23T18:28:32+00:00",
-      "date_formatted": "23 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "«La brutalité du Kremlin s’étale au grand jour» : 18 morts dans des bombardements russes à quelques heures de la trêve de Noël",
-      "desc": "Des attaques de missiles sur Kyiv, notamment sur le siège de la CICR, et dans d’autres régions ont endommagé des infrastructures et fait de nombreuses victimes ce mercredi 23 décembre. Un cessez-le-feu de deux jours doit commencer à 22 heures.",
-      "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-dix-morts-dans-des-bombardements-russes-a-quelques-heures-de-la-treve-de-noel-20261223_CICXWQ745JBRRKDFZISZIFTCVA/",
-      "image": null,
-      "date": "2026-12-23T18:12:42+00:00",
-      "date_formatted": "23 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -293,26 +273,6 @@
       "type": "presse"
     },
     {
-      "title": "\"Ne me le donnez pas dans six mois\" : des patients réclament l'accès au nouveau traitement contre le cancer du pancréas",
-      "desc": "Les malades du cancer du pancréas sont en colère et dans l'incompréhension. Pourquoi n'ont-ils pas encore accès au nouveau traitement révolutionnaire, pourtant disponible chez certains de nos voisins européens et aux États-Unis ? L'une de ces malades témoigne de son combat pour vivre quelques mois d",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/ne-me-le-donnez-pas-dans-six-mois-des-patients-reclament-l-acces-au-nouveau-traitement-contre-le-cancer-du-pancreas_8339078.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/cAriP6vAxF60yP8C6WPIMwnXSBU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b2980d56c130832122958.jpg",
-      "date": "2026-12-21T20:46:26+00:00",
-      "date_formatted": "21 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Plus de cas de maladie de Charcot à cause des vaccins contre la Covid-19, vraiment ?",
-      "desc": "Le nombre de cas de maladie de Charcot aurait augmenté de 30 % dans le monde depuis 2021. Avancé par un invité de l’émission C dans l’air du 11 décembre 2026, ce chiffre a depuis été repris sur les réseaux sociaux, où certains internautes mettent en cause les vaccins contre la Covid‑19. Que disent l",
-      "url": "https://presse.inserm.fr/canal-detox/plus-de-cas-de-maladie-de-charcot-a-cause-des-vaccins-contre-la-covid-19-vraiment/",
-      "image": null,
-      "date": "2026-12-21T15:31:26+00:00",
-      "date_formatted": "21 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
       "title": "Mortalité, symptômes, cas en Chine… Ce que l’on sait sur le coronavirus MERS",
       "desc": "Trois cas de coronavirus du syndrome respiratoire du Moyen-Orient (MERS-CoV), dont un mortel, ont été identifiés en Chine, a annoncé dimanche l’Organisation mondiale de la santé (OMS)",
       "url": "https://www.20minutes.fr/sante/4271405-20261221-mortalite-symptomes-cas-chine-sait-coronavirus-mers?at_medium=display&at_campaign=149",
@@ -433,16 +393,6 @@
       "type": "science"
     },
     {
-      "title": "Présidentielle 2027 : On vous explique le système de soins aux Pays-Bas dont veut s’inspirer David Lisnard",
-      "desc": "L’idée est de laisser les assurés choisir leur compagnie d’assurances, laquelle doit proposer un panier de soin minimum encadré et mettre en concurrence la Sécurité sociale, ou du moins l’assurance maladie",
-      "url": "https://www.20minutes.fr/politique/4270936-20261218-presidentielle-2027-explique-systeme-soins-pays-bas-dont-veut-inspirer-lisnard?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/qHgIrCpSRQ6y6AKlnEj3tyk/1200x768_le-maire-de-cannes-et-president-de-l-association-des-maires-de-france-amf-david-lisnard-organise-son-premier-grand-rassemblement-pour-la-campagne-presidentielle-2027-ce-dimanche-13-decembre-2026-a-eurexpo-lyon-sous-la-banniere-de-son-mouvement-nouvelle-energie-le-candidat-s-adresse-a-une-foule-attendue-de-plus-de-12-000-a-15-000-partisans-dans-le-but-de-creer-une-dynamique-avant-les-elections-de-2027-neirdaprod-2h5a8726-credit-adrien-pictore-sipa-2612131701",
-      "date": "2026-12-18T12:32:22+00:00",
-      "date_formatted": "18 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "« J’ai un peu lâché, mais pas complètement » : dans le Limousin, une ferme offre aux paysans épuisés une journée de répit",
       "desc": "Au sud-est de Limoges, une agricultrice propose une journée de soins pour ses consœurs et confrères… Dans sa « ferme bien-être », des agriculteurs réapprennent à écouter ce corps, première victime d’un métier en souffrance, particulièrement touché par les suicides.",
       "url": "https://www.lemonde.fr/m-perso/article/2026/12/18/j-ai-un-peu-lache-mais-pas-completement-dans-le-limousin-une-ferme-offre-aux-paysans-epuises-une-journee-de-repit_6822765_4497916.html",
@@ -451,16 +401,6 @@
       "date_formatted": "18 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
-    },
-    {
-      "title": "Le microbiote accélère-t-il le vieillissement cérébral ? Deux molécules intestinales seraient potentiellement impliquées dans Parkinson et Alzheimer",
-      "desc": "Des chercheurs de l’université Stanford ont identifié deux molécules produites par le microbiote intestinal dont le taux sanguin augmente avec l’âge. Elles pourraient affecter le fonctionnement de notre cerveau.",
-      "url": "https://www.futura-sciences.com/sante/actualites/microbiotes-microbiote-accelere-t-il-vieillissement-cerebral-deux-molecules-intestinales-seraient-potentiellement-impliquees-parkinson-alzheimer-140264/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/2/4/2/242e6365f0_50264958_lien-cerveaumicrobiote.jpg",
-      "date": "2026-12-18T05:28:45+00:00",
-      "date_formatted": "18 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
     },
     {
       "title": "L’iboga, la drogue gabonaise qui intéresse la recherche mondiale",
@@ -503,16 +443,6 @@
       "type": "science"
     },
     {
-      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
-      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
-      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
-      "image": null,
-      "date": "2026-12-11T10:08:30+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
       "title": "Afghanistan : les femmes désormais interdites de vacciner contre la polio",
       "desc": "Alors qu'une nouvelle campagne de vaccination contre la poliomyélite débute en Afghanistan, le régime taliban interdit désormais aux femmes de vacciner la population. Une décision qui aura des conséquences graves pour le programme de protection des enfants contre la maladie",
       "url": "https://www.sciencesetavenir.fr/sante/en-afghanistan-une-nouvelle-interdiction-pour-les-femmes-fragilise-la-campagne-contre-la-polio_196819?xtor=RSS-16",
@@ -540,116 +470,6 @@
       "date": "2026-12-10T13:52:14+00:00",
       "date_formatted": "10 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "RDC : l'escalade de la violence rend \"presque impossible\" la lutte contre Ebola",
-      "desc": "Avec la recrudescence des affrontements en République démocratique du Congo, le contrôle de l'épidémie d'Ebola devient très difficile. A tel point que si le conflit ne cesse pas, contenir le virus deviendra vite \"impossible\" alerte l'OMS",
-      "url": "https://www.sciencesetavenir.fr/sante/rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola_196706?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/06/cover-r4x3w1200-6b1552417aec4-7dea13e362c77a6c2d8c3c32916726fdc8bd8104-jpg.jpg",
-      "date": "2026-12-08T13:27:00+00:00",
-      "date_formatted": "8 December 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
-      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
-      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
-      "image": null,
-      "date": "2026-12-07T23:30:13+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
-      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
-      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
-      "image": null,
-      "date": "2026-12-04T13:43:53+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
-      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
-      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
-      "image": null,
-      "date": "2026-12-01T16:00:41+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
-      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
-      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
-      "image": null,
-      "date": "2026-11-25T23:30:19+00:00",
-      "date_formatted": "25 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
-      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
-      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
-      "image": null,
-      "date": "2026-11-24T05:00:51+00:00",
-      "date_formatted": "24 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
-      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
-      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
-      "image": null,
-      "date": "2026-11-18T15:23:56+00:00",
-      "date_formatted": "18 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
-      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
-      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
-      "image": null,
-      "date": "2026-10-23T10:21:34+00:00",
-      "date_formatted": "23 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Virus Shamonda : une première détection chez l’être humain",
-      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
-      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
-      "image": null,
-      "date": "2026-10-22T09:51:55+00:00",
-      "date_formatted": "22 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
-      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
-      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
-      "image": null,
-      "date": "2026-10-20T04:00:54+00:00",
-      "date_formatted": "20 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Soupçon de cas de peste : mode de transmission, traitements… que sait-on de cette maladie ?",
-      "desc": "Alors que le cas d’une laborantine russe qui serait décédée de la peste en Russie fait la Une de nombreux médias, que l’intérêt pour le mot-clé « peste » sur Google a été multiplié par plus de 10 en une semaine et qu’une partie de la sphère complotiste s’est emparée du sujet, Canal détox fait le poi",
-      "url": "https://presse.inserm.fr/canal-detox/soupcon-de-cas-de-peste-mode-de-transmission-traitements-que-sait-on-de-cette-maladie/",
-      "image": null,
-      "date": "2026-10-12T14:40:34+00:00",
-      "date_formatted": "12 October 2026",
-      "source": "Inserm",
       "type": "science"
     }
   ]
