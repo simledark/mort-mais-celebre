@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-25T12:45:00.770730+00:00",
-  "count": 69,
+  "generated_at": "2026-12-25T22:15:19.543200+00:00",
+  "count": 74,
   "articles": [
+    {
+      "title": "Le nouveau traitement contre le cancer du pancréas sera disponible \"début janvier\" si la Haute Autorité de Santé donne \"son feu vert\", explique la ministre de la Santé",
+      "desc": "Stéphanie Rist rappelle que le laboratoire \"a refusé\" dans un premier temps de demander un accès précoce, préférant la procédure classique.",
+      "url": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/gL7WXojO_U775xKKjfMiPPep6zU/0x428:8192x5036/432x243/filters:format(jpg)/2023/08/09/64d34a941ec71_000-338n2bw.jpg",
+      "date": "2026-12-25T18:59:52+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Athlétisme : mort à 28 ans du sprinteur sud-africain Clarence Munyai",
+      "desc": "Le sportif détenait le record national du 200 mètres depuis mars 2018. La Fédération sud-africaine d’athlétisme a annoncé la nouvelle ce vendredi 25 décembre, sans en préciser la cause.",
+      "url": "https://www.liberation.fr/sports/athletisme-mort-a-28-ans-du-sprinteur-sud-africain-clarence-munyai-20261225_AN3J6ASRMBCVJBPIJKMGTJPKUM/",
+      "image": null,
+      "date": "2026-12-25T18:49:51+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "El Niño au Pérou : un nouveau bilan de 73 morts dans la coulée de boue à San Gabán",
+      "desc": "Le dernier bilan de ce vendredi 25 décembre fait également état d’une soixantaine de disparus dans les Andes. La semaine dernière, une coulée de boue dans une autre province andine a fait au moins 19 morts.",
+      "url": "https://www.liberation.fr/international/amerique/el-nino-au-perou-54-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-20261223_DDQ3MABEV5D4PBO3CCRQKBNBLM/",
+      "image": null,
+      "date": "2026-12-25T18:47:05+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Val-de-Marne : une fusillade à Villejuif fait un mort et un blessé en pleine rue",
+      "desc": "Trois personnes ont pris la fuite après les faits qui se sont déroulés rue Youri-Gagarine ce vendredi 25 décembre. La piste d’un règlement de comptes lié au trafic de drogue est étudiée. La police judiciaire a été saisie.",
+      "url": "https://www.liberation.fr/societe/police-justice/val-de-marne-une-fusillade-a-villejuif-fait-un-mort-et-un-blesse-en-pleine-rue-20261225_KNCKYSC72FBOVC7DOQQDTGSZZA/",
+      "image": null,
+      "date": "2026-12-25T18:38:33+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Cancer du pancréas : «Je suis la plus heureuse du monde», le combat victorieux de Valérie Paecht pour l’accès au Rasonque",
+      "desc": "Emmanuel Macron avait annoncé, jeudi, que le laboratoire américain acceptait de déposer une demande d’accès précoce à son traitement en France. La mobilisation de cette Varoise de 65 ans devrait permettre à des milliers de patients de bénéficier du médicament.",
+      "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/",
+      "image": null,
+      "date": "2026-12-25T18:16:09+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Epidémies de grippe et de Covid : oui au vaccin et aux arrêts de travail",
+      "desc": "Christian Lehmann est médecin et écrivain. Pour «Libération», il tient la chronique d’une société touchée par les crises sanitaires et du service public. Aujourd’hui, il appelle à ne pas prendre à la légère les virus respiratoires qui circulent activement en cette fin d’année.",
+      "url": "https://www.liberation.fr/societe/sante/epidemies-de-grippe-et-de-covid-oui-au-vaccin-et-aux-arrets-de-travail-20261225_AREYSKIIYZHXPPOPKBCSOIHZQA/",
+      "image": null,
+      "date": "2026-12-25T17:40:56+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Deux personnes meurent noyées à Ploemeur, près de Lorient, la veille de Noël",
+      "desc": "Une femme de 54 ans, happée par une vague sur la plage des Kaolins, ainsi qu’un jeune promeneur de 26 ans qui tentait de lui porter secours, sont morts jeudi 24 décembre dans l’après-midi.",
+      "url": "https://www.liberation.fr/societe/deux-personnes-meurent-noyees-a-ploemeur-pres-de-lorient-20261225_GGJ7TFAAXNCQ3E7H4KJIWL6VXE/",
+      "image": null,
+      "date": "2026-12-25T16:52:49+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Le fleuve Paraguay atteint un niveau record à Asunción du fait des pluies liées à El Niño, le bilan humain s’alourdit",
+      "desc": "Au moment où les inondations ont déjà fait 28 morts dans ce pays d’Amérique du Sud depuis le 8 décembre, le niveau relevé dans la capitale jeudi 24 décembre a dépassé d’un centimètre les 9,01 mètres enregistrés en mai 1983.",
+      "url": "https://www.liberation.fr/international/amerique/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino-20261225_2A2QZJGKXZAPZA5LTDYJTLZPBM/",
+      "image": null,
+      "date": "2026-12-25T16:51:44+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "L'accès accéléré au nouveau traitement contre le cancer du pancréas est une \"avancée majeure\", souligne une oncologue",
+      "desc": "La professeure Cindy Neuzillet et oncologue à l’hôpital Paul-Brousse à Villejuif (Val-de-Marne) explique que le Rasonque est \"la première génération d'une nouvelle ère de traitements\".",
+      "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-une-avancee-majeure-souligne-une-oncologue_8344424.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/5MNvmF0C3ABcGdWH4yD9G84VW50/432x243/filters:format(jpg)/2026/11/19/6afe8266c1737881644682.jpg",
+      "date": "2026-12-25T15:47:58+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Mort de la cinéaste hongroise Márta Mészáros, conteuse de destins féminins sous l’ère soviétique",
+      "desc": "Ours d’or à Berlin en 1975, la cinéaste laisse derrière elle une œuvre critique des fausses valeurs de la famille, du couple et d’un régime politique dévoyé. La Cinémathèque française lui avait consacré une rétrospective en début d’année. Elle avait 95 ans.",
+      "url": "https://www.liberation.fr/culture/cinema/mort-de-la-cineaste-hongroise-marta-meszaros-conteuse-de-destins-feminins-sous-lere-sovietique-20261225_W3ONFKUL3NCIDB5V4R6UFHJ5HU/",
+      "image": null,
+      "date": "2026-12-25T15:02:07+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+      "desc": "A la veille de Noël, la capitale congolaise a connu des glissements de terrain, des débordements de rivières et des bâtiments effondrés. L’urbanisation anarchique, le manque d’infrastructures et la crise climatique rendent le pays vulnérable aux phénomènes extrêmes.",
+      "url": "https://www.liberation.fr/international/afrique/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-20261225_VZCHWXDA3FDJZCFC26HGEX2J7I/",
+      "image": null,
+      "date": "2026-12-25T14:53:05+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
     {
       "title": "Rasonque : un médicament qui redonne espoir aux personnes atteintes du cancer du pancréas",
       "desc": "“On passera peut-être encore plein d'autres Noëls ensemble”. Pour Valérie Paecht, l'arrivée du Rasonque en France est un miracle. Après l'intervention d'Emmanuel Macron, ce traitement capable de doubler la survie globale des malades sera enfin accessible dès janvier prochain.",
@@ -30,46 +140,6 @@
       "date": "2026-12-25T11:27:59+00:00",
       "date_formatted": "25 December 2026",
       "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Cancer du pancréas : l’accès au Rasonque, «c’est le plus beau cadeau de Noël que j’ai pu recevoir», se réjouit Valérie Paecht",
-      "desc": "Ce vendredi 25 décembre, la patiente de 65 ans a exprimé sa joie sur France Info. Jeudi, Emmanuel Macron avait annoncé que le laboratoire américain acceptait de déposer une demande d’accès précoce à son traitement en France.",
-      "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/",
-      "image": null,
-      "date": "2026-12-25T11:06:10+00:00",
-      "date_formatted": "25 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Deux personnes meurent noyées à Ploemeur, près de Lorient",
-      "desc": "Une femme d’une quarantaine d’années, happée par une vague sur la plage des Kaolins, ainsi qu’un jeune promeneur de 25 ans qui tentait de lui porter secours, sont morts jeudi 24 décembre dans l’après-midi.",
-      "url": "https://www.liberation.fr/societe/deux-personnes-meurent-noyees-a-ploemeur-pres-de-lorient-20261225_GGJ7TFAAXNCQ3E7H4KJIWL6VXE/",
-      "image": null,
-      "date": "2026-12-25T10:59:00+00:00",
-      "date_formatted": "25 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Epidémie de bronchiolite : cet hiver, des tout-petits mieux immunisés mais des hôpitaux encore éprouvés",
-      "desc": "Depuis l’automne, 94 nourrissons ont été admis en réanimation, soit deux fois moins que l’an dernier à la même période. Mais d’autres virus circulent, mettant les services d’urgences pédiatriques localement sous tension.",
-      "url": "https://www.liberation.fr/societe/sante/epidemie-de-bronchiolite-cet-hiver-des-tout-petits-mieux-immunises-mais-des-hopitaux-encore-eprouves-20261225_O6QOKJMES5ACHLCE5MO3VFMS7M/",
-      "image": null,
-      "date": "2026-12-25T10:37:25+00:00",
-      "date_formatted": "25 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "«On est obligés de trouver des palliatifs» : après les blocages des lycées, des élèves se tournent vers le soutien scolaire pour combler le retard",
-      "desc": "Conséquence du mouvement de contestation, certains lycéens n’ont pas eu cours pendant plus de deux mois. Leurs parents n’hésitent pas à les inscrire dans des stages intensifs, et payants, durant les vacances de Noël. Mais des solutions gratuites existent aussi.",
-      "url": "https://www.liberation.fr/societe/education/on-est-obliges-de-trouver-des-palliatifs-apres-les-blocages-des-lycees-des-eleves-se-tournent-vers-le-soutien-scolaire-pour-combler-le-retard-20261225_VA6VGE5XWNGYTOBX5T7NCBBS5I/",
-      "image": null,
-      "date": "2026-12-25T09:53:08+00:00",
-      "date_formatted": "25 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -260,16 +330,6 @@
       "date": "2026-12-23T08:32:24+00:00",
       "date_formatted": "23 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "La circulation de la grippe, du Covid-19 et de la bronchiolite continue de s'intensifier avant les fêtes, à des niveaux similaires qu'en 2025",
-      "desc": "Quatre ans après une triple épidémie sévère en France, les trois virus circulent de nouveau en parallèle, avec notamment un Covid-19 plus tardif que la saison précédente, mais d'ampleur bien moindre qu'avant 2025.",
-      "url": "https://www.franceinfo.fr/sante/maladie/grippe/la-grippe-le-covid-19-et-la-bronchiolite-continuent-de-monter-avant-les-fetes-a-des-niveaux-similaires-qu-en-2025_8340983.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/nUWkKDgeLkpGf1BJumUBDHPdrtg/0x38:1200x713/432x243/filters:format(jpg)/2026/12/23/6b2b78a5f35c0008139913.jpg",
-      "date": "2026-12-23T08:31:17+00:00",
-      "date_formatted": "23 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -519,16 +579,6 @@
       "image": "https://img.lemde.fr/2026/12/07/1957/0/3857/1928/644/322/60/0/08c9e08_upload-1-ogjgzrgpyzf5-paulinegauer-lemonde-re-pitagriculteurs-49.jpg",
       "date": "2026-12-18T06:00:10+00:00",
       "date_formatted": "18 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "L’iboga, la drogue gabonaise qui intéresse la recherche mondiale",
-      "desc": "Les racines de ce petit arbuste d’Afrique centrale, hallucinogènes à forte dose, sont consommées depuis des siècles au Gabon. La molécule intéresse la recherche dans la lutte contre la dépendance, au point que les Etats-Unis ont annoncé plusieurs financements en 2026, poussant le Gabon à interdire l",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/17/l-iboga-la-drogue-gabonaise-qui-interesse-la-recherche-mondiale_6822601_3212.html",
-      "image": "https://img.lemde.fr/2026/12/15/584/0/7008/3504/644/322/60/0/731fdf2_upload-1-opqr4cehvtsn-afp-20250505-37xw64v-v1-highres-gabonhealthpharmaceuticalritual.jpg",
-      "date": "2026-12-17T18:30:09+00:00",
-      "date_formatted": "17 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
     },
