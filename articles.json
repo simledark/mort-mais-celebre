@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-25T03:40:22.337987+00:00",
-  "count": 67,
+  "generated_at": "2026-12-25T12:45:00.770730+00:00",
+  "count": 69,
   "articles": [
+    {
+      "title": "Rasonque : un médicament qui redonne espoir aux personnes atteintes du cancer du pancréas",
+      "desc": "“On passera peut-être encore plein d'autres Noëls ensemble”. Pour Valérie Paecht, l'arrivée du Rasonque en France est un miracle. Après l'intervention d'Emmanuel Macron, ce traitement capable de doubler la survie globale des malades sera enfin accessible dès janvier prochain.",
+      "url": "https://www.franceinfo.fr/sante/rasonque-un-traitement-qui-redonne-espoir-aux-personnes-atteintes-du-cancer-du-pancreas_8344214.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/A1YPESE2WzSYL6jCE73LmCqbmaw/0x13:1287x737/432x243/filters:format(jpg)/2026/12/25/6b2e4f7ee0b9a946865055.jpg",
+      "date": "2026-12-25T12:12:25+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "\"Je n'arrive pas à réaliser\" : la joie d'une patiente atteinte d'un cancer du pancréas après l'autorisation du Rasonque",
+      "desc": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque. C'est Emmanuel Macron qui annoncé la nouvelle, le 24 décembre. Ce médicament permet de doubler l'espérance de vie des malades atteints d'un cancer du pancréas.",
+      "url": "https://www.franceinfo.fr/sante/je-n-arrive-pas-a-realiser-la-joie-d-une-patiente-atteinte-d-un-cancer-du-pancreas-apres-l-autorisation-du-rasonque_8344163.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/IQxltNMdxK5d-6kgkuFK-BSRBA8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/25/6b2e44c2b22a8537288632.jpg",
+      "date": "2026-12-25T12:00:02+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Cancer du pancréas : l'association Espoir Pancréas \"très confiante\" pour avoir \"des avancées importantes dans le courant\" de l'année 2027",
+      "desc": "Le président de la République a annoncé jeudi que la France avait obtenu du laboratoire qui commercialise un traitement contre le cancer du pancréas sous le nom de Rasonque un \"engagement pour un accès accéléré\" dans le pays.",
+      "url": "https://www.franceinfo.fr/sante/cancer/cancer-du-pancreas-l-association-espoir-pancreas-tres-confiante-pour-avoir-des-avancees-importantes-dans-le-courant-de-l-annee-2027_8344139.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/MaAcE_dXIvMNK8i_LGYV_JRrhx0/0x53:1024x629/432x243/filters:format(jpg)/2026/12/25/6b2e4478ddbf8802408805.jpg",
+      "date": "2026-12-25T11:27:59+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Cancer du pancréas : l’accès au Rasonque, «c’est le plus beau cadeau de Noël que j’ai pu recevoir», se réjouit Valérie Paecht",
+      "desc": "Ce vendredi 25 décembre, la patiente de 65 ans a exprimé sa joie sur France Info. Jeudi, Emmanuel Macron avait annoncé que le laboratoire américain acceptait de déposer une demande d’accès précoce à son traitement en France.",
+      "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/",
+      "image": null,
+      "date": "2026-12-25T11:06:10+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Deux personnes meurent noyées à Ploemeur, près de Lorient",
+      "desc": "Une femme d’une quarantaine d’années, happée par une vague sur la plage des Kaolins, ainsi qu’un jeune promeneur de 25 ans qui tentait de lui porter secours, sont morts jeudi 24 décembre dans l’après-midi.",
+      "url": "https://www.liberation.fr/societe/deux-personnes-meurent-noyees-a-ploemeur-pres-de-lorient-20261225_GGJ7TFAAXNCQ3E7H4KJIWL6VXE/",
+      "image": null,
+      "date": "2026-12-25T10:59:00+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Epidémie de bronchiolite : cet hiver, des tout-petits mieux immunisés mais des hôpitaux encore éprouvés",
+      "desc": "Depuis l’automne, 94 nourrissons ont été admis en réanimation, soit deux fois moins que l’an dernier à la même période. Mais d’autres virus circulent, mettant les services d’urgences pédiatriques localement sous tension.",
+      "url": "https://www.liberation.fr/societe/sante/epidemie-de-bronchiolite-cet-hiver-des-tout-petits-mieux-immunises-mais-des-hopitaux-encore-eprouves-20261225_O6QOKJMES5ACHLCE5MO3VFMS7M/",
+      "image": null,
+      "date": "2026-12-25T10:37:25+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "«On est obligés de trouver des palliatifs» : après les blocages des lycées, des élèves se tournent vers le soutien scolaire pour combler le retard",
+      "desc": "Conséquence du mouvement de contestation, certains lycéens n’ont pas eu cours pendant plus de deux mois. Leurs parents n’hésitent pas à les inscrire dans des stages intensifs, et payants, durant les vacances de Noël. Mais des solutions gratuites existent aussi.",
+      "url": "https://www.liberation.fr/societe/education/on-est-obliges-de-trouver-des-palliatifs-apres-les-blocages-des-lycees-des-eleves-se-tournent-vers-le-soutien-scolaire-pour-combler-le-retard-20261225_VA6VGE5XWNGYTOBX5T7NCBBS5I/",
+      "image": null,
+      "date": "2026-12-25T09:53:08+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Les urgences s'apprêtent à accueillir les traditionnels blessés de la soirée du réveillon",
+      "desc": "Ouverture d'huîtres ratées, virus, alcool au volant... En France, les urgences se préparent à accueillir les personnes qui se sont blessées en cette soirée du jeudi 24 décembre.",
+      "url": "https://www.franceinfo.fr/decouverte/noel/les-urgences-s-appretent-a-accueillir-les-traditionnels-blesses-de-la-soiree-du-reveillon_8344043.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/ffWd_W5_1EIiYIpWsxj-RwNQgV4/0x9:1319x751/432x243/filters:format(jpg)/2026/12/25/6b2e21b05dd13139986528.jpg",
+      "date": "2026-12-25T08:57:01+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "DOCUMENT FRANCEINFO. Cancer du pancréas : l'accès au Rasonque \"est le plus beau cadeau de Noël que j'aie pu recevoir\", déclare Valérie Paecht",
+      "desc": "Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement.",
+      "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/kXdyEE07U2hZMINYZ78AmbKafBw/0x529:6720x4309/432x243/filters:format(jpg)/2026/12/25/6b2e1647b705e522476966.jpg",
+      "date": "2026-12-25T08:08:50+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Après 65 ans, l'opération de la cataracte est associée à un risque de démence réduit d'environ 30 %, selon un suivi de plus de 3 000 personnes",
+      "desc": "Retrouver le plaisir de lire après une opération de la cataracte, c’est déjà beaucoup. Et si mieux voir comptait aussi pour la santé du cerveau ?",
+      "url": "https://www.futura-sciences.com/sante/actualites/yeux-apres-65-ans-operation-cataracte-associee-risque-demence-reduit-environ-30-selon-suivi-plus-3-000-personnes-prf21-140059/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/f/5/3/f53cf21efe_50265068_2-cataracte.jpg",
+      "date": "2026-12-25T07:01:53+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "« L’épidémie de grippe arrive plus tôt »… Le virus va-t-il empoisonner Noël ?",
+      "desc": "Attention à vous, vous pourriez fêter le Nouvel An sous 40 de fièvre à cause de la grippe chopée à Noël. L’épidémie annuelle est en avance avec un pic attendu pour le 8 janvier",
+      "url": "https://www.20minutes.fr/sante/4271737-20261225-epidemie-grippe-arrive-plus-tot-virus-va-empoisonner-noel?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/UgqqiXumTgyvqfkzwWFrxSk/1200x768_illustration-photo-decoration-de-noel-07allil-images-11330013-credit-mourad-allili-sipa-2212081139",
+      "date": "2026-12-25T05:02:36+00:00",
+      "date_formatted": "25 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
     {
       "title": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
       "desc": "Son cri de colère a ému la France entière : atteinte d'un cancer du pancréas, Valérie Paecht a lancé un appel lundi, dans le \"20 Heures\", pour avoir accès à un traitement révolutionnaire et vivre quelques mois supplémentaires. Elle a été entendue. Emmanuel Macron annonce ce jeudi 24 décembre qu'un a",
@@ -10,16 +120,6 @@
       "date": "2026-12-24T20:41:16+00:00",
       "date_formatted": "24 December 2026",
       "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Infanticide à Pantin : l’une des jumelles défenestrée est morte, la garde à vue de l’ex-compagnon de leur mère prolongée",
-      "desc": "L’une des enfants, jetée du troisième étage, n’a pas survécu, a annoncé le parquet de Bobigny ce jeudi 24 décembre. La même source indique au «Parisien» que le meurtrier aurait d’abord voulu projeter son ancienne conjointe par la fenêtre.",
-      "url": "https://www.liberation.fr/societe/police-justice/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-20261223_KBM4HJKLHZHAFIR6WWRDSYMPIY/",
-      "image": null,
-      "date": "2026-12-24T18:27:03+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -53,16 +153,6 @@
       "type": "presse"
     },
     {
-      "title": "Cancer du pancréas : après la plainte de Valérie Paecht, Emmanuel Macron annonce un accord avec le laboratoire du Rasonque",
-      "desc": "Le président écrit sur X que Revolution Medicines accepte de déposer une demande d’accès précoce à son traitement auprès des autorités françaises. Il pourrait être disponible en France dès janvier.",
-      "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-apres-la-plainte-de-valerie-paecht-lexecutif-accentue-sa-pression-sur-le-laboratoire-du-rasonque-20261224_ILXMGW2II5A5FK4TSI5NTQ2LMU/",
-      "image": null,
-      "date": "2026-12-24T16:24:25+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
       "title": "Le gouvernement accentue sa pression sur le laboratoire producteur du Rasonque pour obtenir un \"accès précoce\" à ce traitement contre le cancer du pancréas, bloqué en France",
       "desc": "La ministre de la Santé, Stéphanie Rist, s'est entretenue avec le laboratoire pour \"l'inviter à s'engager\" dans une voie permettant de mettre le médicament sur le marché de manière anticipée.",
       "url": "https://www.franceinfo.fr/sante/cancer/le-gouvernement-accentue-sa-pression-sur-le-laboratoire-du-rasonque-pour-obtenir-un-acces-precoce-a-ce-traitement-contre-le-cancer-du-pancreas-bloque-en-france_8343020.html#xtor=RSS-3-%5Bsante%5D",
@@ -80,36 +170,6 @@
       "date": "2026-12-24T15:00:57+00:00",
       "date_formatted": "24 December 2026",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Identité de «Marcel» révélée : l’enseignant porte plainte pour menaces de mort",
-      "desc": "Le nom et lieu de travail du professeur actif sur X ont été dévoilés mi-novembre par un compte pro-israélien qui l’accuse de «diabolisation des personnes juives». Une procédure judiciaire a été lancée ce jeudi.",
-      "url": "https://www.liberation.fr/societe/education/identite-de-marcel-revelee-lenseignant-porte-plainte-pour-menaces-de-mort-20261224_3TVMQIZS6BDXPFEU63E3QX7ZHQ/",
-      "image": null,
-      "date": "2026-12-24T14:52:53+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Au moins 27 morts dans un attentat-suicide au Pakistan",
-      "desc": "Un kamikaze s’est fait exploser à l’occasion d’une prière funéraire, dans une région frontalière de l’Afghanistan, où un conflit ouvert se déroule entre les deux pays.",
-      "url": "https://www.liberation.fr/international/asie-pacifique/au-moins-27-morts-dans-un-attentat-suicide-au-pakistan-20261224_E53EMFBAQVHWPDWK55BC5JWWJE/",
-      "image": null,
-      "date": "2026-12-24T14:39:20+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "El Niño au Pérou : 61 morts dans une nouvelle coulée de boue dans les Andes",
-      "desc": "Le dernier bilan de ce mercredi 23 décembre fait également état de 60 disparus. La semaine dernière, une coulée de boue dans une autre province andine a fait au moins 19 morts.",
-      "url": "https://www.liberation.fr/international/amerique/el-nino-au-perou-54-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-20261223_DDQ3MABEV5D4PBO3CCRQKBNBLM/",
-      "image": null,
-      "date": "2026-12-24T13:32:16+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -233,16 +293,6 @@
       "type": "presse"
     },
     {
-      "title": "Qu'est-ce que le \"Farm Bill\", cette loi américaine qui menace les appellations d'origine italiennes ?",
-      "desc": "Parmesan, pecorino, mortadelle ou encore Nero d'Avola : plusieurs spécialités italiennes pourraient perdre une partie de leur protection commerciale à l'international. Adopté par le Sénat américain, le texte suscite de vives inquiétudes en Italie, qui redoute une concurrence à bas prix.",
-      "url": "https://www.franceinfo.fr/sante/alimentation/qu-est-ce-que-le-farm-bill-cette-loi-americaine-qui-menace-les-appellations-d-origine-italiennes_8340473.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/sg1e6OHUBXFu_pfTDAa4iw5cECs/0x216:4200x2578/432x243/filters:format(jpg)/2026/12/22/6b2ab2d9eca5d839822734.jpg",
-      "date": "2026-12-22T18:48:02+00:00",
-      "date_formatted": "22 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
       "desc": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévère (SRAS).",
       "url": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
@@ -250,16 +300,6 @@
       "date": "2026-12-22T18:37:00+00:00",
       "date_formatted": "22 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Cancer du pancréas : la colère des malades français",
-      "desc": "\"Dans six mois, je ne suis plus là\". Les malades du cancer du pancréas sont en colère et dans l'incompréhension. Pourquoi n'ont-ils pas encore accès au nouveau traitement révolutionnaire, pourtant disponible chez certains de nos voisins européens et aux États-Unis ?",
-      "url": "https://www.franceinfo.fr/sante/cancer-du-pancreas-la-colere-des-malades-francais_8340041.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/JveOU_8V97GqZzINEXtQWWrxO4U/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/22/6b2a6f65d26b1483476145.jpg",
-      "date": "2026-12-22T18:00:02+00:00",
-      "date_formatted": "22 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -290,16 +330,6 @@
       "date": "2026-12-22T17:40:30+00:00",
       "date_formatted": "22 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Une enquête ouverte après la mort d'un jeune homme décédé deux heures après un appel au Samu",
-      "desc": "En avril 2025, un homme de 23 ans est mort d'une réaction allergique après avoir téléphoné au Samu de Metz, en Moselle. Sa mère veut comprendre pourquoi il n'a pas été pris en charge.",
-      "url": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/une-enquete-ouverte-apres-la-mort-d-un-jeune-homme-decede-deux-heures-apres-un-appel-au-samu_8340104.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/6M_po4J3VW7EoVjjqsghCtudz98/0x0:1160x653/432x243/filters:format(jpg)/2026/12/22/6b2a8293e9527154292091.jpg",
-      "date": "2026-12-22T17:08:26+00:00",
-      "date_formatted": "22 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -461,16 +491,6 @@
       "date_formatted": "19 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
-    },
-    {
-      "title": "Réincarnation : une base de 2 254 cas révèle un curieux schéma, mais les chercheurs n'y voient aucune preuve",
-      "desc": "Une mort violente raccourcirait-elle le délai avant une nouvelle naissance ? C'est ce que suggère une étude publiée en octobre 2026 dans la revue Psychology of Consciousness. Des chercheurs ont analysé 1 600 cas de supposées réincarnations. Leurs résultats sont intrigants, même s'ils restent...",
-      "url": "https://www.futura-sciences.com/sante/actualites/medecine-reincarnation-base-2-254-cas-revele-curieux-schema-mais-chercheurs-ny-voient-aucune-preuve-k8p9-140280/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/6/8/b/68b073d99b_50264909_mort-violente-reincarnation.jpg",
-      "date": "2026-12-19T10:00:00+00:00",
-      "date_formatted": "19 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
     },
     {
       "title": "Ces molécules du microbiote pourraient affecter notre vieillissement",
