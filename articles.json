@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-27T12:14:56.392904+00:00",
-  "count": 68,
+  "generated_at": "2026-12-27T21:38:19.341838+00:00",
+  "count": 66,
   "articles": [
+    {
+      "title": "Comment les chercheurs parviennent à dater l’histoire du vivant avec l’ADN",
+      "desc": "Les études utilisant le concept d’horloge moléculaire pour dater l’apparition de grandes lignées du vivant, des chauves-souris aux crocodiles, se multiplient, car les fossiles ne peuvent pas tout dire.",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/27/comment-les-chercheurs-parviennent-a-dater-l-histoire-du-vivant-avec-l-adn_6825890_1650684.html",
+      "image": "https://img.lemde.fr/2026/12/21/612/0/4896/2448/644/322/60/0/b362ddb_upload-1-me1ertc25tb2-afp-20100205-par3039697-v3002-highres.jpg",
+      "date": "2026-12-27T17:00:16+00:00",
+      "date_formatted": "27 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Concert de Tiakola au Cameroun : le bilan de la bousculade grimpe à au moins 21 morts et 31 blessés",
+      "desc": "Les faits ont eu lieu dans un stade militaire de la capitale Yaoundé, alors que l’affluence aurait dépassé les prévisions. Le rappeur français a annoncé l’annulation du reste de sa tournée africaine.",
+      "url": "https://www.liberation.fr/international/afrique/concert-de-tiakola-au-cameroun-une-bousculade-fait-au-moins-neuf-morts-20261227_KSHSZWHGANACXHA6AHIXWXLXUQ/",
+      "image": null,
+      "date": "2026-12-27T15:13:00+00:00",
+      "date_formatted": "27 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
     {
       "title": "Maladie de Céline Dion : un traitement CAR-T unique a rendu leur mobilité à deux patients, selon la Mayo Clinic",
       "desc": "Marcher sept minutes sur un tapis de course peut sembler anodin. Pour Shari St Germain, c'était une victoire écrasante après des années de crampes, de chutes et d'immobilité. Le traitement qui a rendu cela possible ? La thérapie CAR-T, une immunothérapie cellulaire qui pourrait changer la donne...",
@@ -11,16 +31,6 @@
       "date_formatted": "27 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Concert de Tiakola au Cameroun : une bousculade fait au moins neuf morts",
-      "desc": "Les faits ont eu lieu dans un stade militaire de la capitale Yaoundé, alors que l’affluence aurait dépassé les prévisions. Le rappeur français n’est finalement pas monté sur scène.",
-      "url": "https://www.liberation.fr/international/afrique/concert-de-tiakola-au-cameroun-une-bousculade-fait-au-moins-neuf-morts-20261227_KSHSZWHGANACXHA6AHIXWXLXUQ/",
-      "image": null,
-      "date": "2026-12-27T09:17:30+00:00",
-      "date_formatted": "27 December 2026",
-      "source": "Libération",
-      "type": "presse"
     },
     {
       "title": "Sommeil : quand l'IA cherche à déceler les signes annonciateurs de maladies",
@@ -81,16 +91,6 @@
       "date_formatted": "26 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Mort du lanceur d’alerte de la mine d’Imerys des suites d’une maladie respiratoire",
-      "desc": "Cédric Gouagout qui avait contracté sa maladie après avoir travaillé sur la carrière bretonne du groupe, s’est éteint vendredi 25 décembre. Il se disait victime du géant français des minéraux.",
-      "url": "https://www.liberation.fr/economie/mort-du-lanceur-dalerte-de-la-mine-dimerys-des-suites-dune-maladie-respiratoire-20261226_5ZJKFAM3XRDSLJNOG6C22KFQGM/",
-      "image": null,
-      "date": "2026-12-26T19:45:08+00:00",
-      "date_formatted": "26 December 2026",
-      "source": "Libération",
-      "type": "presse"
     },
     {
       "title": "Le lanceur d’alerte Cédric Gouagout, qui dénonçait les poussières cancérogènes dans une carrière d’Imerys, est mort",
@@ -273,16 +273,6 @@
       "type": "presse"
     },
     {
-      "title": "Le gouvernement accentue sa pression sur le laboratoire producteur du Rasonque pour obtenir un \"accès précoce\" à ce traitement contre le cancer du pancréas, bloqué en France",
-      "desc": "La ministre de la Santé, Stéphanie Rist, s'est entretenue avec le laboratoire pour \"l'inviter à s'engager\" dans une voie permettant de mettre le médicament sur le marché de manière anticipée.",
-      "url": "https://www.franceinfo.fr/sante/cancer/le-gouvernement-accentue-sa-pression-sur-le-laboratoire-du-rasonque-pour-obtenir-un-acces-precoce-a-ce-traitement-contre-le-cancer-du-pancreas-bloque-en-france_8343020.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/EHGYKUguHbvHILu49Ii7g0xnvV4/0x0:1200x675/432x243/filters:format(jpg)/2026/12/24/6b2d2e611d7bc251000470.jpg",
-      "date": "2026-12-24T16:11:33+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Cancer du pancréas : Macron annonce un accord pour « un accès accéléré » au nouveau traitement Rasonque en France",
       "desc": "La ministre de la Santé était de son côté aussi en discussion avec le laboratoire Revolution Medicines pour qu’il donne à la France un accès précoce à son traitement contre le cancer du pancréas",
       "url": "https://www.20minutes.fr/sante/4272023-20261224-cancer-pancreas-vers-mise-disposition-rasonque-janvier?at_medium=display&at_campaign=149",
@@ -431,16 +421,6 @@
       "date_formatted": "22 December 2026",
       "source": "20 Minutes Santé",
       "type": "presse"
-    },
-    {
-      "title": "Douches froides : 31 % de jours d'arrêt maladie en moins chez ceux qui s'y sont tenus, selon une étude suisse",
-      "desc": "31 % d'arrêts maladie en moins. Un chiffre qui mérite qu'on s'y attarde. Une douche froide chaque matin suffirait-elle vraiment à réduire l'absentéisme au travail ? C'est ce que suggère une recherche récente, et les résultats sont franchement difficiles à ignorer.",
-      "url": "https://www.futura-sciences.com/sante/actualites/maladie-douches-froides-31-jours-arret-maladie-moins-chez-ceux-y-sont-tenus-selon-etude-suisse-k8p9-140403/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/d/e/4/de4491085f_50265106_douche-froide-longevite.jpg",
-      "date": "2026-12-22T10:00:00+00:00",
-      "date_formatted": "22 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
     },
     {
       "title": "Protoxyde d’azote : comment le gaz hilarant est devenu un casse-tête pour les communes",
