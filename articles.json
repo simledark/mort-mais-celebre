@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-28T03:40:40.219329+00:00",
-  "count": 66,
+  "generated_at": "2026-12-28T14:58:18.170849+00:00",
+  "count": 62,
   "articles": [
+    {
+      "title": "La grippe aviaire est de retour en France, 20.000 poules euthanasiées dans les Deux-Sèvres",
+      "desc": "Selon le ministère, le niveau de risque reste « élevé » au regard de la circulation active du virus en Europe",
+      "url": "https://www.20minutes.fr/sante/4272420-20261228-grippe-aviaire-retour-france-20-000-poules-euthanasiees-deux-sevres?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/r3DHGhG5QIak7JyDHoqZlSk/1200x768_france-elevage-industriel-de-poulets-8-novembre-2025-elevage-industriel-de-poulets-poulailler-situe-dans-l-ouest-de-la-france-pres-du-mans-elevage-industriel-de-poulets-poulailler-situe-dans-l-ouest-de-la-france-pres-du-mans-pattier-mathieu-sipa-23807-credit-mathieu-pattier-sipa-2511101332",
+      "date": "2026-12-28T13:10:29+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Le Royaume-Uni interdit à vie la vente de tabac aux générations nées à partir de 2009",
+      "desc": "Même si le tabagisme recule, il reste la première cause de décès évitable. Au Royaume-Uni, les autorités ont décidé de prendre une décision radicale pour éradiquer le tabac : créer des générations sans tabac à partir de 2027. Une première en Europe.",
+      "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/le-royaume-uni-interdit-a-vie-la-vente-de-tabac-aux-generations-nees-a-partir-de-2009_8346674.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/o-obzF3m1Nyme9y5Fgyby4P0SEY/0x362:6936x4263/432x243/filters:format(jpg)/2026/12/28/6b32086ca511a764549002.jpg",
+      "date": "2026-12-28T11:05:50+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Vrai ou faux. Une nouvelle épidémie de Covid est-elle en train de se propager en Chine ?",
+      "desc": "Alors que trois cas de Mers-Cov ont été détectés en Chine en ce mois de décembre, des comptes X spécialisés dans la désinformation sèment la confusion en parlant d'une nouvelle flambée du Covid.",
+      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-une-nouvelle-epidemie-de-covid-est-elle-en-train-de-se-propager-en-chine_8314761.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/pZXcs5vztKKA5hFWySGkrC985NM/0x277:5325x3272/432x243/filters:format(jpg)/2026/12/28/6b321db3a5bae591401779.jpg",
+      "date": "2026-12-28T10:59:11+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "REPORTAGE. Au Royaume-Uni, la création d'une première génération sans tabac en 2027 suscite des critiques",
+      "desc": "A partir du 1er janvier 2027, toutes les personnes nées à partir de 2009 ne pourront jamais légalement acheter de cigarettes, même à 30 ou 50 ans. Concrètement, l'âge légal pour acheter du tabac va augmenter d'un an chaque année. À Londres, certains remettent en question la légitimité et l'efficacit",
+      "url": "https://www.franceinfo.fr/sante/drogue-addictions/lutte-contre-le-tabagisme/reportage-au-royaume-uni-la-creation-d-une-premiere-generation-sans-tabac-en-2027-suscite-des-critiques_8346623.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/RJO4kamPAPBguHxohcIAHNNamEs/0x223:2378x1560/432x243/filters:format(jpg)/2026/12/28/6b31fdf6e55a2309593699.jpg",
+      "date": "2026-12-28T10:55:44+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "\"Ils sont complètement submergés de patients\" : face aux épidémies, les médecins et les hôpitaux débordés en pleine période des fêtes",
+      "desc": "Alors que les épidémies, notamment de grippe, s'intensifient en France, les maisons médicales, le Samu et les hôpitaux font face à un fort afflux de patients. En Haute-Garonne, 2 800 appels au Samu ont été enregistrés en une seule journée, samedi 26 décembre.",
+      "url": "https://www.franceinfo.fr/sante/maladie/ils-sont-completement-submerges-de-patients-face-aux-epidemies-les-medecins-et-les-hopitaux-debordes-en-pleine-periode-des-fetes_8346839.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/PJitsVUOJtIAitiDA8R207eVTjY/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/28/6b322763626f6994342660.jpg",
+      "date": "2026-12-28T10:10:04+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Le Rasonque, qui double la survie médiane face au cancer du pancréas, espéré en France dès janvier",
+      "desc": "Malgré des effets secondaires, le Rasonque suscite de l'espoir contre le cancer du pancréas métastatique : dans un essai clinique, il a doublé la durée médiane de survie des patients. Ce médicament pourrait arriver en France dès janvier, après l'avis de la Haute Autorité de santé.",
+      "url": "https://www.sciencesetavenir.fr/sante/cancer-du-pancreas-un-acces-accelere-au-rasonque-promis-en-france_197231?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/28/cover-r4x3w1200-6b322a91b8f25-pancreas.jpg",
+      "date": "2026-12-28T09:28:47+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "RDC: l'épidémie d'Ebola a fait plus de 7.000 morts",
+      "desc": "Pas de trêve pour l'épidémie d'Ebola la plus meurtrière de l'histoire de la RDC. 7000 morts ont été répertoriés à ce jour. Une situation aggravée par la présence de nombreux groupes armés dans la région.",
+      "url": "https://www.sciencesetavenir.fr/sante/rdc-l-epidemie-d-ebola-a-fait-plus-de-7-000-morts_197227?xtor=RSS-16",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/26/cover-r4x3w1200-6b3012b0e5d37-cb4cc64133cdf7230bff441d963ff110498adfae-jpg.jpg",
+      "date": "2026-12-28T09:15:54+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Bernard d’Ormale, ancien compagnon de «BB», présente ses excuses après des insultes homophobes contre Max Guazzini, président de la Fondation Brigitte-Bardot",
+      "desc": "Une vidéo révélée par «le Figaro» montre l’octogénaire s’en prendre violemment à son interlocuteur, avec lequel il est en conflit depuis la mort de son ex-compagne. Des propos qu’il «regrette» dans un communiqué cité par BFM TV dimanche 27 décembre.",
+      "url": "https://www.liberation.fr/culture/bernard-dormale-ancien-compagnon-de-bb-presente-ses-excuses-apres-des-insultes-homophobes-contre-max-guazzini-president-de-la-fondation-brigitte-bardot-20261228_YQRTQRA5Q5ADVCRFNH4UG2COBY/",
+      "image": null,
+      "date": "2026-12-28T08:47:43+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Reportage. \"Je n’arrive pas à croire qu’on recule à ce point\" : aux États-Unis, la défiance vaccinale favorise le retour de la rougeole",
+      "desc": "Alors que le vaccin contre la rougeole avait permis d'éradiquer la maladie aux États-Unis, le climat antivax alimenté par Donald Trump entraîne une recrudescence de ce virus mortel et très contagieux.",
+      "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-je-n-arrive-pas-a-croire-qu-on-recule-a-ce-point-aux-etats-unis-la-defiance-vaccinale-favorise-le-retour-de-la-rougeole_8318085.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/qv3zbJBu7KKkqdOTO7HCj0lKDBU/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/27/6b3117fc4fa80275807493.jpg",
+      "date": "2026-12-28T08:11:46+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "MERS-CoV : trois personnes infectées en Chine, dont une décédée… Les autorités face à un mystère inquiétant",
+      "desc": "Trois personnes infectées, une femme décédée et une question sans réponse. En Chine, des cas de MERS-CoV, un coronavirus connu pour sa forte létalité, ont été signalés sans qu’aucune source de contamination ne soit identifiée. Ni voyage ni contact connu avec des dromadaires ou des personnes...",
+      "url": "https://www.futura-sciences.com/sante/actualites/epidemie-mers-cov-trois-personnes-infectees-chine-decedee-autorites-face-mystere-inquietant-140417/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/3/0/0/3000a85141_50265116_merscov-virus.jpg",
+      "date": "2026-12-28T08:00:00+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Vaccin sur mesure, tumeur qui disparaît sans chirurgie… Les progrès réalisés en 2026 pourraient marquer un tournant dans notre manière de combattre le cancer",
+      "desc": "Certaines découvertes scientifiques marquent davantage les esprits que d’autres, tant elles repoussent les limites de ce que la médecine est capable d’accomplir. En 2026, trois avancées dans la lutte contre le cancer ont particulièrement retenu notre attention.",
+      "url": "https://www.futura-sciences.com/sante/actualites/cancer-vaccin-mesure-tumeur-disparait-chirurgie-progres-realises-2026-pourraient-marquer-tournant-notre-maniere-combattre-cancer-140332/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/7/5/e/75eb2ac9cd_50265216_cancer-progres-traitements.jpg",
+      "date": "2026-12-28T05:30:00+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
     {
       "title": "Comment les chercheurs parviennent à dater l’histoire du vivant avec l’ADN",
       "desc": "Les études utilisant le concept d’horloge moléculaire pour dater l’apparition de grandes lignées du vivant, des chauves-souris aux crocodiles, se multiplient, car les fossiles ne peuvent pas tout dire.",
@@ -11,16 +121,6 @@
       "date_formatted": "27 December 2026",
       "source": "Le Monde Science",
       "type": "science"
-    },
-    {
-      "title": "Concert de Tiakola au Cameroun : le bilan de la bousculade grimpe à au moins 21 morts et 31 blessés",
-      "desc": "Les faits ont eu lieu dans un stade militaire de la capitale Yaoundé, alors que l’affluence aurait dépassé les prévisions. Le rappeur français a annoncé l’annulation du reste de sa tournée africaine.",
-      "url": "https://www.liberation.fr/international/afrique/concert-de-tiakola-au-cameroun-une-bousculade-fait-au-moins-neuf-morts-20261227_KSHSZWHGANACXHA6AHIXWXLXUQ/",
-      "image": null,
-      "date": "2026-12-27T15:13:00+00:00",
-      "date_formatted": "27 December 2026",
-      "source": "Libération",
-      "type": "presse"
     },
     {
       "title": "Maladie de Céline Dion : un traitement CAR-T unique a rendu leur mobilité à deux patients, selon la Mayo Clinic",
@@ -133,86 +233,6 @@
       "type": "presse"
     },
     {
-      "title": "Pourquoi « l’âge biologique » calculé par la nouvelle app « Santé » d’Apple peut faire peur ?",
-      "desc": "Les puissants calculs de la nouvelle application de la marque à la pomme estiment si notre âge santé est conforme à notre âge réel",
-      "url": "https://www.20minutes.fr/tempo/bien-etre/4271471-20261226-pourquoi-age-biologique-calcule-nouvelle-app-sante-apple-peut-faire-peur?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/6TMNcCXKTY-y39paP68aJik/1200x768_la-nouvelle-app-sante-d-apple-agrege-d-innombrables-donnees-afin-d-estimer-notre-age-sante",
-      "date": "2026-12-26T08:02:36+00:00",
-      "date_formatted": "26 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Le nouveau traitement contre le cancer du pancréas sera disponible \"début janvier\" si la Haute Autorité de Santé donne \"son feu vert\", explique la ministre de la Santé",
-      "desc": "Stéphanie Rist rappelle que le laboratoire \"a refusé\" dans un premier temps de demander un accès précoce, préférant la procédure classique.",
-      "url": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/gL7WXojO_U775xKKjfMiPPep6zU/0x428:8192x5036/432x243/filters:format(jpg)/2023/08/09/64d34a941ec71_000-338n2bw.jpg",
-      "date": "2026-12-25T18:59:52+00:00",
-      "date_formatted": "25 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "L'accès accéléré au nouveau traitement contre le cancer du pancréas est une \"avancée majeure\", souligne une oncologue",
-      "desc": "La professeure Cindy Neuzillet et oncologue à l’hôpital Paul-Brousse à Villejuif (Val-de-Marne) explique que le Rasonque est \"la première génération d'une nouvelle ère de traitements\".",
-      "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-une-avancee-majeure-souligne-une-oncologue_8344424.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/5MNvmF0C3ABcGdWH4yD9G84VW50/432x243/filters:format(jpg)/2026/11/19/6afe8266c1737881644682.jpg",
-      "date": "2026-12-25T15:47:58+00:00",
-      "date_formatted": "25 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Rasonque : un médicament qui redonne espoir aux personnes atteintes du cancer du pancréas",
-      "desc": "“On passera peut-être encore plein d'autres Noëls ensemble”. Pour Valérie Paecht, l'arrivée du Rasonque en France est un miracle. Après l'intervention d'Emmanuel Macron, ce traitement capable de doubler la survie globale des malades sera enfin accessible dès janvier prochain.",
-      "url": "https://www.franceinfo.fr/sante/rasonque-un-traitement-qui-redonne-espoir-aux-personnes-atteintes-du-cancer-du-pancreas_8344214.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/A1YPESE2WzSYL6jCE73LmCqbmaw/0x13:1287x737/432x243/filters:format(jpg)/2026/12/25/6b2e4f7ee0b9a946865055.jpg",
-      "date": "2026-12-25T12:12:25+00:00",
-      "date_formatted": "25 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "\"Je n'arrive pas à réaliser\" : la joie d'une patiente atteinte d'un cancer du pancréas après l'autorisation du Rasonque",
-      "desc": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque. C'est Emmanuel Macron qui annoncé la nouvelle, le 24 décembre. Ce médicament permet de doubler l'espérance de vie des malades atteints d'un cancer du pancréas.",
-      "url": "https://www.franceinfo.fr/sante/je-n-arrive-pas-a-realiser-la-joie-d-une-patiente-atteinte-d-un-cancer-du-pancreas-apres-l-autorisation-du-rasonque_8344163.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/IQxltNMdxK5d-6kgkuFK-BSRBA8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/25/6b2e44c2b22a8537288632.jpg",
-      "date": "2026-12-25T12:00:02+00:00",
-      "date_formatted": "25 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Cancer du pancréas : l'association Espoir Pancréas \"très confiante\" pour avoir \"des avancées importantes dans le courant\" de l'année 2027",
-      "desc": "Le président de la République a annoncé jeudi que la France avait obtenu du laboratoire qui commercialise un traitement contre le cancer du pancréas sous le nom de Rasonque un \"engagement pour un accès accéléré\" dans le pays.",
-      "url": "https://www.franceinfo.fr/sante/cancer/cancer-du-pancreas-l-association-espoir-pancreas-tres-confiante-pour-avoir-des-avancees-importantes-dans-le-courant-de-l-annee-2027_8344139.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/MaAcE_dXIvMNK8i_LGYV_JRrhx0/0x53:1024x629/432x243/filters:format(jpg)/2026/12/25/6b2e4478ddbf8802408805.jpg",
-      "date": "2026-12-25T11:27:59+00:00",
-      "date_formatted": "25 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Les urgences s'apprêtent à accueillir les traditionnels blessés de la soirée du réveillon",
-      "desc": "Ouverture d'huîtres ratées, virus, alcool au volant... En France, les urgences se préparent à accueillir les personnes qui se sont blessées en cette soirée du jeudi 24 décembre.",
-      "url": "https://www.franceinfo.fr/decouverte/noel/les-urgences-s-appretent-a-accueillir-les-traditionnels-blesses-de-la-soiree-du-reveillon_8344043.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/ffWd_W5_1EIiYIpWsxj-RwNQgV4/0x9:1319x751/432x243/filters:format(jpg)/2026/12/25/6b2e21b05dd13139986528.jpg",
-      "date": "2026-12-25T08:57:01+00:00",
-      "date_formatted": "25 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "DOCUMENT FRANCEINFO. Cancer du pancréas : l'accès au Rasonque \"est le plus beau cadeau de Noël que j'aie pu recevoir\", déclare Valérie Paecht",
-      "desc": "Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement.",
-      "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/kXdyEE07U2hZMINYZ78AmbKafBw/0x529:6720x4309/432x243/filters:format(jpg)/2026/12/25/6b2e1647b705e522476966.jpg",
-      "date": "2026-12-25T08:08:50+00:00",
-      "date_formatted": "25 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Après 65 ans, l'opération de la cataracte est associée à un risque de démence réduit d'environ 30 %, selon un suivi de plus de 3 000 personnes",
       "desc": "Retrouver le plaisir de lire après une opération de la cataracte, c’est déjà beaucoup. Et si mieux voir comptait aussi pour la santé du cerveau ?",
       "url": "https://www.futura-sciences.com/sante/actualites/yeux-apres-65-ans-operation-cataracte-associee-risque-demence-reduit-environ-30-selon-suivi-plus-3-000-personnes-prf21-140059/#xtor%3DRSS-8",
@@ -233,16 +253,6 @@
       "type": "presse"
     },
     {
-      "title": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
-      "desc": "Son cri de colère a ému la France entière : atteinte d'un cancer du pancréas, Valérie Paecht a lancé un appel lundi, dans le \"20 Heures\", pour avoir accès à un traitement révolutionnaire et vivre quelques mois supplémentaires. Elle a été entendue. Emmanuel Macron annonce ce jeudi 24 décembre qu'un a",
-      "url": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/yhGC8Uj6c218C8LL3GGOkGpN7RI/3x0:1085x609/432x243/filters:format(jpg)/2026/12/24/6b2d723e1dcb9021701558.jpg",
-      "date": "2026-12-24T20:41:16+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Cancer de l'endomètre : un nouveau médicament « missile » réduit de 32 % le risque de décès dans un grand essai",
       "desc": "Un essai clinique de phase 3 vient de changer la donne pour des milliers de femmes atteintes d'un cancer de l'endomètre avancé. Le sacituzumab tirumotecan réduit le risque de décès de 32 % par rapport à la chimiothérapie classique. Ces constats, publiés dans The Lancet, ouvrent une voie...",
       "url": "https://www.futura-sciences.com/sante/actualites/cancer-cancer-endometre-nouveau-medicament-missile-reduit-32-risque-deces-grand-essai-k8p9-140425/#xtor%3DRSS-8",
@@ -260,16 +270,6 @@
       "date": "2026-12-24T17:40:19+00:00",
       "date_formatted": "24 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Emmanuel Macron annonce que le Rasonque, nouveau traitement contre le cancer du pancréas, pourrait être disponible \"dès janvier\" après l'engagement du laboratoire pour \"un accès accéléré\"",
-      "desc": "Ce médicament est très attendu par les patients atteints d'un cancer du pancréas métastatique, car il a montré des résultats inédits en doublant la durée médiane de survie des malades.",
-      "url": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/DWPKa-i_c2wFKQYrHcEovEjUM0w/0x531:800x981/432x243/filters:format(jpg)/2026/12/24/6b2d435d0a599587747475.jpg",
-      "date": "2026-12-24T17:08:00+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -373,16 +373,6 @@
       "type": "presse"
     },
     {
-      "title": "Vieillissement : en ciblant une seule enzyme, ces souris âgées ont vécu 4 mois de plus et en meilleure forme",
-      "desc": "Une enzyme hyperactive qui accélère notre vieillissement. Des souris qui vivent 17 % plus longtemps grâce à son blocage. Une question qui s'impose : et si on tenait une vraie piste contre le vieillissement humain ?",
-      "url": "https://www.futura-sciences.com/sante/actualites/vieillissement-vieillissement-ciblant-seule-enzyme-ces-souris-agees-ont-vecu-4-mois-plus-meilleure-forme-k8p9-140411/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/c/3/b/c3b5649366_50265112_anti-vieillissement-cellule.jpg",
-      "date": "2026-12-22T18:00:00+00:00",
-      "date_formatted": "22 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
       "title": "Dominique Belpomme, cancérologue qui avait alerté sur les dangers du chlordécone aux Antilles, est mort",
       "desc": "Le cancérologue avait été l’un des premiers à alerter sur le caractère nocif et les conséquences sanitaires de l’insecticide à la Martinique et à la Guadeloupe.",
       "url": "https://www.lemonde.fr/planete/article/2026/12/22/mort-de-dominique-belpomme-cancerologue-qui-avait-alerte-sur-les-dangers-du-chlordecone-aux-antilles_6824541_3244.html",
@@ -483,16 +473,6 @@
       "type": "presse"
     },
     {
-      "title": "Ebola : le photographe Philémon Barbier raconte l’épicentre de l’épidémie en République démocratique du Congo",
-      "desc": "Alors que la maladie à virus Ebola a tué plus de 6 400 personnes en République démocratique du Congo depuis mai, le photographe Philémon Barbier nous raconte les photos de son reportage pour « Le Monde » à Bunia et Beni, épicentres de l’épidémie.",
-      "url": "https://www.lemonde.fr/videos/video/2026/12/19/ebola-le-photographe-philemon-barbier-raconte-l-epicentre-de-l-epidemie-en-republique-democratique-du-congo_6823400_1669088.html",
-      "image": "https://img.lemde.fr/2026/12/18/120/0/3840/1920/644/322/60/0/3897a86_upload-1-o2c4qixm2v73-philemon-horizon.jpg",
-      "date": "2026-12-19T10:00:09+00:00",
-      "date_formatted": "19 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
       "title": "Ces molécules du microbiote pourraient affecter notre vieillissement",
       "desc": "Les microbes qui vivent dans nos intestins produisent des molécules qui ont un impact direct sur notre santé. Certaines pourraient même favoriser l’apparition de maladies liées à l’âge.",
       "url": "https://www.sciencesetavenir.fr/sante/ces-molecules-du-microbiote-pourraient-affecter-notre-vieillissement_197015?xtor=RSS-16",
@@ -540,26 +520,6 @@
       "date": "2026-12-11T10:08:30+00:00",
       "date_formatted": "11 December 2026",
       "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Afghanistan : les femmes désormais interdites de vacciner contre la polio",
-      "desc": "Alors qu'une nouvelle campagne de vaccination contre la poliomyélite débute en Afghanistan, le régime taliban interdit désormais aux femmes de vacciner la population. Une décision qui aura des conséquences graves pour le programme de protection des enfants contre la maladie",
-      "url": "https://www.sciencesetavenir.fr/sante/en-afghanistan-une-nouvelle-interdiction-pour-les-femmes-fragilise-la-campagne-contre-la-polio_196819?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/11/cover-r4x3w1200-6b1bb630b14be-87989887a3440886b7698a60dcd1ee19247e1d64-jpg.jpg",
-      "date": "2026-12-11T09:43:26+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Décès lors d'un appel au Samu : les femmes \"davantage confrontées à une minimisation de leurs symptômes\"",
-      "desc": "Après le décès d'une jeune femme lors d'un appel au Samu se pose la question de la différence de traitements entre hommes et femmes dans une prise en charge. Pour Maud Gelly, chercheuse au CNRS, les symptômes de ces dernières sont davantage négligés.",
-      "url": "https://www.sciencesetavenir.fr/sante/deces-lors-d-un-appel-au-samu-les-femmes-davantage-confrontees-a-une-psychologisation-de-leurs-symptomes_196810?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/07/cover-r4x3w1200-6b1ba78331c46-a9531489ffc8afa6ea4815e76aefbb1545fc9745-jpg.jpg",
-      "date": "2026-12-11T07:34:27+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "Sciences & Avenir",
       "type": "science"
     },
     {
