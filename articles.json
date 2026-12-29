@@ -1,10 +1,70 @@
 {
-  "generated_at": "2026-12-29T14:06:32.086989+00:00",
-  "count": 63,
+  "generated_at": "2026-12-29T22:54:26.454969+00:00",
+  "count": 61,
   "articles": [
     {
+      "title": "En Allemagne, l’effondrement d’un immeuble fait quatre morts",
+      "desc": "Le bâtiment était situé à Leverkusen. Un homme est soupçonné d’être à l’origine d’une explosion dévastatrice, mais ses éventuels motifs n’ont pas encore été évoqués par les autorités allemandes. Quatre personnes sont encore disparues.",
+      "url": "https://www.liberation.fr/international/europe/en-allemagne-leffondrement-dun-immeuble-fait-quatre-morts-20261229_I6M7UTESY5DNJFNUOFTZ2GQY4Q/",
+      "image": null,
+      "date": "2026-12-29T20:53:56+00:00",
+      "date_formatted": "29 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Après la mort d’une fillette de 6 ans dans un accident de manège à la Grande-Motte, trois personnes mises en examen",
+      "desc": "La gérante du manège et son conjoint ont été placés sous contrôle judiciaire, mais pas l’employée mineure également mise en examen, a annoncé ce mardi le parquet de Montpellier.",
+      "url": "https://www.liberation.fr/societe/police-justice/apres-la-mort-dune-fillette-de-6-ans-dans-un-accident-de-manege-a-la-grande-motte-trois-personnes-mises-en-examen-20261229_6AQCZNKHEJG4XPOO2SJOYJ4JSA/",
+      "image": null,
+      "date": "2026-12-29T19:44:03+00:00",
+      "date_formatted": "29 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Affrontements entre jihadistes au Sahel : «Le Jnim a connu une évolution pragmatique, l’Etat islamique prétend appliquer la charia tout de suite»",
+      "desc": "La guerre que se livrent la branche régionale d’Al-Qaeda et sa rivale a fait plus de 700 morts en 2026. Le chercheur Abdel Nasser Ould Ethmane Elyessa décrypte les divergences idéologiques et les ambitions politiques des deux organisations.",
+      "url": "https://www.liberation.fr/international/afrique/affrontements-entre-jihadistes-au-sahel-le-jnim-a-connu-une-evolution-pragmatique-letat-islamique-pretend-appliquer-la-charia-tout-de-suite-20261229_2B7PHDBZMJA27MYHORAK6FZ4XI/",
+      "image": null,
+      "date": "2026-12-29T18:36:30+00:00",
+      "date_formatted": "29 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Madeleine Dellamonica, doyenne des Français, est morte à 114 ans",
+      "desc": "Elle est née avant la Première Guerre mondiale. La doyenne des Français s'est éteinte lundi 28 décembre. Madeleine Dellamonica avait 114 ans. Une longévité exceptionnelle et une vie marquée par une passion : l'Égypte ancienne.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/madeleine-dellamonica-doyenne-des-francais-est-morte-a-114-ans_8348693.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/LtvLCAmCYh3G75dHiBhXSI-SpWo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b33c82d31089177749822.jpg",
+      "date": "2026-12-29T16:31:32+00:00",
+      "date_formatted": "29 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "« M’T dents tous les ans ! » : le programme bucco-dentaire pour les jeunes peine encore à trouver son public",
+      "desc": "Lancée en 2025, la nouvelle formule du dispositif de prévention de l’Assurance-maladie permet désormais la prise en charge, une fois par an, d’un rendez-vous chez le dentiste pour les enfants et jeunes adultes de 3 à 24 ans. L’objectif est de toucher davantage de familles, notamment les plus vulnéra",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/m-t-dents-tous-les-ans-le-programme-bucco-dentaire-pour-les-jeunes-peine-encore-a-trouver-son-public_6826275_3224.html",
+      "image": "https://img.lemde.fr/2026/12/17/582/0/2405/1202/644/322/60/0/b2c17a7_upload-1-ksmpyma06c8s-def-media-hd.jpg",
+      "date": "2026-12-29T16:30:09+00:00",
+      "date_formatted": "29 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "La solitude est mauvaise pour la santé cardiovasculaire",
+      "desc": "La solitude augmente le risque de maladies cardiovasculaires, alerte une étude canadienne publiée dans le \"Canadian journal of cardiology\". Elle indique que l'isolement social augmente le risque d'accident vasculaire cérébral. Les chercheurs insistent donc sur l'importance de reconnaître ce facteur ",
+      "url": "https://www.franceinfo.fr/sante/la-solitude-est-mauvaise-pour-la-sante-cardiovasculaire_8348657.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/liY-8kgK46PdBNMWc4XTCdq12K0/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b33be85bd98a455233906.jpg",
+      "date": "2026-12-29T16:00:02+00:00",
+      "date_formatted": "29 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
       "title": "Les ordonnances des médecins non conventionnés ne seront plus remboursées à partir de vendredi",
-      "desc": "Dès le 1er janvier, les ordonnances prescrites par des médecins de « secteur trois », donc non conventionnés avec l’Assurance maladie, ne seront plus remboursées",
+      "desc": "Dès le 1er janvier 2027, les ordonnances prescrites par des médecins de « secteur 3», donc non conventionnés avec l’Assurance maladie, ne seront plus remboursées",
       "url": "https://www.20minutes.fr/sante/4272587-20261229-ordonnances-medecins-non-conventionnes-plus-remboursees-partir-vendredi?at_medium=display&at_campaign=149",
       "image": "https://img.20mn.fr/wvDJFXy8RSKwYbVZtd9VKSk/1200x768_doctolib-et-un-stethoscope-de-medecin-le-mans-sarthe-france-8-janvier-2025-07gilemichel-gile079-credit-gile-michel-sipa-2502190931",
       "date": "2026-12-29T14:04:24+00:00",
@@ -23,26 +83,6 @@
       "type": "science"
     },
     {
-      "title": "Agée de 90 ans, Ilarina Querub, la «Maricarmen portugaise», ne sera finalement pas expulsée de son logement à Lisbonne",
-      "desc": "Depuis la mort de son mari en 2023, cette femme, atteinte d’un cancer métastasique, était menacée d’expulsion de la maison dans laquelle elle vivait depuis 1962. Un accord a été trouvé lundi 28 décembre avec son propriétaire et la mairie de Lisbonne.",
-      "url": "https://www.liberation.fr/international/europe/agee-de-90-ans-ilarina-querub-la-maricarmen-portugaise-ne-sera-finalement-pas-expulsee-de-son-logement-a-lisbonne-20261229_ESQ4BCZBJNCSJGXVKSOCM4C7RY/",
-      "image": null,
-      "date": "2026-12-29T09:54:27+00:00",
-      "date_formatted": "29 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Mort mystérieuse à l’île de Ré : le long combat d’une mère pour faire la lumière sur le décès de son fils",
-      "desc": "Depuis que le corps d’Abhel N’Gaïdo, 20 ans, a été retrouvé sur une plage en décembre 2022, Marion Descamps conteste la thèse du suicide retenue par les enquêteurs. Cette mère dénonce de nombreuses incohérences. Une nouvelle expertise médico-légale a conduit en octobre à la réouverture de l’enquête.",
-      "url": "https://www.liberation.fr/societe/police-justice/mort-mysterieuse-a-lile-de-re-le-long-combat-dune-mere-pour-faire-la-lumiere-sur-le-deces-de-son-fils-20261229_C5QT3W5LW5DB3C76TOHL3KKBDI/",
-      "image": null,
-      "date": "2026-12-29T09:30:00+00:00",
-      "date_formatted": "29 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
       "title": "Au Japon, des chercheurs développent des cellules mi-animales, mi-végétales",
       "desc": "Des chercheurs japonais ont réussi à intégrer l’ADN d’une algue dans des cellules animales. Baptisées \"planimales\", ces cellules pourraient à terme trouver des applications en médecine.",
       "url": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-des-chercheurs-developpent-des-cellules-mi-animales-mi-vegetales_8319738.html#xtor=RSS-3-%5Bsante%5D",
@@ -50,16 +90,6 @@
       "date": "2026-12-29T08:08:23+00:00",
       "date_formatted": "29 December 2026",
       "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Le bilan des morts à Gaza atteint 75 000, selon le ministère de la Santé",
-      "desc": "Plus de 1 800 Palestiniens ont été tués depuis le cessez-le-feu négocié en 2025, a affirmé lundi 28 décembre l’instance placée sous le contrôle du Hamas. Un nombre indéterminé de corps restent ensevelis sous les décombres.",
-      "url": "https://www.liberation.fr/international/moyen-orient/le-bilan-des-morts-a-gaza-atteint-75-000-selon-le-ministere-de-la-sante-20261229_7O4F6DXKSBCJBIB7KC4D3GQCIU/",
-      "image": null,
-      "date": "2026-12-29T08:07:09+00:00",
-      "date_formatted": "29 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -128,26 +158,6 @@
       "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/le-royaume-uni-interdit-a-vie-la-vente-de-tabac-aux-generations-nees-a-partir-de-2009_8346674.html#xtor=RSS-3-%5Bsante%5D",
       "image": "https://www.franceinfo.fr/pictures/o-obzF3m1Nyme9y5Fgyby4P0SEY/0x362:6936x4263/432x243/filters:format(jpg)/2026/12/28/6b32086ca511a764549002.jpg",
       "date": "2026-12-28T11:05:50+00:00",
-      "date_formatted": "28 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Vrai ou faux. Une nouvelle épidémie de Covid est-elle en train de se propager en Chine ?",
-      "desc": "Alors que trois cas de Mers-Cov ont été détectés en Chine en ce mois de décembre, des comptes X spécialisés dans la désinformation sèment la confusion en parlant d'une nouvelle flambée du Covid.",
-      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-une-nouvelle-epidemie-de-covid-est-elle-en-train-de-se-propager-en-chine_8314761.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/pZXcs5vztKKA5hFWySGkrC985NM/0x277:5325x3272/432x243/filters:format(jpg)/2026/12/28/6b321db3a5bae591401779.jpg",
-      "date": "2026-12-28T10:59:11+00:00",
-      "date_formatted": "28 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "REPORTAGE. Au Royaume-Uni, la création d'une première génération sans tabac en 2027 suscite des critiques",
-      "desc": "A partir du 1er janvier 2027, toutes les personnes nées à partir de 2009 ne pourront jamais légalement acheter de cigarettes, même à 30 ou 50 ans. Concrètement, l'âge légal pour acheter du tabac va augmenter d'un an chaque année. À Londres, certains remettent en question la légitimité et l'efficacit",
-      "url": "https://www.franceinfo.fr/sante/drogue-addictions/lutte-contre-le-tabagisme/reportage-au-royaume-uni-la-creation-d-une-premiere-generation-sans-tabac-en-2027-suscite-des-critiques_8346623.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/RJO4kamPAPBguHxohcIAHNNamEs/0x223:2378x1560/432x243/filters:format(jpg)/2026/12/28/6b31fdf6e55a2309593699.jpg",
-      "date": "2026-12-28T10:55:44+00:00",
       "date_formatted": "28 December 2026",
       "source": "France Info Santé",
       "type": "presse"
@@ -353,16 +363,6 @@
       "type": "presse"
     },
     {
-      "title": "15 ans avant le diagnostic, une prise de sang portait déjà la trace de ce cancer masculin, révèle une étude",
-      "desc": "Et si une simple prise de sang pouvait révéler un risque de cancer de la prostate 15 ans avant le diagnostic ? C'est la piste sérieuse qu'ouvre une étude publiée dans la revue European Urology. Douze protéines sanguines identifiées. Une fenêtre d'anticipation inédite.",
-      "url": "https://www.futura-sciences.com/sante/actualites/cancer-prostate-15-ans-avant-diagnostic-prise-sang-portait-deja-trace-ce-cancer-masculin-revele-etude-k8p9-140423/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/4/7/1/4714bae255_50265126_cancer-prostate-prise-sang.jpg",
-      "date": "2026-12-24T10:00:00+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
       "title": "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
       "desc": "Alors que les épidémies de grippe, de Covid-19 et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique pour la grippe. Des « records d’appels » au 15 sont rapportés par des médecins qui ",
       "url": "https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html",
@@ -409,16 +409,6 @@
       "image": "https://img.20mn.fr/h69lhf03QfyftAanEJt8xik/1200x768_photo-d-archive-d-un-agent-de-sante-s-appretant-a-administrer-le-vaccin-contre-la-covid-19-a-des-personnes-en-france-martin-bertrand-eye-press-photo-publiee-par-news-com-eye-press112336-epn-newscom-sipa-2202211545",
       "date": "2026-12-23T08:31:16+00:00",
       "date_formatted": "23 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Mort de Dominique Belpomme, cancérologue qui avait alerté sur le chlordécone",
-      "desc": "Le cancérologue Dominique Belpomme, lanceur d’alerte sur le chlordécone, est mort à 83 ans. Son rapport de 2007 sur la Martinique avait fait grand bruit, malgré les critiques de rapports parlementaires",
-      "url": "https://www.20minutes.fr/sante/4271750-20261222-mort-dominique-belpomme-cancerologue-alerte-chlordecone?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/ciytPKc-TgyCA4UlGrWYqyk/1200x768_dominique-belpomme-cancerologue-president-de-l-artac-pose-lors-de-l-enregistrement-de-l-emission-on-en-parle-a-paris-sur-france-3-paris-france-09-06-2010-credit-capman-sipa-1006101755",
-      "date": "2026-12-22T19:56:58+00:00",
-      "date_formatted": "22 December 2026",
       "source": "20 Minutes Santé",
       "type": "presse"
     },
@@ -471,16 +461,6 @@
       "date_formatted": "22 December 2026",
       "source": "Sciences & Avenir",
       "type": "science"
-    },
-    {
-      "title": "Grand âge : les départements bénéficiaires de trois réformes, dont l’une sur le financement des Ehpad",
-      "desc": "Le projet de loi de financement de la Sécurité sociale, adopté le 18 décembre, revoit les équilibres budgétaires, au bénéfice des départements et en partie aux dépens de la « Sécu ».",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html",
-      "image": "https://img.lemde.fr/2026/12/21/1000/0/6000/3000/644/322/60/0/59ad493_upload-1-sgdc7pgkvvmc-afp-20230104-336g9tr-v2-highres-francehealthsenioreconomy.jpg",
-      "date": "2026-12-22T05:00:21+00:00",
-      "date_formatted": "22 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
     },
     {
       "title": "Plus de cas de maladie de Charcot à cause des vaccins contre la Covid-19, vraiment ?",
