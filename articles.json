@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-28T14:58:18.170849+00:00",
-  "count": 62,
+  "generated_at": "2026-12-29T01:19:45.325987+00:00",
+  "count": 65,
   "articles": [
+    {
+      "title": "Mort à 114 ans de Madeleine Dellamonica, doyenne des Français",
+      "desc": "L’égyptologue s’est éteinte au Vésinet, dans les Yvelines, où elle vivait depuis quelques années. Les centenaires sont de plus en plus nombreux en France.",
+      "url": "https://www.liberation.fr/societe/mort-a-114-ans-de-madeleine-dellamonica-doyenne-des-francais-20261228_UIHTZVT2PNC7LK6QCP3J5DEAII/",
+      "image": null,
+      "date": "2026-12-28T19:10:28+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "L’actualité scientifique 2026 vue par « Le Monde » : retrouvez les 24 faits marquants et cinq personnalités de l’année",
+      "desc": "L’espoir d’un vaccin contre le cancer, le survol de la Lune par Artemis-2, des fossiles préhumains au Maroc… (Re)découvrez les temps forts de l’actualité scientifique et médicale, ainsi que les personnalités qui ont laissé leur empreinte sur l’année écoulée.",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/28/l-actualite-scientifique-2026-vue-par-le-monde-retrouvez-les-24-faits-marquants-et-cinq-personnalites-de-l-annee_6826075_1650684.html",
+      "image": "https://img.lemde.fr/2026/09/16/594/190/3637/1819/644/322/60/0/7a0cf40_upload-1-3kgnjthew8eg-image-1.png",
+      "date": "2026-12-28T18:00:07+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Alzheimer : les variants génétiques courants pèsent plus qu'estimé, révèle une étude sur 2,8 millions de personnes",
+      "desc": "183 620 patients. 2,8 millions d'individus analysés. Une seule étude publiée dans Nature en octobre 2026. Les chercheurs viennent de cartographier 127 régions de l'ADN liées au risque d'Alzheimer, dont 48 complètement inédites. Une avancée qui change la façon dont la science regarde cette...",
+      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-alzheimer-variants-genetiques-courants-pesent-plus-questime-revele-etude-28-millions-personnes-k8p9-140468/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/4/c/3/4c3e6ae8cc_50265167_alzheimer-variants-genetique.jpg",
+      "date": "2026-12-28T18:00:00+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Disparition de Joy Valentin : le corps retrouvé dans un canal est «très probablement» celui de l’adolescente, selon le parquet",
+      "desc": "La jeune fille de 15 ans avait quitté le domicile familial à Bauzemont (Meurthe-et-Moselle) dans la nuit du 23 au 24 décembre. Les enquêteurs privilégient la piste de l’accident. Une autopsie du corps découvert ce lundi 28 décembre doit être pratiquée mardi matin.",
+      "url": "https://www.liberation.fr/societe/police-justice/disparition-de-joy-valentin-les-plongeurs-reprennent-leurs-recherches-20261228_ILWGNY6HJRHQDOMFID53FLTTQE/",
+      "image": null,
+      "date": "2026-12-28T17:37:50+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Plus d’une vingtaine de morts lors d’un concert de Tiakola au Cameroun : l’organisation et des militaires mis en cause",
+      "desc": "Après le mouvement de foule mortel survenu samedi 26 décembre en marge de l’événement, les témoignages de participants et les premiers éléments de l’enquête révèlent notamment qu’un nombre trop important de billets ont été vendus.",
+      "url": "https://www.liberation.fr/international/afrique/plus-dune-vingtaine-de-morts-lors-dun-concert-de-tiakola-au-cameroun-lorganisation-et-des-militaires-mis-en-cause-20261228_UPVXCRUPFRHSDOUCXOCL2KFP3M/",
+      "image": null,
+      "date": "2026-12-28T16:47:14+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Chaque hiver, pendant plus de trente ans, une femme entrait dans un état proche de l’hibernation. Que révèle son cerveau ?",
+      "desc": "La température corporelle de cette Néerlandaise chutait jusqu’à 31 °C à cette période de l’année, tandis que ses gestes et ses pensées ralentissaient considérablement. L’examen post-mortem de son cerveau apporte un éclairage inattendu sur cette énigme neurobiologique.",
+      "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/28/chaque-hiver-pendant-plus-de-trente-ans-une-femme-entrait-dans-un-etat-proche-de-l-hibernation-que-revele-son-cerveau_6826064_6579630.html",
+      "image": "https://img.lemde.fr/2026/12/12/90/0/766/383/644/322/60/0/834a62e_upload-1-0zpnaudvs3tk-syndrome-proche-de-l-hibernation.png",
+      "date": "2026-12-28T15:58:09+00:00",
+      "date_formatted": "28 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
     {
       "title": "La grippe aviaire est de retour en France, 20.000 poules euthanasiées dans les Deux-Sèvres",
       "desc": "Selon le ministère, le niveau de risque reste « élevé » au regard de la circulation active du virus en Europe",
@@ -71,16 +131,6 @@
       "date_formatted": "28 December 2026",
       "source": "Sciences & Avenir",
       "type": "science"
-    },
-    {
-      "title": "Bernard d’Ormale, ancien compagnon de «BB», présente ses excuses après des insultes homophobes contre Max Guazzini, président de la Fondation Brigitte-Bardot",
-      "desc": "Une vidéo révélée par «le Figaro» montre l’octogénaire s’en prendre violemment à son interlocuteur, avec lequel il est en conflit depuis la mort de son ex-compagne. Des propos qu’il «regrette» dans un communiqué cité par BFM TV dimanche 27 décembre.",
-      "url": "https://www.liberation.fr/culture/bernard-dormale-ancien-compagnon-de-bb-presente-ses-excuses-apres-des-insultes-homophobes-contre-max-guazzini-president-de-la-fondation-brigitte-bardot-20261228_YQRTQRA5Q5ADVCRFNH4UG2COBY/",
-      "image": null,
-      "date": "2026-12-28T08:47:43+00:00",
-      "date_formatted": "28 December 2026",
-      "source": "Libération",
-      "type": "presse"
     },
     {
       "title": "Reportage. \"Je n’arrive pas à croire qu’on recule à ce point\" : aux États-Unis, la défiance vaccinale favorise le retour de la rougeole",
@@ -161,16 +211,6 @@
       "date_formatted": "27 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "L'épidémie d'Ebola a fait plus de 7 000 morts en Republique démocratique du Congo",
-      "desc": "La flambée de l'épidémie a démarré à la mi-mai avec un taux de létalité de 50%.",
-      "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/LCNzEleA7m_UFvWMtlukdHvIbG0/0x300:5760x3540/432x243/filters:format(jpg)/2026/12/26/6b301246305b9958978844.jpg",
-      "date": "2026-12-26T20:18:49+00:00",
-      "date_formatted": "26 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "République démocratique du Congo : Ebola a fait plus de 7.000 morts",
@@ -291,16 +331,6 @@
       "date_formatted": "24 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Virus hivernaux, diagnostic IA, panique après repas… Pourquoi les urgences risquent d’être saturées à Noël ?",
-      "desc": "À l’heure où les tables s’habillent d’huîtres, de bûches et de bouteilles, les services d’urgence retiennent leur souffle. Entre épidémies de grippe et de Covid, excès festif et conseils IA, le risque de saturation est bien réel",
-      "url": "https://www.20minutes.fr/sante/4271581-20261224-virus-hivernaux-diagnostic-ia-panique-apres-repas-pourquoi-urgences-risquent-etre-saturees-noel?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/zdiUwZqzTmGNmnSKwL4JGCk/1200x768_service-des-urgences-de-l-hopital-saint-antoine-de-l-aphp-service-des-urgences-de-l-hopital-saint-antoine-de-l-aphp-paris-le-08-01-2026-sebaphoto-seba0532-credit-seba-sipa-2601090831",
-      "date": "2026-12-24T06:02:36+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
     },
     {
       "title": "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
