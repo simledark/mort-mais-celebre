@@ -1,15 +1,115 @@
 {
-  "generated_at": "2026-12-30T13:17:47.074398+00:00",
-  "count": 51,
+  "generated_at": "2026-12-30T23:58:23.779724+00:00",
+  "count": 64,
   "articles": [
     {
-      "title": "Alain Jérôme, le présentateur emblématique des «Dossiers de l’écran», est mort",
-      "desc": "Le journaliste est mort le 29 décembre à 90 ans. Il était surtout connu pour avoir animé, pendant vingt ans, cette émission de débats devenue culte.",
-      "url": "https://www.liberation.fr/economie/medias/alain-jerome-le-presentateur-emblematique-des-dossiers-de-lecran-est-mort-20261230_UAHTAO63JBAWVB7U3QFHBIZP7Q/",
+      "title": "Le remboursement du Rasonque, médicament contre le cancer du pancréas, est \"une nouvelle très importante dans notre discipline\", salue l'oncologue Pascal Hammel",
+      "desc": "Le médecin explique mercredi sur franceinfo que le Rasonque permet de freiner la maladie, sans pour autant la guérir. Il estime néanmoins que son remboursement pose \"une pierre très importante dans le temps, dans le traitement de ce cancer\".",
+      "url": "https://www.franceinfo.fr/sante/cancer/le-remboursement-du-rasonque-medicament-contre-le-cancer-du-pancreas-est-une-nouvelle-tres-importante-dans-notre-discipline-salue-l-oncologue-pascal-hammel_8350439.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/xDVaPnsmm0ZjLjktvTp8DgRGasI/0x0:886x499/432x243/filters:format(jpg)/2026/12/30/6b35594656eb7316753297.png",
+      "date": "2026-12-30T20:26:39+00:00",
+      "date_formatted": "30 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "«Mort aux Arabes» : en Israël, les partis arabes demandent une enquête à la Fifa après des chants racistes lors d’un match de foot",
+      "desc": "Des chants racistes auraient été proférés par les supporteurs du Beitar Jerusalem lors d’une rencontre mardi contre une ville à majorité arabe du nord du pays. Le club est réputé proche de l’extrême droite.",
+      "url": "https://www.liberation.fr/international/moyen-orient/mort-aux-arabes-en-israel-les-partis-arabes-demandent-une-enquete-a-la-fifa-apres-des-chants-racistes-lors-dun-match-de-foot-20261230_QRTZF57JUFD4RPFBWV5XKSQ6CY/",
       "image": null,
-      "date": "2026-12-30T12:46:31+00:00",
+      "date": "2026-12-30T20:21:26+00:00",
       "date_formatted": "30 December 2026",
       "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "L'épidémie de grippe marque le pas en France et le Covid recule",
+      "desc": "Le recours aux soins pour un syndrome grippal a diminué en ville et s'est stabilisé à l'hôpital, selon les dernières données de Santé publique France.",
+      "url": "https://www.franceinfo.fr/sante/maladie/grippe/l-epidemie-de-grippe-marque-le-pas-en-france-et-le-covid-recule_8350358.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/dN1-bv0Y4paRRrKDlFWrgvgmhzI/0x228:4450x2732/432x243/filters:format(jpg)/2026/12/30/6b3542063ab54082119888.jpg",
+      "date": "2026-12-30T19:22:25+00:00",
+      "date_formatted": "30 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Cancer du sein :  les femmes les plus exposées à ce polluant ont presque deux fois plus de cancers du sein agressifs",
+      "desc": "93 % : c'est l'augmentation du taux de cancer du sein ER-négatif observée chez les femmes ayant les taux sanguins les plus élevés de PFOS. Une étude des NIH publiée en novembre 2026 dans le Journal of Clinical Oncology établit un lien direct entre deux polluants omniprésents et cette forme de...",
+      "url": "https://www.futura-sciences.com/sante/actualites/cancer-sein-cancer-sein-femmes-plus-exposees-ce-polluant-ont-presque-deux-fois-plus-cancers-sein-agressifs-k8p9-140506/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/f/b/3/fb3206cc97_50265194_cancer-sein-polluants-eternels.jpg",
+      "date": "2026-12-30T18:00:00+00:00",
+      "date_formatted": "30 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "L’épidémie de grippe marque le pas en France, le Covid recule, mais la bronchiolite continue sa progression",
+      "desc": "Du 21 au 27 décembre, le recours aux soins pour grippe ou syndrome grippal a diminué en ville et s’est stabilisé à l’hôpital.",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/30/l-epidemie-de-grippe-marque-le-pas-en-france-le-covid-recule-mais-la-bronchiolite-continue-sa-progression_6826619_1651302.html",
+      "image": "https://img.lemde.fr/2026/12/30/474/0/5691/2845/644/322/60/0/76a7350_upload-1-mvxifsh8i1pu-afp-20260108-923j3ll-v1-highres-francepoliticsgovernmenthealthhospital.jpg",
+      "date": "2026-12-30T17:46:37+00:00",
+      "date_formatted": "30 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Cancer du pancréas : la Haute Autorité de santé donne son feu vert au remboursement du Rasonque, un médicament prometteur",
+      "desc": "L’autorité indépendante a donné un avis favorable, mercredi 30 décembre, à une prise en charge par la Sécu de la molécule innovante daraxonrasib. Une décision qui devrait permettre «un accès accéléré» dès début janvier, promet le gouvernement.",
+      "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-la-haute-autorite-de-sante-donne-son-feu-vert-au-remboursement-du-rasonque-un-medicament-prometteur-20261230_INI3TCB3CBG7TAN3QCCOCEBBNU/",
+      "image": null,
+      "date": "2026-12-30T17:41:56+00:00",
+      "date_formatted": "30 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "« Survivre », l’histoire humaine au prisme de la génétique",
+      "desc": "Le généticien Lluis Quintana-Murci explique comment l’évolution a forgé notre génome, et à quel point la diversité est une condition de la perpétuation de notre espèce.",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/30/survivre-l-histoire-humaine-au-prisme-de-la-genetique_6826612_1650684.html",
+      "image": "https://img.lemde.fr/2026/12/28/160/0/1920/960/644/322/60/0/579b004_upload-1-5fflyewuqqp4-generated-1798474065881.jpg",
+      "date": "2026-12-30T17:00:21+00:00",
+      "date_formatted": "30 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Vendée : Diagnostiqué à tort d’un cancer, il subit quatre séances de chimiothérapie inutiles",
+      "desc": "En 2024, un quadragénaire a reçu, après une erreur de diagnostic, quatre séances de chimiothérapie à La Roche-sur-Yon (Vendée) pour soigner un cancer qu’il n’avait pas. Il souhaite désormais prouver la faute de l’hôpital et obtenir réparation",
+      "url": "https://www.20minutes.fr/sante/4272799-20261230-vendee-diagnostique-tort-cancer-subit-quatre-seances-chimiotherapie-inutiles?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/oCzKwPnHSTiB9drUCUTLZCk/1200x768_un-patient-a-subi-quatre-seances-de-chimiotherapie-inutiles-apres-avoir-ete-diagnostique-a-tort-d-un-cancer-dans-un-hopital-de-vendee-illustration",
+      "date": "2026-12-30T16:52:36+00:00",
+      "date_formatted": "30 December 2026",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement du Rasonque par l’Assurance-maladie",
+      "desc": "Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %.",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html",
+      "image": "https://img.lemde.fr/2026/12/22/322/0/5512/2756/644/322/60/0/f468c71_upload-1-rhalkv33mr1w-2026-05-31t132934z-1016476251-rc2cjlamlvv4-rtrmadp-3-revolution-cancer-pancreatic.JPG",
+      "date": "2026-12-30T16:07:24+00:00",
+      "date_formatted": "30 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Prix, disponibilité, espérance de vie... Quatre questions sur le Rasonque, ce traitement contre le cancer du pancréas qui vient d'obtenir le feu vert de la Haute Autorité de santé",
+      "desc": "Après une forte mobilisation des patients et une pression de l'exécutif, le laboratoire américain Revolution Medicines a lancé une procédure accélérée pour permettre l'autorisation de ce médicament en France. Il devrait donc être disponible \"dès janvier\".",
+      "url": "https://www.franceinfo.fr/sante/cancer/prix-disponibilite-esperance-de-vie-quatre-questions-sur-le-rasonque-ce-traitement-contre-le-cancer-du-pancreas-qui-vient-d-obtenir-le-feu-vert-de-la-haute-autorite-de-sante_8349677.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/QKgP1jZjlYL5kPpZeR5S_dzG6v4/0x228:4450x2732/432x243/filters:format(jpg)/2026/12/30/6b350b63446f7998035912.jpg",
+      "date": "2026-12-30T15:38:22+00:00",
+      "date_formatted": "30 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Cancer du pancréas : La Haute Autorité de santé favorable au remboursement du médicament Rasonque",
+      "desc": "Ce médicament, déjà accessible dans trois pays européens grâce à des voies d’accès accélérées, aide à lutter contre les cancers du pancréas. Un avis définitif sera publié début janvier",
+      "url": "https://www.20minutes.fr/sante/4272769-20261230-cancer-pancreas-haute-autorite-sante-favorable-remboursement-medicament-rasonque?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/BzGfrTWPRoy375QA2kmayyk/1200x768_france-veranne-26-decembre-2026-illustration-sur-un-ecran-de-telephone-montrant-un-traitement-oral-ciblant-l-oncogene-ras-le-daraxonrasib-pour-le-traitement-du-cancer-du-pancreas-metastatique-photographie-de-romain-doucelin-hans-lucas-francia-veranne-26-12-2026-illustration-sur-telephone-de-la-therapie-rasonque-daraxonrasib-par-voie-orale-contre-le-cancer-du-pancreas-metastatique-photographie-par-romain-doucelin-hans-lucas-photo-de-romain-doucelin-hans-lucas-via-afp",
+      "date": "2026-12-30T15:27:50+00:00",
+      "date_formatted": "30 December 2026",
+      "source": "20 Minutes Santé",
       "type": "presse"
     },
     {
@@ -20,36 +120,6 @@
       "date": "2026-12-30T12:00:07+00:00",
       "date_formatted": "30 December 2026",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Trêve du nouvel an attendue ce soir, au moins dix morts dans la région russe de Koursk, Kyiv attaqué… L’actu de la guerre en Ukraine ce mercredi 30 décembre",
-      "desc": "L’essentiel des informations du jour sur la guerre entre la Russie et l’Ukraine.",
-      "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-attaque-quelques-heures-avant-la-treve-du-nouvel-an-20261230_5WR2ZULIDVFEZGRIFEJ4SMT2SM/",
-      "image": null,
-      "date": "2026-12-30T10:58:44+00:00",
-      "date_formatted": "30 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Les morts marquantes de l’année 2026 : Ginette Kolinka, Dolly Parton, Edgar Morin, Catherine Ringer, Clint Eastwood…",
-      "desc": "Hommage aux disparus de l’année croisés et retrouvés alors qu’on battait le pavé d’une manifestation parisienne.",
-      "url": "https://www.liberation.fr/plus/numeros-speciaux/les-morts-marquantes-de-lannee-2026-ginette-kolinka-dolly-parton-edgar-morin-catherine-ringer-20261230_5F7UTHZYJBH2BLYW3RHMRVETNA/",
-      "image": null,
-      "date": "2026-12-30T10:00:00+00:00",
-      "date_formatted": "30 December 2026",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Cancer du sein : se faire redessiner l’aréole par un tatoueur après une reconstruction mammaire va être remboursé",
-      "desc": "L’arrêté officialisant la prise en charge par l’assurance maladie de la dermopigmentation a été publié ce mercredi 30 décembre, après ceux des dernières semaines sur les soutiens-gorge adaptés. Il est l’un des derniers textes attendus pour l’application de la loi votée il y a deux ans.",
-      "url": "https://www.liberation.fr/societe/sante/cancer-du-sein-se-faire-redessiner-lareole-par-un-tatoueur-apres-une-reconstruction-mammaire-va-etre-rembourse-20261230_L2NTMFVB3VE3FBN4M2265DYCEY/",
-      "image": null,
-      "date": "2026-12-30T09:51:05+00:00",
-      "date_formatted": "30 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -363,16 +433,6 @@
       "type": "science"
     },
     {
-      "title": "Cancer de l'endomètre : un nouveau médicament « missile » réduit de 32 % le risque de décès dans un grand essai",
-      "desc": "Un essai clinique de phase 3 vient de changer la donne pour des milliers de femmes atteintes d'un cancer de l'endomètre avancé. Le sacituzumab tirumotecan réduit le risque de décès de 32 % par rapport à la chimiothérapie classique. Ces constats, publiés dans The Lancet, ouvrent une voie...",
-      "url": "https://www.futura-sciences.com/sante/actualites/cancer-cancer-endometre-nouveau-medicament-missile-reduit-32-risque-deces-grand-essai-k8p9-140425/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/7/5/d/75d2fd97e7_50265130_cancer-endometre-medicament.jpg",
-      "date": "2026-12-24T18:00:00+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
       "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
       "desc": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril.",
       "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
@@ -403,16 +463,6 @@
       "type": "presse"
     },
     {
-      "title": "Ebola : le Kenya déclare la fin de la première épidémie du virus sur son sol",
-      "desc": "Au total, neuf cas ont été confirmés dans le pays, après le retour au pays d’un Kényan qui vivait en RDC, et deux d’entre eux sont morts. Les autorités assurent maintenir une « surveillance renforcée », soulignant que « de nouveaux cas pourraient encore être importés ».",
-      "url": "https://www.lemonde.fr/international/article/2026/12/23/ebola-le-kenya-declare-la-fin-de-la-premiere-epidemie-du-virus-sur-son-sol_6824870_3210.html",
-      "image": "https://img.lemde.fr/2026/12/23/0/0/5500/2750/644/322/60/0/0845ead_ftp-1-d7eamzhyxqoy-2026-12-23t091417z-253141562-rc2jdpal3bdt-rtrmadp-3-health-ebola-kenya.JPG",
-      "date": "2026-12-23T13:05:36+00:00",
-      "date_formatted": "23 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
       "title": "Certains aliments ultratransformés accélèrent le vieillissement",
       "desc": "Différents types d’aliments ultratransformés sont associés à une accélération du vieillissement biologique et à un risque accru de mortalité.",
       "url": "https://www.sciencesetavenir.fr/sante/certains-aliments-ultratransformes-accelerent-le-vieillissement_197053?xtor=RSS-16",
@@ -420,36 +470,6 @@
       "date": "2026-12-23T10:02:48+00:00",
       "date_formatted": "23 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Les épidémies de grippe, de Covid-19 et de bronchiolite en hausse à l’approche de Noël",
-      "desc": "La difficulté, pour des hôpitaux déjà sous forte pression, est de répondre à cette augmentation d’activité en fin d’année, alors que certains personnels sont en congés et d’autres eux-mêmes touchés par les maladies hivernales.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/23/les-epidemies-de-grippe-de-covid-et-de-bronchiolite-en-hausse-a-l-approche-de-noel_6824848_3224.html",
-      "image": "https://img.lemde.fr/2026/12/23/312/0/4993/2496/644/322/60/0/5cabdee_upload-1-8vaej43ospo7-afp-20261216-e2qa49g-v1-highres-francepoliticshealthhospital.jpg",
-      "date": "2026-12-23T08:32:24+00:00",
-      "date_formatted": "23 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
-      "desc": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévère (SRAS).",
-      "url": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
-      "image": "https://img.lemde.fr/2026/12/22/546/0/6553/3276/644/322/60/0/1ab39cc_upload-1-x0keo069g0ge-2022-09-05t000000z-707687625-rc20bw9qvtv3-rtrmadp-3-health-coronavirus-china.JPG",
-      "date": "2026-12-22T18:37:00+00:00",
-      "date_formatted": "22 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Dominique Belpomme, cancérologue qui avait alerté sur les dangers du chlordécone aux Antilles, est mort",
-      "desc": "Le cancérologue avait été l’un des premiers à alerter sur le caractère nocif et les conséquences sanitaires de l’insecticide à la Martinique et à la Guadeloupe.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/22/mort-de-dominique-belpomme-cancerologue-qui-avait-alerte-sur-les-dangers-du-chlordecone-aux-antilles_6824541_3244.html",
-      "image": "https://img.lemde.fr/2026/12/22/299/0/2072/1036/644/322/60/0/9945c79_upload-1-nkdz4hp1spmi-afp-20070918-par1519232-v1002-highres-outremerantillesenvironnementpesticidesag.jpg",
-      "date": "2026-12-22T17:57:52+00:00",
-      "date_formatted": "22 December 2026",
-      "source": "Le Monde Science",
       "type": "science"
     },
     {
@@ -470,6 +490,16 @@
       "date": "2026-12-22T07:00:00+00:00",
       "date_formatted": "22 December 2026",
       "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Plus de cas de maladie de Charcot à cause des vaccins contre la Covid-19, vraiment ?",
+      "desc": "Le nombre de cas de maladie de Charcot aurait augmenté de 30 % dans le monde depuis 2021. Avancé par un invité de l’émission C dans l’air du 11 décembre 2026, ce chiffre a depuis été repris sur les réseaux sociaux, où certains internautes mettent en cause les vaccins contre la Covid‑19. Que disent l",
+      "url": "https://presse.inserm.fr/canal-detox/plus-de-cas-de-maladie-de-charcot-a-cause-des-vaccins-contre-la-covid-19-vraiment/",
+      "image": null,
+      "date": "2026-12-21T15:31:26+00:00",
+      "date_formatted": "21 December 2026",
+      "source": "Inserm",
       "type": "science"
     },
     {
@@ -510,6 +540,106 @@
       "date": "2026-12-14T17:08:56+00:00",
       "date_formatted": "14 December 2026",
       "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
+      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
+      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
+      "image": null,
+      "date": "2026-12-11T10:08:30+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
+      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
+      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
+      "image": null,
+      "date": "2026-12-07T23:30:13+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
+      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
+      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
+      "image": null,
+      "date": "2026-12-04T13:43:53+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
+      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
+      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
+      "image": null,
+      "date": "2026-12-01T16:00:41+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
+      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
+      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
+      "image": null,
+      "date": "2026-11-25T23:30:19+00:00",
+      "date_formatted": "25 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
+      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
+      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
+      "image": null,
+      "date": "2026-11-24T05:00:51+00:00",
+      "date_formatted": "24 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
+      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
+      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
+      "image": null,
+      "date": "2026-11-18T15:23:56+00:00",
+      "date_formatted": "18 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
+      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
+      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
+      "image": null,
+      "date": "2026-10-23T10:21:34+00:00",
+      "date_formatted": "23 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Virus Shamonda : une première détection chez l’être humain",
+      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
+      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
+      "image": null,
+      "date": "2026-10-22T09:51:55+00:00",
+      "date_formatted": "22 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
+      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
+      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
+      "image": null,
+      "date": "2026-10-20T04:00:54+00:00",
+      "date_formatted": "20 October 2026",
+      "source": "Inserm",
       "type": "science"
     }
   ]
