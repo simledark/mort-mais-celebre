@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-31T04:04:13.937233+00:00",
-  "count": 64,
+  "generated_at": "2026-12-31T13:35:19.409138+00:00",
+  "count": 63,
   "articles": [
+    {
+      "title": "Deux nouvelles maladies rares seront recherchées lors du dépistage à la naissance à partir de septembre 2027",
+      "desc": "Le déficit en biotinidase et la galactosémie feront désormais partie des 18 maladies recherchées pour les enfants nés à compter du 1er septembre 2027.",
+      "url": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/RbY2badPd_4vFe2lxApgEwZEwJc/0x555:5329x3553/432x243/filters:format(jpg)/2026/12/31/6b3652d525652319529441.jpg",
+      "date": "2026-12-31T14:24:23+00:00",
+      "date_formatted": "31 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Turquie : en route pour passer le nouvel an en Géorgie, un autocar de tourisme chute dans un ravin et fait 23 morts",
+      "desc": "L’accident est survenu tôt ce jeudi 31 décembre sur la route Erzurum-Tortum. Le véhicule transportait 48 personnes et a dérapé sur une route verglacée. Le président turc a promis une enquête approfondie.",
+      "url": "https://www.liberation.fr/international/turquie-en-route-pour-le-nouvel-an-un-autocar-de-tourisme-chute-dans-un-ravin-et-fait-23-morts-20261231_LVGBNPL6W5EGLFCDXRVIZQYXLA/",
+      "image": null,
+      "date": "2026-12-31T10:38:22+00:00",
+      "date_formatted": "31 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "De plus en plus de pays remettent en cause la tradition des feux d’artifice tirés par les particuliers",
+      "desc": "Pour la première fois, les Pays-Bas interdisent les feux d'artifice pour les particuliers, en raison de trop nombreux accidents graves et même de décès. Si les feux d'artifice du Nouvel An sont encore loin de devenir une tradition du passé, plusieurs pays poussent pour une meilleure réglementation.",
+      "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/de-plus-en-plus-de-pays-remettent-en-cause-la-tradition-des-feux-d-artifice-tires-par-les-particuliers_8350916.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/iHDRo0bMmw6cSZIYcNF10BIlSwQ/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/31/6b36032d9f572783978809.jpg",
+      "date": "2026-12-31T10:16:44+00:00",
+      "date_formatted": "31 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Troubles de la mémoire : une simple prise de sang pourrait changer le diagnostic de la maladie d’Alzheimer",
+      "desc": "Diagnostiquer la maladie d’Alzheimer reste un défi pour les médecins. Mais une simple prise de sang pourrait changer la donne. Une vaste étude internationale révèle à quel point ce test peut aider à identifier l’origine des troubles de la mémoire.",
+      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-troubles-memoire-simple-prise-sang-pourrait-changer-diagnostic-maladie-alzheimer-140597/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/a/d/6/ad67efa3bf_50265334_diagnostic-alzheimer-prise-sang.jpg",
+      "date": "2026-12-31T08:08:10+00:00",
+      "date_formatted": "31 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Traitement du cancer, exploration spatiale, mathématiques… Les onze nouvelles qui ont mis la science en ébullition en 2026",
+      "desc": "Dans l'espace comme dans les laboratoires, les scientifiques n'ont pas chômé depuis le 1er janvier. Certains d'entre eux ont même réalisé des prouesses inédites.",
+      "url": "https://www.franceinfo.fr/sciences/traitement-du-cancer-exploration-spatiale-mathematiques-les-onze-nouvelles-qui-ont-mis-la-science-en-ebullition-en-2026_8347307.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/m45Y-53Zdz4H7_Bd1WCDrqf3aEY/0x352:2000x1477/432x243/filters:format(jpg)/2026/12/08/6b1802ce1aaaf961065819.jpg",
+      "date": "2026-12-31T07:05:54+00:00",
+      "date_formatted": "31 December 2026",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
     {
       "title": "Le remboursement du Rasonque, médicament contre le cancer du pancréas, est \"une nouvelle très importante dans notre discipline\", salue l'oncologue Pascal Hammel",
       "desc": "Le médecin explique mercredi sur franceinfo que le Rasonque permet de freiner la maladie, sans pour autant la guérir. Il estime néanmoins que son remboursement pose \"une pierre très importante dans le temps, dans le traitement de ce cancer\".",
@@ -10,16 +60,6 @@
       "date": "2026-12-30T20:26:39+00:00",
       "date_formatted": "30 December 2026",
       "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "«Mort aux Arabes» : en Israël, les partis arabes demandent une enquête à la Fifa après des chants racistes lors d’un match de foot",
-      "desc": "Des chants racistes auraient été proférés par les supporteurs du Beitar Jerusalem lors d’une rencontre mardi contre une ville à majorité arabe du nord du pays. Le club est réputé proche de l’extrême droite.",
-      "url": "https://www.liberation.fr/international/moyen-orient/mort-aux-arabes-en-israel-les-partis-arabes-demandent-une-enquete-a-la-fifa-apres-des-chants-racistes-lors-dun-match-de-foot-20261230_QRTZF57JUFD4RPFBWV5XKSQ6CY/",
-      "image": null,
-      "date": "2026-12-30T20:21:26+00:00",
-      "date_formatted": "30 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -50,16 +90,6 @@
       "date": "2026-12-30T17:46:37+00:00",
       "date_formatted": "30 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Cancer du pancréas : la Haute Autorité de santé donne son feu vert au remboursement du Rasonque, un médicament prometteur",
-      "desc": "L’autorité indépendante a donné un avis favorable, mercredi 30 décembre, à une prise en charge par la Sécu de la molécule innovante daraxonrasib. Une décision qui devrait permettre «un accès accéléré» dès début janvier, promet le gouvernement.",
-      "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-la-haute-autorite-de-sante-donne-son-feu-vert-au-remboursement-du-rasonque-un-medicament-prometteur-20261230_INI3TCB3CBG7TAN3QCCOCEBBNU/",
-      "image": null,
-      "date": "2026-12-30T17:41:56+00:00",
-      "date_formatted": "30 December 2026",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -201,16 +231,6 @@
       "date_formatted": "29 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Au Japon, des chercheurs développent des cellules mi-animales, mi-végétales",
-      "desc": "Des chercheurs japonais ont réussi à intégrer l’ADN d’une algue dans des cellules animales. Baptisées \"planimales\", ces cellules pourraient à terme trouver des applications en médecine.",
-      "url": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-des-chercheurs-developpent-des-cellules-mi-animales-mi-vegetales_8319738.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/LQQm1JjrTg9gcwisM6_XPRL2_hs/256x0:7936x4320/432x243/filters:format(jpg)/2026/12/29/6b335b84692ef397718566.jpg",
-      "date": "2026-12-29T08:08:23+00:00",
-      "date_formatted": "29 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "« Les besoins de soins dentaires sont là, mais la baisse du pouvoir d’achat guide les choix » : ces Français obligés de renoncer à soigner leurs dents",
@@ -413,26 +433,6 @@
       "type": "presse"
     },
     {
-      "title": "Cancer du pancréas : Valérie Paecht retire sa plainte contre deux ministres après l’accord sur le Rasonque",
-      "desc": "Valérie Paecht, qui réclamait l’accès à un nouveau traitement contre le cancer du pancréas, a remercié Emmanuel Macron après l’annonce d’un accord avec le laboratoire américain qui le commercialise",
-      "url": "https://www.20minutes.fr/sante/4272141-20261226-cancer-pancreas-valerie-paecht-retire-plainte-contre-deux-ministres-apres-accord-rasonque?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/LXnWiBOGTPeG6G9Df76onSk/1200x768_le-rasonque-un-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-accessible-en-france-des-le-mois-de-janvier-photo-d-illustration",
-      "date": "2026-12-26T10:41:55+00:00",
-      "date_formatted": "26 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Après 65 ans, l'opération de la cataracte est associée à un risque de démence réduit d'environ 30 %, selon un suivi de plus de 3 000 personnes",
-      "desc": "Retrouver le plaisir de lire après une opération de la cataracte, c’est déjà beaucoup. Et si mieux voir comptait aussi pour la santé du cerveau ?",
-      "url": "https://www.futura-sciences.com/sante/actualites/yeux-apres-65-ans-operation-cataracte-associee-risque-demence-reduit-environ-30-selon-suivi-plus-3-000-personnes-prf21-140059/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/f/5/3/f53cf21efe_50265068_2-cataracte.jpg",
-      "date": "2026-12-25T07:01:53+00:00",
-      "date_formatted": "25 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
       "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
       "desc": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril.",
       "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
@@ -440,16 +440,6 @@
       "date": "2026-12-24T17:40:19+00:00",
       "date_formatted": "24 December 2026",
       "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Cancer du pancréas : Macron annonce un accord pour « un accès accéléré » au nouveau traitement Rasonque en France",
-      "desc": "La ministre de la Santé était de son côté aussi en discussion avec le laboratoire Revolution Medicines pour qu’il donne à la France un accès précoce à son traitement contre le cancer du pancréas",
-      "url": "https://www.20minutes.fr/sante/4272023-20261224-cancer-pancreas-vers-mise-disposition-rasonque-janvier?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/TsO6Bn8MRzmEWWkxMdBUMSk/1200x768_macron-a-annonce-un-accord-avec-le-laboratoire-pour-un-acces-accelere-au-nouveau-traitement-rasonque-en-france",
-      "date": "2026-12-24T15:00:57+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "20 Minutes Santé",
       "type": "presse"
     },
     {
