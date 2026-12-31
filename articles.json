@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-31T13:35:19.409138+00:00",
-  "count": 63,
+  "generated_at": "2026-12-31T22:54:36.826016+00:00",
+  "count": 52,
   "articles": [
+    {
+      "title": "Quatre enquêtes ouvertes après des menaces de mort contre une figure du mouvement lycéen",
+      "desc": "Nathanaël Combary, représentant de Renouveau lycéen, a déposé cinq plaintes depuis l’automne. Visé par des intimidations à caractère raciste et homophobe, il dit avoir notamment découvert des douilles et une balle devant son domicile.",
+      "url": "https://www.liberation.fr/societe/police-justice/quatre-enquetes-ouvertes-apres-des-menaces-de-mort-contre-une-figure-du-mouvement-lyceen-20261231_42WVENXRUFAGNJYMDEYEDU2CEE/",
+      "image": null,
+      "date": "2026-12-31T18:26:25+00:00",
+      "date_formatted": "31 December 2026",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Vessie hyperactive : ces médicaments soupçonnés de favoriser la démence ne feraient pas pire que l'autre traitement",
+      "desc": "Des médicaments longtemps soupçonnés d'accélérer le déclin cognitif seraient-ils moins dangereux qu'on ne le craignait ? Une vaste étude publiée en novembre 2026 dans JAMA Network Open vient bousculer une conviction solidement ancrée dans la communauté médicale. Pour des millions de patients...",
+      "url": "https://www.futura-sciences.com/sante/actualites/medicaments-vessie-hyperactive-ces-medicaments-soupconnes-favoriser-demence-ne-feraient-pas-pire-autre-traitement-k8p9-140517/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/b/a/0/ba0a5e485d_50265199_medicaments-risque-demence.jpg",
+      "date": "2026-12-31T18:00:00+00:00",
+      "date_formatted": "31 December 2026",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Deux nouvelles maladies rares seront recherchées lors des dépistages à la naissance en France à partir de septembre 2027",
+      "desc": "Le déficit en biotinidase et la galactosémie, deux maladies métaboliques rares, s’ajoutent aux seize autres recherchées par prélèvement sanguin à la naissance en France.",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/31/deux-nouvelles-maladies-rares-seront-recherchees-lors-des-depistages-a-la-naissance-en-france-a-partir-de-septembre-2027_6826999_1651302.html",
+      "image": "https://img.lemde.fr/2026/05/26/250/0/3000/1500/644/322/60/0/b94d607_upload-1-zgrh51cxh7lc-frame-650.jpg",
+      "date": "2026-12-31T16:09:04+00:00",
+      "date_formatted": "31 December 2026",
+      "source": "Le Monde Science",
+      "type": "science"
+    },
+    {
+      "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+      "desc": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
+      "image": "https://img.lemde.fr/2026/11/27/125/0/1500/750/644/322/60/0/41b88e6_upload-1-1lkkynalih8x-money-money.jpg",
+      "date": "2026-12-31T16:00:00+00:00",
+      "date_formatted": "31 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "VIH : « Les chiffres ne témoignent d’aucune réduction drastique des prises en charge de migrants atteints de cette pathologie »",
+      "desc": "Face aux critiques liant le durcissement des politiques migratoires à la transmission du VIH, le directeur général de l’Office français de l’immigration et de l’intégration, Didier Leschi, appelle, dans une tribune au « Monde », à s’en tenir aux données épidémiologiques et souligne l’ampleur de la p",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/31/vih-les-chiffres-ne-temoignent-d-aucune-reduction-drastique-des-prises-en-charge-de-migrants-atteints-de-cette-pathologie_6826990_3232.html",
+      "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/16725db_upload-1-fstl8ibx7rsh-frame-895.jpg",
+      "date": "2026-12-31T15:00:11+00:00",
+      "date_formatted": "31 December 2026",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
     {
       "title": "Deux nouvelles maladies rares seront recherchées lors du dépistage à la naissance à partir de septembre 2027",
       "desc": "Le déficit en biotinidase et la galactosémie feront désormais partie des 18 maladies recherchées pour les enfants nés à compter du 1er septembre 2027.",
@@ -13,13 +63,13 @@
       "type": "presse"
     },
     {
-      "title": "Turquie : en route pour passer le nouvel an en Géorgie, un autocar de tourisme chute dans un ravin et fait 23 morts",
-      "desc": "L’accident est survenu tôt ce jeudi 31 décembre sur la route Erzurum-Tortum. Le véhicule transportait 48 personnes et a dérapé sur une route verglacée. Le président turc a promis une enquête approfondie.",
-      "url": "https://www.liberation.fr/international/turquie-en-route-pour-le-nouvel-an-un-autocar-de-tourisme-chute-dans-un-ravin-et-fait-23-morts-20261231_LVGBNPL6W5EGLFCDXRVIZQYXLA/",
-      "image": null,
-      "date": "2026-12-31T10:38:22+00:00",
+      "title": "Le dépistage néonatal s’élargira à deux nouvelles maladies rares en 2027",
+      "desc": "Au total, 18 maladies rares seront testées quelques temps après l’accouchement",
+      "url": "https://www.20minutes.fr/sante/4272935-20261231-depistage-neonatal-elargira-deux-nouvelles-maladies-rares-2027?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/OSKzpiwOS_ejU3QOr6FfGyk/1200x768_russie-moscou-15-decembre-2026-une-patiente-se-presente-avec-son-bebe-a-la-maternite-de-l-hopital-clinique-de-la-ville-de-veresayev-qui-habille-les-nouveau-nes-en-costumes-de-noel-en-decembre-et-debut-janvier-pour-marquer-les-prochaines-vacances-d-hiver-image-de-credit-sergei-bulkin-tass-via-zuma-press-20261215-zaa-t113-243-zeus-2612151355",
+      "date": "2026-12-31T14:00:50+00:00",
       "date_formatted": "31 December 2026",
-      "source": "Libération",
+      "source": "20 Minutes Santé",
       "type": "presse"
     },
     {
@@ -179,16 +229,6 @@
       "image": "https://www.franceinfo.fr/pictures/YSPrsISBg0g9x11XyeMY8yYJ44U/0x121:4006x2374/432x243/filters:format(jpg)/2026/12/30/6b3498eb94163934540384.jpg",
       "date": "2026-12-30T06:39:25+00:00",
       "date_formatted": "30 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Madeleine Dellamonica, doyenne des Français, est morte à 114 ans",
-      "desc": "Elle est née avant la Première Guerre mondiale. La doyenne des Français s'est éteinte lundi 28 décembre. Madeleine Dellamonica avait 114 ans. Une longévité exceptionnelle et une vie marquée par une passion : l'Égypte ancienne.",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/madeleine-dellamonica-doyenne-des-francais-est-morte-a-114-ans_8348693.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/LtvLCAmCYh3G75dHiBhXSI-SpWo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b33c82d31089177749822.jpg",
-      "date": "2026-12-29T16:31:32+00:00",
-      "date_formatted": "29 December 2026",
       "source": "France Info Santé",
       "type": "presse"
     },
@@ -403,16 +443,6 @@
       "type": "science"
     },
     {
-      "title": "Le lanceur d’alerte Cédric Gouagout, qui dénonçait les poussières cancérogènes dans une carrière d’Imerys, est mort",
-      "desc": "Mort à 44 ans, cet ancien intérimaire d’Imerys devait assister à une audience fin janvier, dans l’espoir d’obtenir la condamnation du groupe pour « faute inexcusable »",
-      "url": "https://www.20minutes.fr/sante/4272162-20261226-lanceur-alerte-cedric-gouagout-denoncait-poussieres-cancerogenes-carriere-imerys-mort?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/qxhMrY_1QT6p4bFuK_YXIyk/1200x768_minister-ferracci-minister-of-industry-and-energy-visits-the-imerys-site-which-will-host-a-lithium-mine-by-2030-in-echassieres-in-the-allier-department-of-auvergne-on-monday-september-1-2025-photographs-by-maxime-fraisse-sipa-france-echassieres-ministre-ferracci-ministre-de-l-industrie-et-de-l-energie-en-visite-sur-le-site-imerys-qui-accueillera-une-mine-de-lithium-a-l-horizon-2030-a-echassieres-dans-l-allier-en-auvergne-le-lundi-01-septembre-2025-photographies-de-maxime-fraisse-sipa-france-echassieres-fraissemaxime-mine3591-credit-maxime-fraisse-sipa-2509011447",
-      "date": "2026-12-26T19:32:15+00:00",
-      "date_formatted": "26 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Démence : ce que le nombre de dents qu’il vous reste révèle, selon une étude menée sur 47 293 seniors pendant 9 ans",
       "desc": "Quelque 17,4 % des participants d'une vaste étude japonaise ont développé une démence sur neuf ans. Votre bouche cache peut-être un signal d'alarme insoupçonné. Et si le nombre de dents restantes en disait plus long sur votre santé cognitive que n'importe quel bilan sanguin ?",
       "url": "https://www.futura-sciences.com/sante/actualites/dents-demence-ce-nombre-dents-quil-vous-reste-revele-selon-etude-menee-47-293-seniors-pendant-9-ans-k8p9-140448/#xtor%3DRSS-8",
@@ -421,36 +451,6 @@
       "date_formatted": "26 December 2026",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "« J’entends votre souffrance, on va trouver une solution, Anna » : à Tours, avec l’équipe soignante du 3114, la ligne d’écoute pour prévenir les suicides",
-      "desc": "Le dispositif national de prévention du suicide, qui comprend 18 centres d’appels, voit le nombre de sollicitations croître alors que les hospitalisations de jeunes pour des tentatives de suicide et automutilations ont continué d’augmenter en 2025.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/26/j-entends-votre-souffrance-on-va-trouver-une-solution-anna-a-tours-avec-l-equipe-soignante-du-3114-la-ligne-d-ecoute-pour-prevenir-les-suicides_6825510_3224.html",
-      "image": "https://img.lemde.fr/2026/12/22/512/0/3071/1535/644/322/60/0/97e3b11_upload-1-v54hfrq9c4c8-044-millerand-5h9a5880.jpg",
-      "date": "2026-12-26T17:00:04+00:00",
-      "date_formatted": "26 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
-      "desc": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril.",
-      "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
-      "image": "https://img.lemde.fr/2025/07/17/250/0/3000/1500/644/322/60/0/374fffb_upload-1-czi5zzhyld8a-frame-404.jpg",
-      "date": "2026-12-24T17:40:19+00:00",
-      "date_formatted": "24 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
-      "desc": "Alors que les épidémies de grippe, de Covid-19 et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique pour la grippe. Des « records d’appels » au 15 sont rapportés par des médecins qui ",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html",
-      "image": "https://img.lemde.fr/2026/12/16/170/0/5624/2812/644/322/60/0/4f28bd7_ftp-1-ehdsjhdhegyw-afp-e2qa4nr.jpg",
-      "date": "2026-12-23T20:27:10+00:00",
-      "date_formatted": "23 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
     },
     {
       "title": "Certains aliments ultratransformés accélèrent le vieillissement",
@@ -480,16 +480,6 @@
       "date": "2026-12-22T07:00:00+00:00",
       "date_formatted": "22 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Plus de cas de maladie de Charcot à cause des vaccins contre la Covid-19, vraiment ?",
-      "desc": "Le nombre de cas de maladie de Charcot aurait augmenté de 30 % dans le monde depuis 2021. Avancé par un invité de l’émission C dans l’air du 11 décembre 2026, ce chiffre a depuis été repris sur les réseaux sociaux, où certains internautes mettent en cause les vaccins contre la Covid‑19. Que disent l",
-      "url": "https://presse.inserm.fr/canal-detox/plus-de-cas-de-maladie-de-charcot-a-cause-des-vaccins-contre-la-covid-19-vraiment/",
-      "image": null,
-      "date": "2026-12-21T15:31:26+00:00",
-      "date_formatted": "21 December 2026",
-      "source": "Inserm",
       "type": "science"
     },
     {
@@ -530,106 +520,6 @@
       "date": "2026-12-14T17:08:56+00:00",
       "date_formatted": "14 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
-      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
-      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
-      "image": null,
-      "date": "2026-12-11T10:08:30+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
-      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
-      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
-      "image": null,
-      "date": "2026-12-07T23:30:13+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
-      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
-      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
-      "image": null,
-      "date": "2026-12-04T13:43:53+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
-      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
-      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
-      "image": null,
-      "date": "2026-12-01T16:00:41+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
-      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
-      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
-      "image": null,
-      "date": "2026-11-25T23:30:19+00:00",
-      "date_formatted": "25 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
-      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
-      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
-      "image": null,
-      "date": "2026-11-24T05:00:51+00:00",
-      "date_formatted": "24 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
-      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
-      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
-      "image": null,
-      "date": "2026-11-18T15:23:56+00:00",
-      "date_formatted": "18 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
-      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
-      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
-      "image": null,
-      "date": "2026-10-23T10:21:34+00:00",
-      "date_formatted": "23 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Virus Shamonda : une première détection chez l’être humain",
-      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
-      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
-      "image": null,
-      "date": "2026-10-22T09:51:55+00:00",
-      "date_formatted": "22 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
-      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
-      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
-      "image": null,
-      "date": "2026-10-20T04:00:54+00:00",
-      "date_formatted": "20 October 2026",
-      "source": "Inserm",
       "type": "science"
     }
   ]
