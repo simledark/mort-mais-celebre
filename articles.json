@@ -1,23 +1,73 @@
 {
-  "generated_at": "2027-01-01T14:03:53.065336+00:00",
-  "count": 55,
+  "generated_at": "2027-01-01T22:57:48.419538+00:00",
+  "count": 68,
   "articles": [
     {
-      "title": "«Et nous racontons aussi des choses légères», d’Ella Merejkowsky : famille avec perte et tracas",
-      "desc": "Un premier roman subtil dont les parents d’une fratrie endeuillée sont les narrateurs.",
-      "url": "https://www.liberation.fr/culture/livres/et-nous-racontons-aussi-des-choses-legeres-della-merejkowsky-famille-avec-perte-et-tracas-20270101_4KX6UE26SRDDPNFKCPR62FYUJU/",
+      "title": "Gaza : 18 morts dont deux enfants dans les pires frappes israéliennes depuis l’arrivée au pouvoir d’Eisenkot",
+      "desc": "Plus de 1 800 Gazaouis ont été tués depuis la trêve entre Israël et le Hamas conclue en octobre 2025.",
+      "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/",
       "image": null,
-      "date": "2027-01-01T13:33:00+00:00",
+      "date": "2027-01-01T19:02:38+00:00",
       "date_formatted": "1 January 2027",
       "source": "Libération",
       "type": "presse"
     },
     {
-      "title": "Gaza : quinze morts dont deux enfants dans des frappes israéliennes",
-      "desc": "Plus de 1 800 Gazaouis ont été tués depuis la trêve entre Israël et le Hamas conclue en octobre 2025.",
-      "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/",
+      "title": "Les femmes ont souvent plus froid que les hommes : une étude sur des souris pointe le rôle d'une hormone en particulier",
+      "desc": "Avez-vous déjà remarqué que dans une même pièce, les femmes réclament souvent un pull quand les hommes transpirent ? Ce phénomène agace, fait rire, mais cache une vraie biologie. Une étude publiée en octobre 2026 dans le Journal of Physiology apporte enfin des éléments de réponse solides. La...",
+      "url": "https://www.futura-sciences.com/sante/actualites/hormone-femmes-ont-souvent-plus-froid-hommes-etude-souris-pointe-role-hormone-particulier-k8p9-140530/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/2/8/2/282f92f434_50265212_froid-homme-femme.jpg",
+      "date": "2027-01-01T18:00:00+00:00",
+      "date_formatted": "1 January 2027",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "«Plusieurs villages ont été coupés du monde» : une avalanche dans le Cachemire indien fait au moins 72 morts et 10 disparus",
+      "desc": "La région connaît depuis le 25 décembre sa pire tempête hivernale du dernier demi-siècle, avec des chutes de neige et des précipitations record. En raison d’une coupure des moyens de communication, les autorités n’ont été informées que quelques jours plus tard de cette catastrophe.",
+      "url": "https://www.liberation.fr/international/asie-pacifique/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus-20270101_EW6MMK7HIBBI5LCFL77ERY57AA/",
       "image": null,
-      "date": "2027-01-01T11:35:42+00:00",
+      "date": "2027-01-01T17:56:35+00:00",
+      "date_formatted": "1 January 2027",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Tempête Eric, morts à Gaza, explosion d’un feu de joie… L’actu de ce vendredi 1er janvier",
+      "desc": "La rédaction de «Libération» récapitule les principales actualités de la journée de vendredi.",
+      "url": "https://www.liberation.fr/international/europe/tempete-eric-morts-a-gaza-explosion-dun-feu-de-joie-lactu-de-ce-vendredi-1er-janvier-20270101_JCPWX4K3GNBFHGFIGUL4LECKOM/",
+      "image": null,
+      "date": "2027-01-01T17:32:06+00:00",
+      "date_formatted": "1 January 2027",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Reculs de l’accès au soins : l’inventaire à la Prévert de l’assurance maladie",
+      "desc": "Christian Lehmann est médecin et écrivain. Pour «Libération», il tient la chronique d’une société touchée par les crises sanitaires et du service public.",
+      "url": "https://www.liberation.fr/societe/sante/reculs-de-lacces-au-soins-linventaire-a-la-prevert-de-lassurance-maladie-20270101_S33656IUCZDYLMESMUQB7DCZHM/",
+      "image": null,
+      "date": "2027-01-01T17:10:14+00:00",
+      "date_formatted": "1 January 2027",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Tous âgés de 70 ans, ils passent une IRM cérébrale : une intelligence artificielle met en lumière des différences liées à leur état de santé",
+      "desc": "La maladie d’Alzheimer, c’est plus de 35,6 millions de personnes touchées dans le monde, près de 10 millions de nouveaux cas diagnostiqués chaque année et un nouveau malade toutes les 3 secondes. Des chercheurs suédois utilisent l’IA pour estimer l’âge biologique du cerveau et établir un lien...",
+      "url": "https://www.futura-sciences.com/sante/actualites/cerveau-tous-ages-70-ans-ils-passent-irm-cerebrale-intelligence-artificielle-met-lumiere-differences-liees-leur-etat-sante-120170/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/b/2/f/b2f5386b2b_50265369_irm-cerveau-ia.jpg",
+      "date": "2027-01-01T16:08:39+00:00",
+      "date_formatted": "1 January 2027",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Joseph Incardona, Richard Morgiève et Louise Mey : l’art du roman noir",
+      "desc": "Les trois écrivains sortent en cette rentrée «les Diamants», «les Immortelles» et «Festa», ouvrages portés par des héros aux prises avec une société qui les a abandonnés.",
+      "url": "https://www.liberation.fr/culture/joseph-incardona-richard-morgieve-et-louise-mey-lart-du-noir-20270101_QYCJPXO5IJDOBB2OXC5DIOFI5A/",
+      "image": null,
+      "date": "2027-01-01T16:08:00+00:00",
       "date_formatted": "1 January 2027",
       "source": "Libération",
       "type": "presse"
@@ -50,16 +100,6 @@
       "date": "2027-01-01T09:07:38+00:00",
       "date_formatted": "1 January 2027",
       "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
-      "title": "«Plusieurs villages ont été coupés du monde» : une avalanche dans le Cachemire indien fait 31 morts et 26 disparus",
-      "desc": "La région connaît depuis le 25 décembre sa pire tempête hivernale du dernier demi-siècle, avec des chutes de neige et des précipitations record. En raison d’une coupure des moyens de communication, les autorités n’ont été informées que quelques jours plus tard de cette catastrophe.",
-      "url": "https://www.liberation.fr/international/asie-pacifique/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus-20270101_EW6MMK7HIBBI5LCFL77ERY57AA/",
-      "image": null,
-      "date": "2027-01-01T08:58:02+00:00",
-      "date_formatted": "1 January 2027",
-      "source": "Libération",
       "type": "presse"
     },
     {
@@ -283,16 +323,6 @@
       "type": "science"
     },
     {
-      "title": "Cancer du sein : l'arrêté concernant la prise en charge de la dermopigmentation réparatrice paru au Journal officiel",
-      "desc": "Cet arrêté faisait partie des derniers à devoir être publiés, deux ans après le vote de la loi en février 2025 qui vise à améliorer la prise en charge du cancer du sein.",
-      "url": "https://www.franceinfo.fr/sante/cancer/cancer-du-sein-l-arrete-concernant-la-prise-en-charge-de-la-dermopigmentation-reparatrice-paru-au-journal-officiel_8349434.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/YSPrsISBg0g9x11XyeMY8yYJ44U/0x121:4006x2374/432x243/filters:format(jpg)/2026/12/30/6b3498eb94163934540384.jpg",
-      "date": "2026-12-30T06:39:25+00:00",
-      "date_formatted": "30 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "« M’T dents tous les ans ! » : le programme bucco-dentaire pour les jeunes peine encore à trouver son public",
       "desc": "Lancée en 2025, la nouvelle formule du dispositif de prévention de l’Assurance-maladie permet désormais la prise en charge, une fois par an, d’un rendez-vous chez le dentiste pour les enfants et jeunes adultes de 3 à 24 ans. L’objectif est de toucher davantage de familles, notamment les plus vulnéra",
       "url": "https://www.lemonde.fr/societe/article/2026/12/29/m-t-dents-tous-les-ans-le-programme-bucco-dentaire-pour-les-jeunes-peine-encore-a-trouver-son-public_6826275_3224.html",
@@ -473,16 +503,6 @@
       "type": "science"
     },
     {
-      "title": "Démence : ce que le nombre de dents qu’il vous reste révèle, selon une étude menée sur 47 293 seniors pendant 9 ans",
-      "desc": "Quelque 17,4 % des participants d'une vaste étude japonaise ont développé une démence sur neuf ans. Votre bouche cache peut-être un signal d'alarme insoupçonné. Et si le nombre de dents restantes en disait plus long sur votre santé cognitive que n'importe quel bilan sanguin ?",
-      "url": "https://www.futura-sciences.com/sante/actualites/dents-demence-ce-nombre-dents-quil-vous-reste-revele-selon-etude-menee-47-293-seniors-pendant-9-ans-k8p9-140448/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/7/f/5/7f555c769e_50265148_dents-demence.jpg",
-      "date": "2026-12-26T18:00:00+00:00",
-      "date_formatted": "26 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
       "title": "Certains aliments ultratransformés accélèrent le vieillissement",
       "desc": "Différents types d’aliments ultratransformés sont associés à une accélération du vieillissement biologique et à un risque accru de mortalité.",
       "url": "https://www.sciencesetavenir.fr/sante/certains-aliments-ultratransformes-accelerent-le-vieillissement_197053?xtor=RSS-16",
@@ -510,6 +530,16 @@
       "date": "2026-12-22T07:00:00+00:00",
       "date_formatted": "22 December 2026",
       "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Plus de cas de maladie de Charcot à cause des vaccins contre la Covid-19, vraiment ?",
+      "desc": "Le nombre de cas de maladie de Charcot aurait augmenté de 30 % dans le monde depuis 2021. Avancé par un invité de l’émission C dans l’air du 11 décembre 2026, ce chiffre a depuis été repris sur les réseaux sociaux, où certains internautes mettent en cause les vaccins contre la Covid‑19. Que disent l",
+      "url": "https://presse.inserm.fr/canal-detox/plus-de-cas-de-maladie-de-charcot-a-cause-des-vaccins-contre-la-covid-19-vraiment/",
+      "image": null,
+      "date": "2026-12-21T15:31:26+00:00",
+      "date_formatted": "21 December 2026",
+      "source": "Inserm",
       "type": "science"
     },
     {
@@ -550,6 +580,106 @@
       "date": "2026-12-14T17:08:56+00:00",
       "date_formatted": "14 December 2026",
       "source": "Sciences & Avenir",
+      "type": "science"
+    },
+    {
+      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
+      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
+      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
+      "image": null,
+      "date": "2026-12-11T10:08:30+00:00",
+      "date_formatted": "11 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
+      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
+      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
+      "image": null,
+      "date": "2026-12-07T23:30:13+00:00",
+      "date_formatted": "7 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
+      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
+      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
+      "image": null,
+      "date": "2026-12-04T13:43:53+00:00",
+      "date_formatted": "4 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
+      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
+      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
+      "image": null,
+      "date": "2026-12-01T16:00:41+00:00",
+      "date_formatted": "1 December 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
+      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
+      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
+      "image": null,
+      "date": "2026-11-25T23:30:19+00:00",
+      "date_formatted": "25 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
+      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
+      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
+      "image": null,
+      "date": "2026-11-24T05:00:51+00:00",
+      "date_formatted": "24 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
+      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
+      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
+      "image": null,
+      "date": "2026-11-18T15:23:56+00:00",
+      "date_formatted": "18 November 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
+      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
+      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
+      "image": null,
+      "date": "2026-10-23T10:21:34+00:00",
+      "date_formatted": "23 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "Virus Shamonda : une première détection chez l’être humain",
+      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
+      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
+      "image": null,
+      "date": "2026-10-22T09:51:55+00:00",
+      "date_formatted": "22 October 2026",
+      "source": "Inserm",
+      "type": "science"
+    },
+    {
+      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
+      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
+      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
+      "image": null,
+      "date": "2026-10-20T04:00:54+00:00",
+      "date_formatted": "20 October 2026",
+      "source": "Inserm",
       "type": "science"
     }
   ]
