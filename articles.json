@@ -1,15 +1,85 @@
 {
-  "generated_at": "2027-01-01T04:21:47.625527+00:00",
-  "count": 63,
+  "generated_at": "2027-01-01T14:03:53.065336+00:00",
+  "count": 55,
   "articles": [
     {
-      "title": "Quatre enquêtes ouvertes après des menaces de mort contre une figure du mouvement lycéen",
-      "desc": "Nathanaël Combary, représentant de Renouveau lycéen, a déposé cinq plaintes depuis l’automne. Visé par des intimidations à caractère raciste et homophobe, il dit avoir notamment découvert des douilles et une balle devant son domicile.",
-      "url": "https://www.liberation.fr/societe/police-justice/quatre-enquetes-ouvertes-apres-des-menaces-de-mort-contre-une-figure-du-mouvement-lyceen-20261231_42WVENXRUFAGNJYMDEYEDU2CEE/",
+      "title": "«Et nous racontons aussi des choses légères», d’Ella Merejkowsky : famille avec perte et tracas",
+      "desc": "Un premier roman subtil dont les parents d’une fratrie endeuillée sont les narrateurs.",
+      "url": "https://www.liberation.fr/culture/livres/et-nous-racontons-aussi-des-choses-legeres-della-merejkowsky-famille-avec-perte-et-tracas-20270101_4KX6UE26SRDDPNFKCPR62FYUJU/",
       "image": null,
-      "date": "2026-12-31T18:26:25+00:00",
-      "date_formatted": "31 December 2026",
+      "date": "2027-01-01T13:33:00+00:00",
+      "date_formatted": "1 January 2027",
       "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Gaza : quinze morts dont deux enfants dans des frappes israéliennes",
+      "desc": "Plus de 1 800 Gazaouis ont été tués depuis la trêve entre Israël et le Hamas conclue en octobre 2025.",
+      "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/",
+      "image": null,
+      "date": "2027-01-01T11:35:42+00:00",
+      "date_formatted": "1 January 2027",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Frais de santé moins bien remboursés par l'Assurance maladie : \"C'est avant tout un jeu comptable\", analyse Victor Duchesne, maître de conférences en économie",
+      "desc": "Victor Duchesne, maître de conférences en économie, spécialiste de l'économie de la santé et de la protection sociale, était l'invité actu de la matinale de Franceinfo, vendredi 1er janvier 2027. Il est notamment revenu sur la décision de moins bien rembourser plusieurs catégories de soins à compter",
+      "url": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/frais-de-sante-moins-bien-rembourses-par-l-assurance-maladie-c-est-avant-tout-un-jeu-comptable-analyse-victor-duchesne-maitre-de-conferences-en-economie_8352254.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/DKMs7uekf3rA7hov_hgFU18-Ze4/138x0:1104x543/432x243/filters:format(jpg)/2027/01/01/6b375be62f02b968891725.jpg",
+      "date": "2027-01-01T09:34:35+00:00",
+      "date_formatted": "1 January 2027",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Vogalène, Tiorfan, Spasfon… Les médicaments dont l'efficacité est jugée \"modérée\" ou \"faibles\" seront moins bien remboursés en 2027",
+      "desc": "Pour faire des économies, l'Assurance-maladie remboursera moins bien un certain nombre de médicaments et de soins. La plupart des mutuelles devraient compenser mais cela pourrait leur coûter plus d'un milliard d'euros.",
+      "url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/8cnoGYPkygavK8SMHpRKu0OSws4/0x160:3072x1888/432x243/filters:format(jpg)/2026/12/31/6b36818f9f040302476851.jpg",
+      "date": "2027-01-01T09:15:29+00:00",
+      "date_formatted": "1 January 2027",
+      "source": "France Info Santé",
+      "type": "presse"
+    },
+    {
+      "title": "Fertilité, maladie, médicaments… Vous envisagez d’avoir un bébé ? Il faut faire une CPC avant, et voici pourquoi",
+      "desc": "Depuis le 15 décembre, la Haute Autorité de santé recommande à toute personne ayant un projet de bébé d’effectuer une consultation préconceptuelle, afin notamment de repérer au plus tôt les facteurs de risque pouvant affecter la fertilité",
+      "url": "https://www.20minutes.fr/sante/4272531-20270101-fertilite-maladie-medicaments-envisagez-avoir-bebe-faut-faire-cpc-avant-voici-pourquoi?at_medium=display&at_campaign=149",
+      "image": "https://img.20mn.fr/ODnz7bXMSjyAevb71R835Sk/1200x768_la-consultation-preconceptuelle-permet-d-aborder-avec-un-medecin",
+      "date": "2027-01-01T09:07:38+00:00",
+      "date_formatted": "1 January 2027",
+      "source": "20 Minutes Santé",
+      "type": "presse"
+    },
+    {
+      "title": "«Plusieurs villages ont été coupés du monde» : une avalanche dans le Cachemire indien fait 31 morts et 26 disparus",
+      "desc": "La région connaît depuis le 25 décembre sa pire tempête hivernale du dernier demi-siècle, avec des chutes de neige et des précipitations record. En raison d’une coupure des moyens de communication, les autorités n’ont été informées que quelques jours plus tard de cette catastrophe.",
+      "url": "https://www.liberation.fr/international/asie-pacifique/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus-20270101_EW6MMK7HIBBI5LCFL77ERY57AA/",
+      "image": null,
+      "date": "2027-01-01T08:58:02+00:00",
+      "date_formatted": "1 January 2027",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+      "desc": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
+      "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
+      "image": "https://img.lemde.fr/2026/11/27/125/0/1500/750/644/322/60/0/41b88e6_upload-1-1lkkynalih8x-money-money.jpg",
+      "date": "2027-01-01T08:18:57+00:00",
+      "date_formatted": "1 January 2027",
+      "source": "Le Monde Santé",
+      "type": "presse"
+    },
+    {
+      "title": "La France a des chances de compter 160 000 centenaires en 2070, comment expliquer cette explosion de la longévité ?",
+      "desc": "La France recense aujourd'hui 37 000 centenaires, contre 8 000 au début des années 2000. Progrès de la médecine, alimentation, lien social, plusieurs facteurs expliquent cette longévité.",
+      "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/la-france-a-des-chances-de-compter-160-000-centenaires-en-2070-comment-expliquer-cette-explosion-de-la-longevite_8352176.html#xtor=RSS-3-%5Bsante%5D",
+      "image": "https://www.franceinfo.fr/pictures/6h1BNASHQzhekH0c4rm46qLwI5w/0x262:5006x3077/432x243/filters:format(jpg)/2027/01/01/6b374e8581ec2622372569.jpg",
+      "date": "2027-01-01T08:01:23+00:00",
+      "date_formatted": "1 January 2027",
+      "source": "France Info Santé",
       "type": "presse"
     },
     {
@@ -31,16 +101,6 @@
       "date_formatted": "31 December 2026",
       "source": "Le Monde Science",
       "type": "science"
-    },
-    {
-      "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-      "desc": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
-      "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
-      "image": "https://img.lemde.fr/2026/11/27/125/0/1500/750/644/322/60/0/41b88e6_upload-1-1lkkynalih8x-money-money.jpg",
-      "date": "2026-12-31T16:00:00+00:00",
-      "date_formatted": "31 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
     },
     {
       "title": "VIH : « Les chiffres ne témoignent d’aucune réduction drastique des prises en charge de migrants atteints de cette pathologie »",
@@ -243,16 +303,6 @@
       "type": "presse"
     },
     {
-      "title": "La solitude est mauvaise pour la santé cardiovasculaire",
-      "desc": "La solitude augmente le risque de maladies cardiovasculaires, alerte une étude canadienne publiée dans le \"Canadian journal of cardiology\". Elle indique que l'isolement social augmente le risque d'accident vasculaire cérébral. Les chercheurs insistent donc sur l'importance de reconnaître ce facteur ",
-      "url": "https://www.franceinfo.fr/sante/la-solitude-est-mauvaise-pour-la-sante-cardiovasculaire_8348657.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/liY-8kgK46PdBNMWc4XTCdq12K0/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b33be85bd98a455233906.jpg",
-      "date": "2026-12-29T16:00:02+00:00",
-      "date_formatted": "29 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
-    },
-    {
       "title": "Les ordonnances des médecins non conventionnés ne seront plus remboursées à partir de vendredi",
       "desc": "Dès le 1er janvier 2027, les ordonnances prescrites par des médecins de « secteur 3», donc non conventionnés avec l’Assurance maladie, ne seront plus remboursées",
       "url": "https://www.20minutes.fr/sante/4272587-20261229-ordonnances-medecins-non-conventionnes-plus-remboursees-partir-vendredi?at_medium=display&at_campaign=149",
@@ -278,16 +328,6 @@
       "url": "https://www.lemonde.fr/sante/article/2026/12/29/les-besoins-de-soins-dentaires-sont-la-mais-la-baisse-du-pouvoir-d-achat-guide-les-choix-ces-francais-obliges-de-renoncer-a-soigner-leurs-dents_6826193_1651302.html",
       "image": "https://img.lemde.fr/2026/12/17/201/307/3872/1936/644/322/60/0/86dc22c_upload-1-nykdhkho0fqr-def-hd.jpg",
       "date": "2026-12-29T06:00:15+00:00",
-      "date_formatted": "29 December 2026",
-      "source": "Le Monde Santé",
-      "type": "presse"
-    },
-    {
-      "title": "Cannabis à usage médical : « Nous refusons qu’une loi votée demeure lettre morte au détriment des malades »",
-      "desc": "Près de trois ans après le vote de la loi prévoyant un accès pérenne aux médicaments à base de cannabis, les textes d’application ne sont toujours pas publiés, dénonce, dans une tribune au « Monde », un collectif d’élus, d’associations de patients et de professionnels de santé. Une situation à laque",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/29/cannabis-a-usage-medical-nous-refusons-qu-une-loi-votee-demeure-lettre-morte-au-detriment-des-malades_6826189_3232.html",
-      "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/dc9d72f_upload-1-a6jqqhcprc7r-frame-813.jpg",
-      "date": "2026-12-29T06:00:03+00:00",
       "date_formatted": "29 December 2026",
       "source": "Le Monde Santé",
       "type": "presse"
@@ -423,16 +463,6 @@
       "type": "science"
     },
     {
-      "title": "République démocratique du Congo : Ebola a fait plus de 7.000 morts",
-      "desc": "Près de 14.000 cas sont actuellement recensés en RDC. Le taux de létalité est d’environ 50 %",
-      "url": "https://www.20minutes.fr/sante/4272163-20261226-republique-democratique-congo-ebola-fait-plus-7-000-morts?at_medium=display&at_campaign=149",
-      "image": "https://img.20mn.fr/t-OPihOGRVq87epbs4p1YCk/1200x768_le-directeur-general-de-l-oms-tedros-adhanom-ghebreyesus-fait-verifier-sa-temperature-a-son-arrivee-a-l-hopital-general-de-rwampara-en-pleine-epidemie-d-ebola-a-bunia-dans-la-province-de-l-ituri-au-congo-le-samedi-19-decembre-2026-ap-photo-dieudonne-dirole-xdd101-26353674457714-2612192003",
-      "date": "2026-12-26T20:10:36+00:00",
-      "date_formatted": "26 December 2026",
-      "source": "20 Minutes Santé",
-      "type": "presse"
-    },
-    {
       "title": "Patient bizarre : 27 ans après un grave accident de voiture, les médecins découvrent que des morceaux de sa rate vivent dans sa poitrine",
       "desc": "Un homme de 77 ans a consulté son médecin traitant pour des douleurs thoraciques et un essoufflement important à l’effort. Les premiers examens médicaux ont d'abord fait suspecter une tumeur au poumon. Mais ce dont souffrait ce patient s’est révélé être un phénomène médical rare.",
       "url": "https://www.futura-sciences.com/sante/actualites/anatomie-patient-bizarre-27-ans-apres-grave-accident-voiture-medecins-decouvrent-morceaux-rate-vivent-poitrine-140416/#xtor%3DRSS-8",
@@ -483,16 +513,6 @@
       "type": "science"
     },
     {
-      "title": "Plus de cas de maladie de Charcot à cause des vaccins contre la Covid-19, vraiment ?",
-      "desc": "Le nombre de cas de maladie de Charcot aurait augmenté de 30 % dans le monde depuis 2021. Avancé par un invité de l’émission C dans l’air du 11 décembre 2026, ce chiffre a depuis été repris sur les réseaux sociaux, où certains internautes mettent en cause les vaccins contre la Covid‑19. Que disent l",
-      "url": "https://presse.inserm.fr/canal-detox/plus-de-cas-de-maladie-de-charcot-a-cause-des-vaccins-contre-la-covid-19-vraiment/",
-      "image": null,
-      "date": "2026-12-21T15:31:26+00:00",
-      "date_formatted": "21 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
       "title": "Ces molécules du microbiote pourraient affecter notre vieillissement",
       "desc": "Les microbes qui vivent dans nos intestins produisent des molécules qui ont un impact direct sur notre santé. Certaines pourraient même favoriser l’apparition de maladies liées à l’âge.",
       "url": "https://www.sciencesetavenir.fr/sante/ces-molecules-du-microbiote-pourraient-affecter-notre-vieillissement_197015?xtor=RSS-16",
@@ -530,106 +550,6 @@
       "date": "2026-12-14T17:08:56+00:00",
       "date_formatted": "14 December 2026",
       "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Paludisme : comment les parasites résistants échappent-ils au filtre de la rate ?",
-      "desc": "Des chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie. Cette",
-      "url": "https://presse.inserm.fr/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate/73956/",
-      "image": null,
-      "date": "2026-12-11T10:08:30+00:00",
-      "date_formatted": "11 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Contaminants et colorants alimentaires : de nouveaux liens avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
-      "desc": "Au-delà des teneurs en sucre, en sel ou en matières grasses, quels liens les contaminants chimiques issus des procédés de transformation, ou des emballages, et les additifs colorants présents dans les aliments entretiennent-ils avec la santé ? Deux études menées par des chercheuses et chercheurs de ",
-      "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/",
-      "image": null,
-      "date": "2026-12-07T23:30:13+00:00",
-      "date_formatted": "7 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Lancement de PrevAction, le premier programme national de recherche consacré à la prévention en santé",
-      "desc": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait vivre avec une maladie chronique. Or, une part importante de ces maladies pourrait être évitée grâce à des actions de prévention efficaces. C’est da",
-      "url": "https://presse.inserm.fr/lancement-de-prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/73910/",
-      "image": null,
-      "date": "2026-12-04T13:43:53+00:00",
-      "date_formatted": "4 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Ebola : une nouvelle modélisation de l’épidémie pour mieux maîtriser la propagation du virus",
-      "desc": "L'épidémie d'Ebola de Bundibugyo en République démocratique du Congo suscite des inquiétudes quant à une propagation régionale à travers le continent africain. Pour évaluer les risques, anticiper et freiner la progression de l’épidémie, une équipe de l’Inserm et de Sorbonne Université, en collaborat",
-      "url": "https://presse.inserm.fr/ebola-une-nouvelle-modelisation-de-lepidemie-pour-mieux-maitriser-la-propagation-du-virus/73860/",
-      "image": null,
-      "date": "2026-12-01T16:00:41+00:00",
-      "date_formatted": "1 December 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Le rein comme on ne l’a jamais vu à l’échographie",
-      "desc": "Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier. Une première qui ouvre de belles persp",
-      "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/",
-      "image": null,
-      "date": "2026-11-25T23:30:19+00:00",
-      "date_formatted": "25 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Alerte canicule : un dispositif associé à une baisse de la mortalité, surtout chez les personnes les plus âgées",
-      "desc": "À la suite de la canicule de 2003, la France a mis en place un dispositif national d’alerte visant à déclencher des mesures préventives locales pour protéger les populations vulnérables. Dans une nouvelle étude, des chercheuses et des chercheurs de l’Inserm, de l’EHESP et de l’université de Rennes, ",
-      "url": "https://presse.inserm.fr/alerte-canicule-un-dispositif-associe-a-une-baisse-de-la-mortalite-surtout-chez-les-personnes-les-plus-agees/73764/",
-      "image": null,
-      "date": "2026-11-24T05:00:51+00:00",
-      "date_formatted": "24 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Vingt ans de gestion de l’hépatite C chez les usagers de drogues en France",
-      "desc": "L’hépatite C, qui affecte près de 50 millions de personnes dans le monde, est une maladie pouvant être mortelle. Les personnes consommatrices de substances par injection représentent jusqu’à 70 % des cas dans le monde. En France, depuis 2004, l’Inserm, l’ANRS MIE, Santé publique France et le CHU de ",
-      "url": "https://presse.inserm.fr/vingt-ans-de-gestion-de-lhepatite-c-chez-les-usagers-de-drogues-en-france/73700/",
-      "image": null,
-      "date": "2026-11-18T15:23:56+00:00",
-      "date_formatted": "18 November 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Première détection chez l’humain, transmission, risques… Que sait-on du virus Shamonda ?",
-      "desc": "Un premier cas humain d’infection par le virus Shamonda, jusque-là connu uniquement chez l’animal, a été identifié en France. Dans l’état actuel des connaissances, les autorités sanitaires n’identifient pas de risque pour la population générale. Tandis que les investigations se poursuivent pour comp",
-      "url": "https://presse.inserm.fr/canal-detox/premiere-detection-chez-lhumain-transmission-risques-que-sait-on-du-virus-shamonda/",
-      "image": null,
-      "date": "2026-10-23T10:21:34+00:00",
-      "date_formatted": "23 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "Virus Shamonda : une première détection chez l’être humain",
-      "desc": "Les autorités sanitaires informent de l’infection par le virus Shamonda d’un patient présentant une immunodépression sévère, pris en charge aux Hospices civils de Lyon pour une pathologie grave. Le patient est décédé début octobre. Des investigations cliniques, biologiques et épidémiologiques sont e",
-      "url": "https://presse.inserm.fr/virus-shamonda-une-premiere-detection-chez-letre-humain/73560/",
-      "image": null,
-      "date": "2026-10-22T09:51:55+00:00",
-      "date_formatted": "22 October 2026",
-      "source": "Inserm",
-      "type": "science"
-    },
-    {
-      "title": "L’exposition pendant la grossesse à certains phtalates et phénols pourrait être associée à une diminution du QI des enfants à 3 ans",
-      "desc": "Phtalates et phénols sont des produits chimiques présents dans l’environnement et l’organisme des femmes enceintes. Plusieurs d’entre eux sont des perturbateurs endocriniens avérés ou suspectés et sont à ce titre, à même d’altérer le fonctionnement du système hormonal. Une équipe de l’Inserm de l’un",
-      "url": "https://presse.inserm.fr/lexposition-pendant-la-grossesse-a-certains-phtalates-et-phenols-pourrait-etre-associee-a-une-diminution-du-qi-des-enfants-a-3-ans/73531/",
-      "image": null,
-      "date": "2026-10-20T04:00:54+00:00",
-      "date_formatted": "20 October 2026",
-      "source": "Inserm",
       "type": "science"
     }
   ]
