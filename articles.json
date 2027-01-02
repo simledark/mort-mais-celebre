@@ -1,14 +1,34 @@
 {
-  "generated_at": "2027-01-02T03:53:24.840191+00:00",
-  "count": 68,
+  "generated_at": "2027-01-02T12:43:40.832778+00:00",
+  "count": 63,
   "articles": [
     {
-      "title": "Gaza : 18 morts dont deux enfants dans les pires frappes israéliennes depuis l’arrivée au pouvoir d’Eisenkot",
-      "desc": "Plus de 1 800 Gazaouis ont été tués depuis la trêve entre Israël et le Hamas conclue en octobre 2025.",
-      "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/",
+      "title": "EN DIRECT – Guerre au Moyen-Orient : plus de 130 morts en Iran et en Irak, Macron appelle à «cesser au plus vite» les bombardements",
+      "desc": "Washington et Tel-Aviv ont lancé ce samedi 2 janvier des bombardements massifs contre Téhéran, ciblant notamment le Guide suprême Mojtaba Khamenei, dont le sort est toujours incertain. L’Iran a riposté contre plusieurs pays de la région et promet de «mettre à genoux» ses ennemis.",
+      "url": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/",
       "image": null,
-      "date": "2027-01-01T19:02:38+00:00",
-      "date_formatted": "1 January 2027",
+      "date": "2027-01-02T12:28:18+00:00",
+      "date_formatted": "2 January 2027",
+      "source": "Libération",
+      "type": "presse"
+    },
+    {
+      "title": "Après 65 ans, les besoins en protéines ne baissent pas, ils augmentent : 1 à 1,2 g par kilo de poids chaque jour",
+      "desc": "Saviez-vous que nos besoins en protéines augmentent avec l’âge ? Alors que nos muscles deviennent moins réceptifs à ces précieux nutriments, notre alimentation doit s’adapter. Quelle quantité faut-il consommer pour préserver son capital musculaire et dans quels aliments la trouver ?",
+      "url": "https://www.futura-sciences.com/sante/actualites/proteine-apres-65-ans-besoins-proteines-ne-baissent-pas-ils-augmentent-1-12-g-kilo-poids-chaque-jour-prf21-140402/#xtor%3DRSS-8",
+      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/6/e/2/6e2cc971c1_50265380_aliment-apres-65-ans.jpg",
+      "date": "2027-01-02T11:31:40+00:00",
+      "date_formatted": "2 January 2027",
+      "source": "Futura Santé",
+      "type": "science"
+    },
+    {
+      "title": "Immigration à Mayotte : quatre morts et 14 disparus dans le naufrage d’un bateau au large des Comores",
+      "desc": "Une embarcation partie de Tanzanie avec 34 personnes a son bord et qui se dirigeait vers le département français a chaviré près d’Anjouan. L’identification des victimes est en cours.",
+      "url": "https://www.liberation.fr/societe/immigration/immigration-a-mayotte-quatre-morts-et-14-disparus-dans-le-naufrage-dun-bateau-au-large-des-comores-20270102_E7PCDBPOUJEZZOYFI5U5RYATFE/",
+      "image": null,
+      "date": "2027-01-02T10:43:36+00:00",
+      "date_formatted": "2 January 2027",
       "source": "Libération",
       "type": "presse"
     },
@@ -23,36 +43,6 @@
       "type": "science"
     },
     {
-      "title": "«Plusieurs villages ont été coupés du monde» : une avalanche dans le Cachemire indien fait au moins 72 morts et 10 disparus",
-      "desc": "La région connaît depuis le 25 décembre sa pire tempête hivernale du dernier demi-siècle, avec des chutes de neige et des précipitations record. En raison d’une coupure des moyens de communication, les autorités n’ont été informées que quelques jours plus tard de cette catastrophe.",
-      "url": "https://www.liberation.fr/international/asie-pacifique/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus-20270101_EW6MMK7HIBBI5LCFL77ERY57AA/",
-      "image": null,
-      "date": "2027-01-01T17:56:35+00:00",
-      "date_formatted": "1 January 2027",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Tempête Eric, morts à Gaza, explosion d’un feu de joie… L’actu de ce vendredi 1er janvier",
-      "desc": "La rédaction de «Libération» récapitule les principales actualités de la journée de vendredi.",
-      "url": "https://www.liberation.fr/international/europe/tempete-eric-morts-a-gaza-explosion-dun-feu-de-joie-lactu-de-ce-vendredi-1er-janvier-20270101_JCPWX4K3GNBFHGFIGUL4LECKOM/",
-      "image": null,
-      "date": "2027-01-01T17:32:06+00:00",
-      "date_formatted": "1 January 2027",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
-      "title": "Reculs de l’accès au soins : l’inventaire à la Prévert de l’assurance maladie",
-      "desc": "Christian Lehmann est médecin et écrivain. Pour «Libération», il tient la chronique d’une société touchée par les crises sanitaires et du service public.",
-      "url": "https://www.liberation.fr/societe/sante/reculs-de-lacces-au-soins-linventaire-a-la-prevert-de-lassurance-maladie-20270101_S33656IUCZDYLMESMUQB7DCZHM/",
-      "image": null,
-      "date": "2027-01-01T17:10:14+00:00",
-      "date_formatted": "1 January 2027",
-      "source": "Libération",
-      "type": "presse"
-    },
-    {
       "title": "Tous âgés de 70 ans, ils passent une IRM cérébrale : une intelligence artificielle met en lumière des différences liées à leur état de santé",
       "desc": "La maladie d’Alzheimer, c’est plus de 35,6 millions de personnes touchées dans le monde, près de 10 millions de nouveaux cas diagnostiqués chaque année et un nouveau malade toutes les 3 secondes. Des chercheurs suédois utilisent l’IA pour estimer l’âge biologique du cerveau et établir un lien...",
       "url": "https://www.futura-sciences.com/sante/actualites/cerveau-tous-ages-70-ans-ils-passent-irm-cerebrale-intelligence-artificielle-met-lumiere-differences-liees-leur-etat-sante-120170/#xtor%3DRSS-8",
@@ -61,16 +51,6 @@
       "date_formatted": "1 January 2027",
       "source": "Futura Santé",
       "type": "science"
-    },
-    {
-      "title": "Joseph Incardona, Richard Morgiève et Louise Mey : l’art du roman noir",
-      "desc": "Les trois écrivains sortent en cette rentrée «les Diamants», «les Immortelles» et «Festa», ouvrages portés par des héros aux prises avec une société qui les a abandonnés.",
-      "url": "https://www.liberation.fr/culture/joseph-incardona-richard-morgieve-et-louise-mey-lart-du-noir-20270101_QYCJPXO5IJDOBB2OXC5DIOFI5A/",
-      "image": null,
-      "date": "2027-01-01T16:08:00+00:00",
-      "date_formatted": "1 January 2027",
-      "source": "Libération",
-      "type": "presse"
     },
     {
       "title": "Frais de santé moins bien remboursés par l'Assurance maladie : \"C'est avant tout un jeu comptable\", analyse Victor Duchesne, maître de conférences en économie",
@@ -271,16 +251,6 @@
       "date_formatted": "30 December 2026",
       "source": "Le Monde Science",
       "type": "science"
-    },
-    {
-      "title": "Prix, disponibilité, espérance de vie... Quatre questions sur le Rasonque, ce traitement contre le cancer du pancréas qui vient d'obtenir le feu vert de la Haute Autorité de santé",
-      "desc": "Après une forte mobilisation des patients et une pression de l'exécutif, le laboratoire américain Revolution Medicines a lancé une procédure accélérée pour permettre l'autorisation de ce médicament en France. Il devrait donc être disponible \"dès janvier\".",
-      "url": "https://www.franceinfo.fr/sante/cancer/prix-disponibilite-esperance-de-vie-quatre-questions-sur-le-rasonque-ce-traitement-contre-le-cancer-du-pancreas-qui-vient-d-obtenir-le-feu-vert-de-la-haute-autorite-de-sante_8349677.html#xtor=RSS-3-%5Bsante%5D",
-      "image": "https://www.franceinfo.fr/pictures/QKgP1jZjlYL5kPpZeR5S_dzG6v4/0x228:4450x2732/432x243/filters:format(jpg)/2026/12/30/6b350b63446f7998035912.jpg",
-      "date": "2026-12-30T15:38:22+00:00",
-      "date_formatted": "30 December 2026",
-      "source": "France Info Santé",
-      "type": "presse"
     },
     {
       "title": "Cancer du pancréas : La Haute Autorité de santé favorable au remboursement du médicament Rasonque",
@@ -493,16 +463,6 @@
       "type": "science"
     },
     {
-      "title": "Patient bizarre : 27 ans après un grave accident de voiture, les médecins découvrent que des morceaux de sa rate vivent dans sa poitrine",
-      "desc": "Un homme de 77 ans a consulté son médecin traitant pour des douleurs thoraciques et un essoufflement important à l’effort. Les premiers examens médicaux ont d'abord fait suspecter une tumeur au poumon. Mais ce dont souffrait ce patient s’est révélé être un phénomène médical rare.",
-      "url": "https://www.futura-sciences.com/sante/actualites/anatomie-patient-bizarre-27-ans-apres-grave-accident-voiture-medecins-decouvrent-morceaux-rate-vivent-poitrine-140416/#xtor%3DRSS-8",
-      "image": "https://cdn8.futura-sciences.com/buildsv6/images/largeoriginal/f/0/3/f03b347ccd_50265115_scanner-thoracique.jpg",
-      "date": "2026-12-26T20:01:42+00:00",
-      "date_formatted": "26 December 2026",
-      "source": "Futura Santé",
-      "type": "science"
-    },
-    {
       "title": "Certains aliments ultratransformés accélèrent le vieillissement",
       "desc": "Différents types d’aliments ultratransformés sont associés à une accélération du vieillissement biologique et à un risque accru de mortalité.",
       "url": "https://www.sciencesetavenir.fr/sante/certains-aliments-ultratransformes-accelerent-le-vieillissement_197053?xtor=RSS-16",
@@ -569,16 +529,6 @@
       "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/14/cover-r4x3w1200-6b202353765d6-afp-19990828-sapa990828884880-v1-highres-athleticswcmarathonfeet.jpg",
       "date": "2026-12-15T10:33:04+00:00",
       "date_formatted": "15 December 2026",
-      "source": "Sciences & Avenir",
-      "type": "science"
-    },
-    {
-      "title": "Attention au mélange potentiellement mortel d'eau de Javel et de vinaigre blanc, alerte l'ANSES",
-      "desc": "Présenté comme une alternative écologique aux produits ménagers classiques, le vinaigre blanc peut devenir dangereux lorsqu'il est mélangé à de l'eau de Javel. Cette réaction chimique libère du chlore gazeux, un gaz toxique à l'origine de deux décès en France en 2023, alerte l'Anses.",
-      "url": "https://www.sciencesetavenir.fr/sante/produits-menagers-l-anses-alerte-sur-les-risques-d-intoxication-au-chlore-gazeux_196847?xtor=RSS-16",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/12/14/cover-r4x3w1200-6b1fb1b78adf0-ea6ca9499802a8b0fb24f2b558f1c4a566be5a39-jpg.jpg",
-      "date": "2026-12-14T17:08:56+00:00",
-      "date_formatted": "14 December 2026",
       "source": "Sciences & Avenir",
       "type": "science"
     },
